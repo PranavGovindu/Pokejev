@@ -1,0 +1,260 @@
+{
+  "schema": "pokejev.players/1",
+  "season": "season-1",
+  "players": [
+    {
+      "id": "gemini-decision-2",
+      "name": "Gemini Decision 2",
+      "org": "Google",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:google/gemini-decision-2",
+      "legacy_name": "gemini-decision-2",
+      "model": {
+        "provider_slug": "google/gemini-decision-2",
+        "builds": [
+          {
+            "id": "google/gemini-decision-2-20261215",
+            "calls": 6983
+          }
+        ],
+        "price_input_per_mtok_usd": 0.1
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 280,
+          "wins": 208,
+          "losses": 72,
+          "win_rate": 0.7429,
+          "by_team": {
+            "A": {
+              "games": 140,
+              "wins": 104
+            },
+            "B": {
+              "games": 140,
+              "wins": 104
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 1.355736,
+          "cost_per_game_usd": 0.004842,
+          "cost_per_win_usd": 0.006518,
+          "latency_ms": {
+            "median": 470,
+            "p90": 776
+          },
+          "tokens_in_per_call_median": 1953,
+          "model_calls": 6983,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 7134,
+          "free_decisions": 6039,
+          "forced_decisions": 151
+        },
+        "conviction": {
+          "mean_p_chosen": 0.6394,
+          "mean_p_in_won_games": 0.6476,
+          "mean_p_in_lost_games": 0.6167,
+          "share_top_ge_0_9": 0.0697
+        },
+        "spread_median": 0.5158,
+        "tie_at_top_rate": 0.0,
+        "self_reported_confidence": {
+          "mean": 0.6285,
+          "equals_p_chosen_share": 1.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 249,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 1.0
+        },
+        "switching": {
+          "switch_rate": 0.1283,
+          "menu_switch_share": 0.3636,
+          "voluntary_switches": 743,
+          "free_decisions_with_switch": 5793
+        },
+        "tera": {
+          "games_with_tera": 101,
+          "rate": 0.3607,
+          "median_turn": 10,
+          "most_terastallized": [
+            {
+              "species": "Gouging Fire",
+              "count": 14
+            },
+            {
+              "species": "Ogerpon-Hearthflame",
+              "count": 12
+            },
+            {
+              "species": "Golduck",
+              "count": 8
+            }
+          ]
+        },
+        "moves": {
+          "total": 4656,
+          "most_used": [
+            {
+              "move": "Knock Off",
+              "uses": 308,
+              "share": 0.0662
+            },
+            {
+              "move": "Earthquake",
+              "uses": 270,
+              "share": 0.058
+            },
+            {
+              "move": "Moonblast",
+              "uses": 190,
+              "share": 0.0408
+            }
+          ],
+          "signature": {
+            "move": "Beat Up",
+            "uses": 37,
+            "share": 0.0079,
+            "rest_of_field_uses": 45,
+            "rest_of_field_share": 0.0007,
+            "lift": 11.1577
+          },
+          "signature_runners_up": [
+            {
+              "move": "Substitute",
+              "uses": 31,
+              "lift": 7.0113
+            },
+            {
+              "move": "Grassy Glide",
+              "uses": 48,
+              "lift": 4.6197
+            },
+            {
+              "move": "Salt Cure",
+              "uses": 40,
+              "lift": 3.8226
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 6089,
+          "most_used": [
+            {
+              "species": "Regigigas",
+              "turns_on_field": 163,
+              "share": 0.0268,
+              "rest_of_field_share": 0.0268
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 153,
+              "share": 0.0251,
+              "rest_of_field_share": 0.0267
+            },
+            {
+              "species": "Whimsicott",
+              "turns_on_field": 145,
+              "share": 0.0238,
+              "rest_of_field_share": 0.0219
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 71,
+          "absorbed_per_game": 0.2536,
+          "avoidable": 11,
+          "avoidable_per_100_free": 0.1821,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 8,
+            "prankster_dark": 2,
+            "ability_only": 1
+          },
+          "ability_only_prompt_caveat": 1
+        },
+        "setup": {
+          "loops_3plus": 2,
+          "games_with_loop": 2,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": {
+            "length": 4,
+            "pokemon": "Oinkologne-F",
+            "moves": [
+              "Curse"
+            ],
+            "game": "gemini-decision-1-vs-gemini-decision-2-1008a",
+            "side": "p2",
+            "turns": [
+              38,
+              41
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 10,
+          "mean_p_when_clearly_wrong": 0.4198,
+          "worst": {
+            "decision": "gemini-decision-2-vs-mammoth-1-1010b/p1/20",
+            "game": "gemini-decision-2-vs-mammoth-1-1010b",
+            "side": "p1",
+            "seq": 20,
+            "turn": 18,
+            "label": "Use Spore (Grass, Status, BP -, acc 100%, PP 24/24)",
+            "p": 0.6214,
+            "kind": "avoidable_immunity:type_rule",
+            "why_visible": "- [ACTIVE] rillaboom L79 (Grass) | 56% HP",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1472,
+          "kos_per_game": 5.2571,
+          "fainted_per_game": 3.5393,
+          "flawless_wins": 14,
+          "comebacks": 7,
+          "longest_win_streak": {
+            "length": 22,
+            "first_game": "d1-3-ultra-vs-gemini-decision-2-1001a",
+            "last_game": "gemini-decision-2-vs-random-1001b",
+            "ended_by": "gemini-decision-1-vs-gemini-decision-2-1001a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 10,
+            "games": [
+              "gemini-decision-2-vs-microsoft-decision-1-1-1006b"
+            ]
+          },
+          "avg_turns": 21.7464,
+          "crits": 194,
+          "misses": 138
+        },
+        "quality": {
+          "model_calls": 6983,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 1352
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 2,
+            "games": 20
+          }
+        }
+      }
+    }
+  ]
+}

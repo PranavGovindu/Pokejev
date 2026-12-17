@@ -1,0 +1,643 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/schema/game.schema.json",
+  "title": "One row of games.jsonl",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.game/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "set": {
+      "enum": [
+        "tournament",
+        "exhibition"
+      ]
+    },
+    "matchup": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*--[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "pair_seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "half": {
+      "enum": [
+        "a",
+        "b"
+      ]
+    },
+    "swapped": {
+      "type": "boolean"
+    },
+    "seeds": {
+      "type": "object",
+      "properties": {
+        "battle": {
+          "type": "string",
+          "pattern": "^sodium,[0-9a-f]{32}$"
+        },
+        "team_a": {
+          "type": "string",
+          "pattern": "^sodium,[0-9a-f]{32}$"
+        },
+        "team_b": {
+          "type": "string",
+          "pattern": "^sodium,[0-9a-f]{32}$"
+        }
+      },
+      "required": [
+        "battle",
+        "team_a",
+        "team_b"
+      ],
+      "additionalProperties": false
+    },
+    "p1": {
+      "type": "object",
+      "properties": {
+        "player": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "team": {
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "species": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 6,
+          "maxItems": 6
+        },
+        "decisions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "free_decisions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "model_calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cost_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "latency_ms_mean": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kos": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "switches": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mean_p_chosen": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "immunity_hits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "avoidable_immunity_hits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "boosts_wasted_at_plus6": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "crits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "misses": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "invalid_outputs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fallbacks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tera": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "turn": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "species": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "turn",
+                "species",
+                "type"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "player",
+        "team",
+        "species",
+        "decisions",
+        "free_decisions",
+        "model_calls",
+        "cost_usd",
+        "latency_ms_mean",
+        "tokens_in",
+        "tokens_out",
+        "kos",
+        "switches",
+        "mean_p_chosen",
+        "immunity_hits",
+        "avoidable_immunity_hits",
+        "boosts_wasted_at_plus6",
+        "crits",
+        "misses",
+        "invalid_outputs",
+        "fallbacks",
+        "tera"
+      ],
+      "additionalProperties": false
+    },
+    "p2": {
+      "type": "object",
+      "properties": {
+        "player": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "team": {
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "species": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 6,
+          "maxItems": 6
+        },
+        "decisions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "free_decisions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "model_calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cost_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "latency_ms_mean": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tokens_in": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tokens_out": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kos": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "switches": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mean_p_chosen": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "immunity_hits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "avoidable_immunity_hits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "boosts_wasted_at_plus6": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "crits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "misses": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "invalid_outputs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fallbacks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tera": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "turn": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "species": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "turn",
+                "species",
+                "type"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "player",
+        "team",
+        "species",
+        "decisions",
+        "free_decisions",
+        "model_calls",
+        "cost_usd",
+        "latency_ms_mean",
+        "tokens_in",
+        "tokens_out",
+        "kos",
+        "switches",
+        "mean_p_chosen",
+        "immunity_hits",
+        "avoidable_immunity_hits",
+        "boosts_wasted_at_plus6",
+        "crits",
+        "misses",
+        "invalid_outputs",
+        "fallbacks",
+        "tera"
+      ],
+      "additionalProperties": false
+    },
+    "winner": {
+      "enum": [
+        "p1",
+        "p2"
+      ]
+    },
+    "winner_player": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "turns": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "final": {
+      "type": "object",
+      "properties": {
+        "winner_pokemon_left": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "winner_team_hp": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Sum of the winner's six HP percentages divided by 600."
+        },
+        "winner_last_active": {
+          "type": "string"
+        },
+        "winner_last_active_hp": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "HP percent of the winner's last active Pokemon."
+        }
+      },
+      "required": [
+        "winner_pokemon_left",
+        "winner_team_hp",
+        "winner_last_active",
+        "winner_last_active_hp"
+      ],
+      "additionalProperties": false
+    },
+    "comeback": {
+      "type": "object",
+      "properties": {
+        "max_team_hp_deficit": {
+          "type": "number",
+          "minimum": 0
+        },
+        "at_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max_pokemon_deficit": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pokemon_deficit_turn": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "max_team_hp_deficit",
+        "at_turn",
+        "max_pokemon_deficit",
+        "pokemon_deficit_turn"
+      ],
+      "additionalProperties": false,
+      "description": "Largest deficit the eventual winner faced at the start of any turn: team HP in percentage points of the 0-1 team-HP scale times 100, and Pokemon still standing."
+    },
+    "lead_changes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How often the team-HP lead changed sides across the timeline."
+    },
+    "upset_rating_gap": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Loser's rating minus winner's rating when the lower-rated player won, else null. Tournament games only."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "upset",
+          "comeback",
+          "photo-finish",
+          "both-teams-wiped",
+          "marathon",
+          "flawless"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "harness": {
+      "type": "object",
+      "properties": {
+        "commit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{7,40}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inferred_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phase": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "prompt_version": {
+          "enum": [
+            "s1.0",
+            "s1.1"
+          ]
+        }
+      },
+      "required": [
+        "commit",
+        "inferred_ref",
+        "phase",
+        "prompt_version"
+      ],
+      "additionalProperties": false
+    },
+    "sim_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "wall_s": {
+      "type": "number",
+      "minimum": 0
+    },
+    "replay": {
+      "type": "object",
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "asset",
+        "path",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "prompts": {
+      "type": "object",
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "asset",
+        "path",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "raw": {
+      "type": "object",
+      "properties": {
+        "asset": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "asset",
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "id",
+    "season",
+    "set",
+    "matchup",
+    "pair_seed",
+    "half",
+    "swapped",
+    "seeds",
+    "p1",
+    "p2",
+    "winner",
+    "winner_player",
+    "turns",
+    "final",
+    "comeback",
+    "lead_changes",
+    "upset_rating_gap",
+    "tags",
+    "harness",
+    "sim_commit",
+    "started_at",
+    "wall_s",
+    "replay",
+    "prompts",
+    "raw"
+  ],
+  "additionalProperties": false
+}

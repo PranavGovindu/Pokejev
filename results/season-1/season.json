@@ -1,0 +1,301 @@
+{
+  "schema": "pokejev.season/1",
+  "id": "season-1",
+  "name": "Season 1",
+  "status": "final",
+  "format": "gen9randombattle",
+  "played": {
+    "first_game_utc": "2026-12-12T07:43:53Z",
+    "last_game_utc": "2026-12-12T11:30:43Z"
+  },
+  "field": [
+    {
+      "id": "foul-play",
+      "role": "reference"
+    },
+    {
+      "id": "ourbot",
+      "role": "house"
+    },
+    {
+      "id": "simple-heuristics",
+      "role": "reference"
+    },
+    {
+      "id": "gemini-decision-1",
+      "role": "entrant"
+    },
+    {
+      "id": "mammoth-1",
+      "role": "entrant"
+    },
+    {
+      "id": "gpt-6-luna-decisions",
+      "role": "entrant"
+    },
+    {
+      "id": "d1-ultra",
+      "role": "entrant"
+    },
+    {
+      "id": "microsoft-decision-1-1",
+      "role": "entrant"
+    },
+    {
+      "id": "jev-1-14",
+      "role": "entrant"
+    },
+    {
+      "id": "pplx-decider-v1-3",
+      "role": "entrant"
+    },
+    {
+      "id": "d1-3-ultra",
+      "role": "entrant"
+    },
+    {
+      "id": "clef-2",
+      "role": "entrant"
+    },
+    {
+      "id": "clef",
+      "role": "entrant"
+    },
+    {
+      "id": "random",
+      "role": "reference"
+    }
+  ],
+  "seeds": {
+    "pairs": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ],
+    "derivation": "sodium,{sha256(\"pokebench-{battle|team-a|team-b}-{pair}\")[:32]}",
+    "namespace": "pokebench"
+  },
+  "simulator": {
+    "repo": "smogon/pokemon-showdown",
+    "commit": "24c80eefdadc02bbcac1d3a3e69c9f89dad244f7",
+    "node": ">=22.18"
+  },
+  "harness": {
+    "repo": "https://github.com/PranavGovindu/Pokejev",
+    "phases": [
+      {
+        "id": "round-robin",
+        "name": "Round robin of the first 11 players",
+        "games_played": 1100,
+        "net_games": 1100,
+        "harness": "e70a928..89704f5",
+        "recorded": false,
+        "prompt_version": "s1.0",
+        "notes": "The 2 games that aborted on the Revival Blessing menu were replayed after 3b7a6c8."
+      },
+      {
+        "id": "gemini-added",
+        "name": "Gemini Decision 1 added",
+        "games_played": 220,
+        "net_games": 220,
+        "harness": "7ef91b5..d7a0428",
+        "recorded": false,
+        "prompt_version": "s1.0",
+        "notes": null
+      },
+      {
+        "id": "foul-play-added",
+        "name": "Foul Play added",
+        "games_played": 240,
+        "net_games": 240,
+        "harness": "4f81b6d..8ecee19",
+        "recorded": false,
+        "prompt_version": "s1.0",
+        "notes": null
+      },
+      {
+        "id": "review-replays",
+        "name": "Replays after the independent review",
+        "games_played": 255,
+        "net_games": 0,
+        "harness": "9385630",
+        "recorded": true,
+        "prompt_version": "s1.1",
+        "notes": "All 240 SimpleHeuristics games (Tera fix), the remaining Revival Blessing games and the one game decided by a random fallback were replayed; each replaced its earlier copy."
+      },
+      {
+        "id": "ourbot-added",
+        "name": "OurBot added",
+        "games_played": 260,
+        "net_games": 260,
+        "harness": "04b4ef2",
+        "recorded": true,
+        "prompt_version": "s1.1",
+        "notes": null
+      },
+      {
+        "id": "exhibition",
+        "name": "Exhibition: OurBot against four chat LLMs",
+        "games_played": 20,
+        "net_games": 0,
+        "harness": "04b4ef2..cc5a13d",
+        "recorded": true,
+        "prompt_version": "s1.1",
+        "notes": "Unrated and outside the 1,820 season games; published under exhibitions/ourbot-vs-llms/. Twelve summaries record 04b4ef2-dirty (see provenance.json)."
+      }
+    ],
+    "prompt_versions": [
+      "s1.0",
+      "s1.1"
+    ],
+    "open_book": true,
+    "decision_question": {
+      "type": "choice",
+      "instructions": "You are the player whose team is listed under 'Your team' in a Pokemon Showdown Gen 9 Random Battle. Which legal action gives you the best chance of winning the battle?"
+    }
+  },
+  "foul_play": {
+    "repo": "pmariglia/foul-play",
+    "commit": "8f541f80f91f960603673796559f796b10ccf0fb",
+    "poke_engine": "0.0.48",
+    "iterations_per_state": 50000,
+    "threads": 1
+  },
+  "totals": {
+    "games": 1820,
+    "decisions": 96435,
+    "model_calls": 67423,
+    "forced_model_requests": 2329,
+    "api_cost_usd": 12.23338,
+    "sim_wall_hours": 9.15
+  },
+  "assets": [
+    {
+      "name": "pokejev-season-1-replays.tar.zst",
+      "bytes": 9208620,
+      "sha256": "0f93039448f940886cc0601aba7ee5cd204a2a6179f5ba38776b0cc0c660bded",
+      "contents": "replays/<game-id>.json: one replay file per game (1,840: 1,820 tournament, 20 exhibition), schema/replay.schema.json."
+    },
+    {
+      "name": "pokejev-season-1-prompts.tar.zst",
+      "bytes": 8719204,
+      "sha256": "44ee10a52549cee2973f43c8e4b2f1289177794f611d9291bc55f6f571fb3cd4",
+      "contents": "prompts/<game-id>.json: the exact prompt behind every decision of each game (1,840 files), schema/prompts.schema.json."
+    },
+    {
+      "name": "pokejev-season-1-decisions.jsonl.zst",
+      "bytes": 9023105,
+      "sha256": "0aee599a1f684f317a66bf3c7659f0abeda5c6c4631059984eee7824585ae6f0",
+      "contents": "One JSON line per decision (97,494), sorted by game, side and seq, without prompt text; schema/decision.schema.json."
+    },
+    {
+      "name": "pokejev-season-1-goldens.tar.zst",
+      "bytes": 12696990,
+      "sha256": "612fe4d30a940120df6e4f9b6fd29b8b398df35cc2379b4020fa01a667709f82",
+      "contents": "goldens/<game-id>.json for the 1,820 tournament games: both players' streams and requests plus PokeJev's own s1.1 menu, prompt and scripted-bot choice at every request; parity fixtures for ports of the engine."
+    },
+    {
+      "name": "pokejev-season-1-raw.tar.zst",
+      "bytes": 15917959,
+      "sha256": "486735e282b667e72eed06dc4e0000ea406be79b0ce4d5794d74200de854ae1f",
+      "contents": "The harness's run folders as written (9,212 files): tournament-ourbot/ and ourbot-llm/. Extract into runs/. Home-directory paths in errors.jsonl tracebacks are replaced by ~; nothing else is changed."
+    }
+  ],
+  "licenses": {
+    "code": "MIT",
+    "data": "CC-BY-4.0",
+    "raw": "CC-BY-4.0 for what PokeJev wrote (summaries, prompts, menus, logs of the harness). The models' answers inside are published for verification only: no licence is granted beyond the rights the author holds, and each provider's terms apply.",
+    "third_party": [
+      {
+        "component": "Pokemon Showdown (smogon/pokemon-showdown)",
+        "license": "MIT",
+        "use": "The simulator that played every battle; the battle logs in the replays and raw assets are its output."
+      },
+      {
+        "component": "Foul Play (pmariglia/foul-play)",
+        "license": "GPL-3.0",
+        "use": "The search anchor, run as a separate process through third_party/foulplay-bridge (GPL-3.0-only)."
+      },
+      {
+        "component": "poke-engine (pmariglia/poke-engine)",
+        "license": "MIT",
+        "use": "Foul Play's search engine."
+      },
+      {
+        "component": "pkmn/randbats",
+        "license": "MIT",
+        "use": "Random Battle set statistics that Foul Play downloads."
+      },
+      {
+        "component": "poke-env (hsahovic/poke-env)",
+        "license": "MIT",
+        "use": "Battle-state tracking, and the SimpleHeuristics and Random reference players."
+      },
+      {
+        "component": "OpenRouter and the Season 1 model providers",
+        "license": "Provider terms",
+        "use": "The decision models' answers: chosen options, probabilities and confidences."
+      }
+    ]
+  },
+  "citation": "Cite with CITATION.cff in the repository root: https://github.com/PranavGovindu/Pokejev",
+  "limitations": [
+    {
+      "id": "ten-seeds",
+      "text": "Only 10 seed pairs, so the season rests on 20 random teams. Ratings in the middle of the table overlap, and their 95% rank ranges are wide.",
+      "magnitude": "10 seed pairs; widest 95% rank range: GPT-6 Luna Decisions, 4–10"
+    },
+    {
+      "id": "unrecorded-harness-commit",
+      "text": "Summaries written before the harness recorded its commit carry none. provenance.json infers each one from the documented run order and states its evidence.",
+      "magnitude": "1,305 of 1,820 games"
+    },
+    {
+      "id": "mid-season-fixes",
+      "text": "Two harness fixes landed mid-season: the Revival Blessing target menu and SimpleHeuristics' Terastallization. Every affected game, and the one game a random fallback had decided, was replayed with the fixed harness and replaced its earlier copy.",
+      "magnitude": "255 games replayed"
+    },
+    {
+      "id": "type-only-effectiveness-hint",
+      "text": "The prompt's \"xN vs target\" hint is type-only and ignores abilities: it printed \"Earthquake x2 vs bronzong\" next to \"ability levitate\". Such hits are counted separately and never named as blunders.",
+      "magnitude": "69 of the 437 avoidable immunity hits by decision models"
+    },
+    {
+      "id": "side-condition-turn",
+      "text": "Side conditions other than Spikes and Toxic Spikes printed the turn they were set as if it were a count: \"stealth_rockx3\" meant \"set on turn 3\", not three layers.",
+      "magnitude": "13,372 of 67,423 model calls (19.8%) saw at least one such line"
+    },
+    {
+      "id": "level-bug",
+      "text": "Before commit c90e86d, the prompt printed a Pokémon whose name starts with L twice instead of with its level (\"Lokix Lokix\" for \"Lokix L82\"). The games played before the fix were not replayed.",
+      "magnitude": "12,612 of 67,423 model calls (18.7%); 528 of the 1,305 games played before the fix show it"
+    },
+    {
+      "id": "simpleheuristics-no-setup",
+      "text": "SimpleHeuristics never uses setup moves: in poke-env 0.17 that branch compares an Enum with a string. It is kept as shipped, so the reference bot is the one everyone else runs.",
+      "magnitude": "0 setup moves chosen in 1,727 free decisions with one on the menu"
+    },
+    {
+      "id": "provider-sampling",
+      "text": "Jev 1.14 and Clef are not deterministic under their providers' default sampling: shown a byte-identical prompt again, they sometimes chose differently. Every other decision model repeated its choice every time.",
+      "magnitude": "Jev 1.14 repeated its choice for 85.0% of 200 repeated prompts; Clef repeated its choice for 92.7% of 259 repeated prompts"
+    },
+    {
+      "id": "untested-states",
+      "text": "No Ditto, Zorua or Zoroark appeared on any team, and the simulator never refused a choice because a trap was revealed, so the harness's handling of those states is untested.",
+      "magnitude": "0 of 1,820 games"
+    },
+    {
+      "id": "cost-floor",
+      "text": "The API cost total is a floor: it counts the answers the harness used, not aborted game attempts or HTTP retries inside the client.",
+      "magnitude": "4 aborted game attempts (errors.jsonl) are not in the $12.23 total"
+    }
+  ]
+}

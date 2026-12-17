@@ -1,0 +1,332 @@
+{
+  "schema": "pokejev.late-entry/1",
+  "season": "season-1",
+  "id": "gemini-decision-2",
+  "name": "Gemini Decision 2",
+  "status": "final",
+  "format": "gen9randombattle",
+  "rated_against": {
+    "ratings": "results/season-1/ratings.json",
+    "sha256": "fbcccbbbf5668cba5eca9fe58fe490fcecefa5826869e3a96af9b32f0b2399a5",
+    "field": [
+      "foul-play",
+      "ourbot",
+      "simple-heuristics",
+      "gemini-decision-1",
+      "mammoth-1",
+      "gpt-6-luna-decisions",
+      "d1-ultra",
+      "microsoft-decision-1-1",
+      "jev-1-14",
+      "pplx-decider-v1-3",
+      "d1-3-ultra",
+      "clef-2",
+      "clef",
+      "random"
+    ],
+    "games": 1820
+  },
+  "played": {
+    "first_game_utc": "2026-12-17T09:45:52Z",
+    "last_game_utc": "2026-12-17T10:15:51Z"
+  },
+  "seeds": {
+    "pairs": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010
+    ],
+    "derivation": "sodium,{sha256(\"pokebench-{battle|team-a|team-b}-{pair}\")[:32]}",
+    "namespace": "pokebench"
+  },
+  "simulator": {
+    "repo": "smogon/pokemon-showdown",
+    "commit": "24c80eefdadc02bbcac1d3a3e69c9f89dad244f7",
+    "node": ">=22.18"
+  },
+  "harness": {
+    "repo": "https://github.com/PranavGovindu/Pokejev",
+    "phases": [
+      {
+        "id": "late-gemini-decision-2",
+        "name": "Late entry: Gemini Decision 2 added",
+        "games_played": 280,
+        "net_games": 280,
+        "harness": "04b4ef2",
+        "recorded": true,
+        "prompt_version": "s1.1",
+        "notes": "Gemini Decision 2 appended to a copy of the season's run folder, at the harness commit of the season's final phase; the harness played only its games."
+      }
+    ],
+    "prompt_versions": [
+      "s1.1"
+    ],
+    "open_book": true,
+    "decision_question": {
+      "type": "choice",
+      "instructions": "You are the player whose team is listed under 'Your team' in a Pokemon Showdown Gen 9 Random Battle. Which legal action gives you the best chance of winning the battle?"
+    }
+  },
+  "foul_play": {
+    "repo": "pmariglia/foul-play",
+    "commit": "8f541f80f91f960603673796559f796b10ccf0fb",
+    "poke_engine": "0.0.48",
+    "iterations_per_state": 50000,
+    "threads": 1
+  },
+  "totals": {
+    "games": 280,
+    "decisions": 14546,
+    "model_calls": 12131,
+    "forced_model_requests": 385,
+    "api_cost_usd": 2.268108,
+    "entry_api_cost_usd": 1.355736,
+    "sim_wall_hours": 1.94
+  },
+  "field_builds": [
+    {
+      "player": "d1-3-ultra",
+      "season": [
+        {
+          "id": "liquid/d1.3-ultra-20261130",
+          "calls": 7532
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "liquid/d1.3-ultra-20261130",
+          "calls": 540
+        }
+      ]
+    },
+    {
+      "player": "d1-ultra",
+      "season": [
+        {
+          "id": "liquid/d1-ultra-20261015",
+          "calls": 6656
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "liquid/d1-ultra-20261015",
+          "calls": 496
+        }
+      ]
+    },
+    {
+      "player": "mammoth-1",
+      "season": [
+        {
+          "id": "baseten/mammoth-1-20261021",
+          "calls": 6291
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "baseten/mammoth-1-20261021",
+          "calls": 490
+        }
+      ]
+    },
+    {
+      "player": "clef",
+      "season": [
+        {
+          "id": "cloudflare/clef",
+          "calls": 6904
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "cloudflare/clef",
+          "calls": 479
+        }
+      ]
+    },
+    {
+      "player": "clef-2",
+      "season": [
+        {
+          "id": "cloudflare/clef-2-20261211",
+          "calls": 6912
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "cloudflare/clef-2-20261211",
+          "calls": 521
+        }
+      ]
+    },
+    {
+      "player": "jev-1-14",
+      "season": [
+        {
+          "id": "typesafe/jev-1.14-20261014",
+          "calls": 6558
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "typesafe/jev-1.14-20261014",
+          "calls": 504
+        }
+      ]
+    },
+    {
+      "player": "pplx-decider-v1-3",
+      "season": [
+        {
+          "id": "perplexity/pplx-decider-v1.3-20261112",
+          "calls": 6509
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "perplexity/pplx-decider-v1.3-20261112",
+          "calls": 494
+        }
+      ]
+    },
+    {
+      "player": "gpt-6-luna-decisions",
+      "season": [
+        {
+          "id": "openai/gpt-6-luna-decisions-20261006",
+          "calls": 6878
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "openai/gpt-6-luna-decisions-20261006",
+          "calls": 529
+        }
+      ]
+    },
+    {
+      "player": "microsoft-decision-1-1",
+      "season": [
+        {
+          "id": "microsoft/microsoft-decision-1.1-20261117",
+          "calls": 6524
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "microsoft/microsoft-decision-1.1-20261117",
+          "calls": 540
+        }
+      ]
+    },
+    {
+      "player": "gemini-decision-1",
+      "season": [
+        {
+          "id": "google/gemini-decision-1-20261111",
+          "calls": 6659
+        }
+      ],
+      "entry_games": [
+        {
+          "id": "google/gemini-decision-1-20261111",
+          "calls": 555
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "name": "pokejev-season-1-gemini-decision-2-replays.tar.zst",
+      "bytes": 1543745,
+      "sha256": "b1b9f85d96a65c52f7ac19fe1f30707b230c1e5f86171d1e6b4c5ee7d08b25cc",
+      "contents": "replays/<game-id>.json: one replay file per game (280), results/season-1/schema/replay.schema.json."
+    },
+    {
+      "name": "pokejev-season-1-gemini-decision-2-prompts.tar.zst",
+      "bytes": 1337433,
+      "sha256": "a28bee1e80fe83f05dcf9a73e3bbb2430d56a1a2b0e9eb1177a2b1fdfbb53fa5",
+      "contents": "prompts/<game-id>.json: the exact prompt behind every decision of each game (280 files), results/season-1/schema/prompts.schema.json."
+    },
+    {
+      "name": "pokejev-season-1-gemini-decision-2-decisions.jsonl.zst",
+      "bytes": 1684067,
+      "sha256": "314c57f6422121848242aa18c1e7bac95c82fa306a2175d26ba7c97371f9815c",
+      "contents": "One JSON line per decision (14,546), sorted by game, side and seq, without prompt text; results/season-1/schema/decision.schema.json."
+    },
+    {
+      "name": "pokejev-season-1-gemini-decision-2-goldens.tar.zst",
+      "bytes": 1939588,
+      "sha256": "0829b7b23d90df07b51c74f347b75e98a9200e544cfe76d55666f30f474aa1ce",
+      "contents": "goldens/<game-id>.json for the 280 games: both players' streams and requests plus PokeJev's own s1.1 menu, prompt and scripted-bot choice at every request; parity fixtures for ports of the engine."
+    },
+    {
+      "name": "pokejev-season-1-gemini-decision-2-raw.tar.zst",
+      "bytes": 2793439,
+      "sha256": "a5d70d67fdd4541754e16b3da13f95b8404b2061b8be698ee6b8c333c241fd6a",
+      "contents": "The entry's run folder as the harness wrote it (1,401 files): late-gemini-decision-2/, with the manifest it rewrote and the entry's games. Extract into runs/ next to the season's raw asset."
+    }
+  ],
+  "licenses": {
+    "code": "MIT",
+    "data": "CC-BY-4.0",
+    "raw": "CC-BY-4.0 for what PokeJev wrote (summaries, prompts, menus, logs of the harness). The models' answers inside are published for verification only: no licence is granted beyond the rights the author holds, and each provider's terms apply.",
+    "third_party": [
+      {
+        "component": "Pokemon Showdown (smogon/pokemon-showdown)",
+        "license": "MIT",
+        "use": "The simulator that played every battle; the battle logs in the replays and raw assets are its output."
+      },
+      {
+        "component": "Foul Play (pmariglia/foul-play)",
+        "license": "GPL-3.0",
+        "use": "The search anchor, run as a separate process through third_party/foulplay-bridge (GPL-3.0-only)."
+      },
+      {
+        "component": "poke-engine (pmariglia/poke-engine)",
+        "license": "MIT",
+        "use": "Foul Play's search engine."
+      },
+      {
+        "component": "pkmn/randbats",
+        "license": "MIT",
+        "use": "Random Battle set statistics that Foul Play downloads."
+      },
+      {
+        "component": "poke-env (hsahovic/poke-env)",
+        "license": "MIT",
+        "use": "Battle-state tracking, and the SimpleHeuristics and Random reference players."
+      },
+      {
+        "component": "OpenRouter and the Season 1 model providers",
+        "license": "Provider terms",
+        "use": "The decision models' answers: chosen options, probabilities and confidences."
+      }
+    ]
+  },
+  "citation": "Cite with CITATION.cff in the repository root: https://github.com/PranavGovindu/Pokejev",
+  "limitations": [
+    {
+      "id": "frozen-field",
+      "text": "The field's ratings stay at their Season 1 values, so the 280 new games inform only Gemini Decision 2's rating, including the games its opponents won or lost against it. refit.json refits every game with every rating free.",
+      "magnitude": "largest move of a field rating in the full refit: 11.0 points (OurBot)"
+    },
+    {
+      "id": "opponent-builds",
+      "text": "The opponents were called again 5 days after the season. Where a provider served a different build behind the same model id, that opponent is not exactly the player the season rated.",
+      "magnitude": "0 of 10 decision-model opponents answered with a build the season did not see"
+    },
+    {
+      "id": "ten-seeds",
+      "text": "As in the season, only 10 seed pairs, so the entry's interval and rank range are wide.",
+      "magnitude": "95% CI 1683.9 to 1915.4 (231.5 points wide); rank range among the 15 players 2–3"
+    }
+  ]
+}

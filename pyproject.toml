@@ -1,0 +1,33 @@
+[project]
+name = "pokejev"
+version = "1.0.0"
+description = "PokeJev: a Pokémon Showdown benchmark for decision models, LLMs and scripted bots"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "poke-env>=0.17",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "jsonschema>=4.23",
+    "zstandard>=0.23",
+]
+
+[project.urls]
+Repository = "https://github.com/PranavGovindu/Pokejev"
+
+[project.scripts]
+pokejev = "pokejev.cli:main"
+pokebench = "pokejev.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

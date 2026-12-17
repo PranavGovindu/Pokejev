@@ -1,0 +1,873 @@
+{
+  "schema": "pokejev.players/1",
+  "season": "season-1",
+  "players": [
+    {
+      "id": "claude-opus-5-5-medium",
+      "name": "Claude Opus 5.5 (medium effort)",
+      "org": "Anthropic",
+      "role": "exhibition",
+      "kind": "llm",
+      "harness_spec": "llm:anthropic/claude-opus-5.5@medium",
+      "legacy_name": "claude-opus-5.5@medium",
+      "model": {
+        "provider_slug": "anthropic/claude-opus-5.5",
+        "builds": [],
+        "price_input_per_mtok_usd": null
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 6,
+          "wins": 4,
+          "losses": 2,
+          "win_rate": 0.6667,
+          "by_team": {
+            "A": {
+              "games": 3,
+              "wins": 3
+            },
+            "B": {
+              "games": 3,
+              "wins": 1
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 3.320616,
+          "cost_per_game_usd": 0.553436,
+          "cost_per_win_usd": 0.830154,
+          "latency_ms": {
+            "median": 7533,
+            "p90": 12790
+          },
+          "tokens_in_per_call_median": 2374,
+          "model_calls": 147,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 153,
+          "free_decisions": 123,
+          "forced_decisions": 6
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": {
+          "repeated_prompts": 0,
+          "same_choice_share": null,
+          "identical_probabilities_share": null
+        },
+        "switching": {
+          "switch_rate": 0.1724,
+          "menu_switch_share": 0.3943,
+          "voluntary_switches": 20,
+          "free_decisions_with_switch": 116
+        },
+        "tera": {
+          "games_with_tera": 5,
+          "rate": 0.8333,
+          "median_turn": 13,
+          "most_terastallized": [
+            {
+              "species": "Farigiraf",
+              "count": 1
+            },
+            {
+              "species": "Gouging Fire",
+              "count": 1
+            },
+            {
+              "species": "Morpeko",
+              "count": 1
+            }
+          ]
+        },
+        "moves": {
+          "total": 84,
+          "most_used": [
+            {
+              "move": "Ice Punch",
+              "uses": 8,
+              "share": 0.0952
+            },
+            {
+              "move": "Ice Beam",
+              "uses": 6,
+              "share": 0.0714
+            },
+            {
+              "move": "Alluring Voice",
+              "uses": 5,
+              "share": 0.0595
+            }
+          ],
+          "signature": {
+            "move": "Ice Beam",
+            "uses": 6,
+            "share": 0.0714,
+            "rest_of_field_uses": 8,
+            "rest_of_field_share": 0.0145,
+            "lift": 4.9375
+          },
+          "signature_runners_up": [
+            {
+              "move": "Body Press",
+              "uses": 4,
+              "lift": 2.9259
+            },
+            {
+              "move": "Ice Punch",
+              "uses": 8,
+              "lift": 2.9259
+            },
+            {
+              "move": "Body Slam",
+              "uses": 4,
+              "lift": 1.6458
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 125,
+          "most_used": [
+            {
+              "species": "Electivire",
+              "turns_on_field": 10,
+              "share": 0.08,
+              "rest_of_field_share": 0.059
+            },
+            {
+              "species": "Ludicolo",
+              "turns_on_field": 9,
+              "share": 0.072,
+              "rest_of_field_share": 0.0066
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 7,
+              "share": 0.056,
+              "rest_of_field_share": 0.0315
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 1,
+          "absorbed_per_game": 0.1667,
+          "avoidable": 0,
+          "avoidable_per_100_free": 0.0,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 0,
+            "prankster_dark": 0,
+            "ability_only": 0
+          },
+          "ability_only_prompt_caveat": 0
+        },
+        "setup": {
+          "loops_3plus": 0,
+          "games_with_loop": 0,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": null
+        },
+        "blunders": {
+          "clearly_wrong": 0,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 27,
+          "kos_per_game": 4.5,
+          "fainted_per_game": 4.5,
+          "flawless_wins": 0,
+          "comebacks": 0,
+          "longest_win_streak": {
+            "length": 2,
+            "first_game": "ourbot-vs-claude-opus-5-5-medium-1001a",
+            "last_game": "claude-opus-5-5-medium-vs-ourbot-1001b",
+            "ended_by": "ourbot-vs-claude-opus-5-5-medium-1002a",
+            "order": "game start time (started_at), then game id"
+          },
+          "fastest_win": {
+            "turns": 18,
+            "games": [
+              "ourbot-vs-claude-opus-5-5-medium-1001a"
+            ]
+          },
+          "avg_turns": 20.8333,
+          "crits": 4,
+          "misses": 3
+        },
+        "quality": {
+          "model_calls": 147,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 46
+        },
+        "matchups": {
+          "best": {
+            "opponent": "ourbot",
+            "wins": 4,
+            "games": 6
+          },
+          "worst": {
+            "opponent": "ourbot",
+            "wins": 4,
+            "games": 6
+          }
+        }
+      }
+    },
+    {
+      "id": "gpt-6-3-astra-medium",
+      "name": "GPT-6.3 Astra (medium effort)",
+      "org": "OpenAI",
+      "role": "exhibition",
+      "kind": "llm",
+      "harness_spec": "llm:openai/gpt-6.3-astra@medium",
+      "legacy_name": "gpt-6.3-astra@medium",
+      "model": {
+        "provider_slug": "openai/gpt-6.3-astra",
+        "builds": [],
+        "price_input_per_mtok_usd": null
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 4,
+          "wins": 4,
+          "losses": 0,
+          "win_rate": 1.0,
+          "by_team": {
+            "A": {
+              "games": 2,
+              "wins": 2
+            },
+            "B": {
+              "games": 2,
+              "wins": 2
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 2.108734,
+          "cost_per_game_usd": 0.527184,
+          "cost_per_win_usd": 0.527184,
+          "latency_ms": {
+            "median": 3211.5,
+            "p90": 5022
+          },
+          "tokens_in_per_call_median": 1548.5,
+          "model_calls": 116,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 117,
+          "free_decisions": 108,
+          "forced_decisions": 1
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": {
+          "repeated_prompts": 0,
+          "same_choice_share": null,
+          "identical_probabilities_share": null
+        },
+        "switching": {
+          "switch_rate": 0.1776,
+          "menu_switch_share": 0.4323,
+          "voluntary_switches": 19,
+          "free_decisions_with_switch": 107
+        },
+        "tera": {
+          "games_with_tera": 3,
+          "rate": 0.75,
+          "median_turn": 25,
+          "most_terastallized": [
+            {
+              "species": "Kyogre",
+              "count": 1
+            },
+            {
+              "species": "Pawmot",
+              "count": 1
+            },
+            {
+              "species": "Regirock",
+              "count": 1
+            }
+          ]
+        },
+        "moves": {
+          "total": 82,
+          "most_used": [
+            {
+              "move": "Sucker Punch",
+              "uses": 7,
+              "share": 0.0854
+            },
+            {
+              "move": "Moonblast",
+              "uses": 6,
+              "share": 0.0732
+            },
+            {
+              "move": "Spirit Break",
+              "uses": 6,
+              "share": 0.0732
+            }
+          ],
+          "signature": {
+            "move": "Encore",
+            "uses": 5,
+            "share": 0.061,
+            "rest_of_field_uses": 2,
+            "rest_of_field_share": 0.0036,
+            "lift": 16.9207
+          },
+          "signature_runners_up": [
+            {
+              "move": "Roost",
+              "uses": 4,
+              "lift": 6.7683
+            },
+            {
+              "move": "Spirit Break",
+              "uses": 6,
+              "lift": 6.7683
+            },
+            {
+              "move": "Psychic Noise",
+              "uses": 5,
+              "lift": 5.6402
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 109,
+          "most_used": [
+            {
+              "species": "Whimsicott",
+              "turns_on_field": 13,
+              "share": 0.1193,
+              "rest_of_field_share": 0.027
+            },
+            {
+              "species": "Illumise",
+              "turns_on_field": 11,
+              "share": 0.1009,
+              "rest_of_field_share": 0.0193
+            },
+            {
+              "species": "Grimmsnarl",
+              "turns_on_field": 10,
+              "share": 0.0917,
+              "rest_of_field_share": 0.0257
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 0,
+          "absorbed_per_game": 0.0,
+          "avoidable": 0,
+          "avoidable_per_100_free": 0.0,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 0,
+            "prankster_dark": 0,
+            "ability_only": 0
+          },
+          "ability_only_prompt_caveat": 0
+        },
+        "setup": {
+          "loops_3plus": 0,
+          "games_with_loop": 0,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": null
+        },
+        "blunders": {
+          "clearly_wrong": 0,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 24,
+          "kos_per_game": 6.0,
+          "fainted_per_game": 2.0,
+          "flawless_wins": 1,
+          "comebacks": 0,
+          "longest_win_streak": {
+            "length": 4,
+            "first_game": "ourbot-vs-gpt-6-3-astra-medium-1001a",
+            "last_game": "gpt-6-3-astra-medium-vs-ourbot-1002b",
+            "ended_by": null,
+            "order": "game start time (started_at), then game id"
+          },
+          "fastest_win": {
+            "turns": 18,
+            "games": [
+              "gpt-6-3-astra-medium-vs-ourbot-1002b"
+            ]
+          },
+          "avg_turns": 27.25,
+          "crits": 1,
+          "misses": 1
+        },
+        "quality": {
+          "model_calls": 116,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 12
+        },
+        "matchups": {
+          "best": {
+            "opponent": "ourbot",
+            "wins": 4,
+            "games": 4
+          },
+          "worst": {
+            "opponent": "ourbot",
+            "wins": 4,
+            "games": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "grok-4-7-medium",
+      "name": "Grok 4.7 (medium effort)",
+      "org": "xAI",
+      "role": "exhibition",
+      "kind": "llm",
+      "harness_spec": "llm:x-ai/grok-4.7@medium",
+      "legacy_name": "grok-4.7@medium",
+      "model": {
+        "provider_slug": "x-ai/grok-4.7",
+        "builds": [],
+        "price_input_per_mtok_usd": null
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 4,
+          "wins": 4,
+          "losses": 0,
+          "win_rate": 1.0,
+          "by_team": {
+            "A": {
+              "games": 2,
+              "wins": 2
+            },
+            "B": {
+              "games": 2,
+              "wins": 2
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 2.19877,
+          "cost_per_game_usd": 0.549693,
+          "cost_per_win_usd": 0.549693,
+          "latency_ms": {
+            "median": 32035.0,
+            "p90": 81325
+          },
+          "tokens_in_per_call_median": 2760.5,
+          "model_calls": 96,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 97,
+          "free_decisions": 82,
+          "forced_decisions": 1
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": {
+          "repeated_prompts": 0,
+          "same_choice_share": null,
+          "identical_probabilities_share": null
+        },
+        "switching": {
+          "switch_rate": 0.2911,
+          "menu_switch_share": 0.3782,
+          "voluntary_switches": 23,
+          "free_decisions_with_switch": 79
+        },
+        "tera": {
+          "games_with_tera": 4,
+          "rate": 1.0,
+          "median_turn": 12.0,
+          "most_terastallized": [
+            {
+              "species": "Haxorus",
+              "count": 1
+            },
+            {
+              "species": "Morpeko",
+              "count": 1
+            },
+            {
+              "species": "Oricorio-Pa'u",
+              "count": 1
+            }
+          ]
+        },
+        "moves": {
+          "total": 52,
+          "most_used": [
+            {
+              "move": "Aura Wheel",
+              "uses": 6,
+              "share": 0.1154
+            },
+            {
+              "move": "Ice Punch",
+              "uses": 5,
+              "share": 0.0962
+            },
+            {
+              "move": "Body Slam",
+              "uses": 4,
+              "share": 0.0769
+            }
+          ],
+          "signature": {
+            "move": "Aura Wheel",
+            "uses": 6,
+            "share": 0.1154,
+            "rest_of_field_uses": 14,
+            "rest_of_field_share": 0.0239,
+            "lift": 4.8214
+          },
+          "signature_runners_up": [
+            {
+              "move": "Body Slam",
+              "uses": 4,
+              "lift": 2.8125
+            },
+            {
+              "move": "Ice Punch",
+              "uses": 5,
+              "lift": 2.6786
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 82,
+          "most_used": [
+            {
+              "species": "Electivire",
+              "turns_on_field": 7,
+              "share": 0.0854,
+              "rest_of_field_share": 0.0596
+            },
+            {
+              "species": "Pawmot",
+              "turns_on_field": 6,
+              "share": 0.0732,
+              "rest_of_field_share": 0.0248
+            },
+            {
+              "species": "Farigiraf",
+              "turns_on_field": 5,
+              "share": 0.061,
+              "rest_of_field_share": 0.0447
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 0,
+          "absorbed_per_game": 0.0,
+          "avoidable": 0,
+          "avoidable_per_100_free": 0.0,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 0,
+            "prankster_dark": 0,
+            "ability_only": 0
+          },
+          "ability_only_prompt_caveat": 0
+        },
+        "setup": {
+          "loops_3plus": 0,
+          "games_with_loop": 0,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": null
+        },
+        "blunders": {
+          "clearly_wrong": 0,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 24,
+          "kos_per_game": 6.0,
+          "fainted_per_game": 3.75,
+          "flawless_wins": 0,
+          "comebacks": 0,
+          "longest_win_streak": {
+            "length": 4,
+            "first_game": "ourbot-vs-grok-4-7-medium-1001a",
+            "last_game": "grok-4-7-medium-vs-ourbot-1002b",
+            "ended_by": null,
+            "order": "game start time (started_at), then game id"
+          },
+          "fastest_win": {
+            "turns": 16,
+            "games": [
+              "ourbot-vs-grok-4-7-medium-1001a"
+            ]
+          },
+          "avg_turns": 20.5,
+          "crits": 6,
+          "misses": 0
+        },
+        "quality": {
+          "model_calls": 96,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 0
+        },
+        "matchups": {
+          "best": {
+            "opponent": "ourbot",
+            "wins": 4,
+            "games": 4
+          },
+          "worst": {
+            "opponent": "ourbot",
+            "wins": 4,
+            "games": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-medium",
+      "name": "Kimi K3.1 Pro (medium effort)",
+      "org": "Moonshot AI",
+      "role": "exhibition",
+      "kind": "llm",
+      "harness_spec": "llm:moonshotai/kimi-k3.1-pro@medium",
+      "legacy_name": "kimi-k3.1-pro@medium",
+      "model": {
+        "provider_slug": "moonshotai/kimi-k3.1-pro",
+        "builds": [],
+        "price_input_per_mtok_usd": null
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 6,
+          "wins": 2,
+          "losses": 4,
+          "win_rate": 0.3333,
+          "by_team": {
+            "A": {
+              "games": 3,
+              "wins": 2
+            },
+            "B": {
+              "games": 3,
+              "wins": 0
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.869019,
+          "cost_per_game_usd": 0.144837,
+          "cost_per_win_usd": 0.434509,
+          "latency_ms": {
+            "median": 3417.5,
+            "p90": 9964
+          },
+          "tokens_in_per_call_median": 1661.5,
+          "model_calls": 148,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 154,
+          "free_decisions": 126,
+          "forced_decisions": 6
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": {
+          "repeated_prompts": 0,
+          "same_choice_share": null,
+          "identical_probabilities_share": null
+        },
+        "switching": {
+          "switch_rate": 0.1917,
+          "menu_switch_share": 0.3576,
+          "voluntary_switches": 23,
+          "free_decisions_with_switch": 120
+        },
+        "tera": {
+          "games_with_tera": 5,
+          "rate": 0.8333,
+          "median_turn": 13,
+          "most_terastallized": [
+            {
+              "species": "Alcremie-Rainbow-Swirl",
+              "count": 1
+            },
+            {
+              "species": "Farigiraf",
+              "count": 1
+            },
+            {
+              "species": "Meowstic",
+              "count": 1
+            }
+          ]
+        },
+        "moves": {
+          "total": 90,
+          "most_used": [
+            {
+              "move": "Alluring Voice",
+              "uses": 7,
+              "share": 0.0778
+            },
+            {
+              "move": "Calm Mind",
+              "uses": 6,
+              "share": 0.0667
+            },
+            {
+              "move": "Psyshock",
+              "uses": 6,
+              "share": 0.0667
+            }
+          ],
+          "signature": {
+            "move": "Psyshock",
+            "uses": 6,
+            "share": 0.0667,
+            "rest_of_field_uses": 1,
+            "rest_of_field_share": 0.0018,
+            "lift": 36.4667
+          },
+          "signature_runners_up": [
+            {
+              "move": "Spikes",
+              "uses": 4,
+              "lift": 4.8622
+            },
+            {
+              "move": "Calm Mind",
+              "uses": 6,
+              "lift": 2.6048
+            },
+            {
+              "move": "Air Slash",
+              "uses": 4,
+              "lift": 2.2101
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 128,
+          "most_used": [
+            {
+              "species": "Alcremie-Rainbow-Swirl",
+              "turns_on_field": 20,
+              "share": 0.1562,
+              "rest_of_field_share": 0.0342
+            },
+            {
+              "species": "Vespiquen",
+              "turns_on_field": 11,
+              "share": 0.0859,
+              "rest_of_field_share": 0.025
+            },
+            {
+              "species": "Electivire",
+              "turns_on_field": 8,
+              "share": 0.0625,
+              "rest_of_field_share": 0.0618
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 0,
+          "absorbed_per_game": 0.0,
+          "avoidable": 0,
+          "avoidable_per_100_free": 0.0,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 0,
+            "prankster_dark": 0,
+            "ability_only": 0
+          },
+          "ability_only_prompt_caveat": 0
+        },
+        "setup": {
+          "loops_3plus": 0,
+          "games_with_loop": 0,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": null
+        },
+        "blunders": {
+          "clearly_wrong": 0,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 20,
+          "kos_per_game": 3.3333,
+          "fainted_per_game": 4.6667,
+          "flawless_wins": 0,
+          "comebacks": 0,
+          "longest_win_streak": {
+            "length": 1,
+            "first_game": "kimi-k3-1-pro-medium-vs-ourbot-1001b",
+            "last_game": "kimi-k3-1-pro-medium-vs-ourbot-1001b",
+            "ended_by": "ourbot-vs-kimi-k3-1-pro-medium-1002a",
+            "order": "game start time (started_at), then game id"
+          },
+          "fastest_win": {
+            "turns": 16,
+            "games": [
+              "kimi-k3-1-pro-medium-vs-ourbot-1001b"
+            ]
+          },
+          "avg_turns": 21.3333,
+          "crits": 5,
+          "misses": 1
+        },
+        "quality": {
+          "model_calls": 148,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 53
+        },
+        "matchups": {
+          "best": {
+            "opponent": "ourbot",
+            "wins": 2,
+            "games": 6
+          },
+          "worst": {
+            "opponent": "ourbot",
+            "wins": 2,
+            "games": 6
+          }
+        }
+      }
+    }
+  ]
+}

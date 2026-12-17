@@ -1,0 +1,3441 @@
+{
+  "schema": "pokejev.players/1",
+  "season": "season-1",
+  "players": [
+    {
+      "id": "foul-play",
+      "name": "Foul Play",
+      "org": "Foul Play (pmariglia)",
+      "role": "reference",
+      "kind": "search",
+      "harness_spec": "foulplay",
+      "legacy_name": "FoulPlay",
+      "model": null,
+      "bot": {
+        "source_path": "third_party/foulplay-bridge/bridge.py",
+        "source_url": "https://github.com/pmariglia/foul-play/tree/8f541f80f91f960603673796559f796b10ccf0fb",
+        "lines": null,
+        "license": "GPL-3.0",
+        "budget": "50,000 MCTS iterations per sampled opponent state, single-threaded (poke-engine 0.0.48)",
+        "tuning_note": "Stock Foul Play at the pinned commit; the bridge fixes its search budget in iterations, not wall-clock time."
+      },
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 249,
+          "losses": 11,
+          "win_rate": 0.9577,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 125
+            },
+            "B": {
+              "games": 130,
+              "wins": 124
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.0,
+          "cost_per_game_usd": 0.0,
+          "cost_per_win_usd": 0.0,
+          "latency_ms": {
+            "median": 1024.0,
+            "p90": 2135
+          },
+          "tokens_in_per_call_median": null,
+          "model_calls": 0,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6094,
+          "free_decisions": 5336,
+          "forced_decisions": 0
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": null,
+        "switching": {
+          "switch_rate": 0.1413,
+          "menu_switch_share": 0.4094,
+          "voluntary_switches": 747,
+          "free_decisions_with_switch": 5287
+        },
+        "tera": {
+          "games_with_tera": 223,
+          "rate": 0.8577,
+          "median_turn": 13,
+          "most_terastallized": [
+            {
+              "species": "Grafaiai",
+              "count": 14
+            },
+            {
+              "species": "Gouging Fire",
+              "count": 12
+            },
+            {
+              "species": "Regirock",
+              "count": 11
+            }
+          ]
+        },
+        "moves": {
+          "total": 4297,
+          "most_used": [
+            {
+              "move": "Knock Off",
+              "uses": 234,
+              "share": 0.0545
+            },
+            {
+              "move": "Moonblast",
+              "uses": 134,
+              "share": 0.0312
+            },
+            {
+              "move": "Hurricane",
+              "uses": 123,
+              "share": 0.0286
+            }
+          ],
+          "signature": {
+            "move": "Weather Ball",
+            "uses": 41,
+            "share": 0.0095,
+            "rest_of_field_uses": 17,
+            "rest_of_field_share": 0.0003,
+            "lift": 30.717
+          },
+          "signature_runners_up": [
+            {
+              "move": "Sacred Fire",
+              "uses": 43,
+              "lift": 13.6916
+            },
+            {
+              "move": "Freeze-Dry",
+              "uses": 32,
+              "lift": 7.6899
+            },
+            {
+              "move": "Salt Cure",
+              "uses": 42,
+              "lift": 5.5721
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5444,
+          "most_used": [
+            {
+              "species": "Alcremie-Rainbow-Swirl",
+              "turns_on_field": 174,
+              "share": 0.032,
+              "rest_of_field_share": 0.0186
+            },
+            {
+              "species": "Florges",
+              "turns_on_field": 152,
+              "share": 0.0279,
+              "rest_of_field_share": 0.0181
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 148,
+              "share": 0.0272,
+              "rest_of_field_share": 0.0263
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 30,
+          "absorbed_per_game": 0.1154,
+          "avoidable": 1,
+          "avoidable_per_100_free": 0.0187,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 0,
+            "prankster_dark": 1,
+            "ability_only": 0
+          },
+          "ability_only_prompt_caveat": 0
+        },
+        "setup": {
+          "loops_3plus": 8,
+          "games_with_loop": 8,
+          "boosts_wasted_at_plus6": 2,
+          "games_with_wasted_boost": 1,
+          "longest_loop": {
+            "length": 5,
+            "pokemon": "Grafaiai",
+            "moves": [
+              "Swords Dance"
+            ],
+            "game": "d1-ultra-vs-foul-play-1007a",
+            "side": "p2",
+            "turns": [
+              9,
+              13
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 3,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 1529,
+          "kos_per_game": 5.8808,
+          "fainted_per_game": 2.0885,
+          "flawless_wins": 40,
+          "comebacks": 0,
+          "longest_win_streak": {
+            "length": 114,
+            "first_game": "foul-play-vs-d1-3-ultra-1003b",
+            "last_game": "mammoth-1-vs-foul-play-1008a",
+            "ended_by": "foul-play-vs-mammoth-1-1008b",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 9,
+            "games": [
+              "foul-play-vs-clef-2-1006b"
+            ]
+          },
+          "avg_turns": 20.9385,
+          "crits": 181,
+          "misses": 145
+        },
+        "quality": {
+          "model_calls": 0,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 0
+        },
+        "matchups": {
+          "best": {
+            "opponent": "gemini-decision-1",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "ourbot",
+            "wins": 17,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "ourbot",
+      "name": "OurBot",
+      "org": "PokeJev",
+      "role": "house",
+      "kind": "script",
+      "harness_spec": "ourbot",
+      "legacy_name": "OurBot",
+      "model": null,
+      "bot": {
+        "source_path": "pokejev/ourbot.py",
+        "source_url": null,
+        "lines": 327,
+        "license": "MIT",
+        "budget": "No search: one deterministic damage estimate per legal action",
+        "tuning_note": "Developed only on dev seeds 5001-5300 against SimpleHeuristics, Random, Foul Play and frozen copies of itself; no tournament seed was used."
+      },
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 202,
+          "losses": 58,
+          "win_rate": 0.7769,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 99
+            },
+            "B": {
+              "games": 130,
+              "wins": 103
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.0,
+          "cost_per_game_usd": 0.0,
+          "cost_per_win_usd": 0.0,
+          "latency_ms": {
+            "median": 4.0,
+            "p90": 10
+          },
+          "tokens_in_per_call_median": null,
+          "model_calls": 0,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6377,
+          "free_decisions": 5415,
+          "forced_decisions": 179
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": null,
+        "switching": {
+          "switch_rate": 0.097,
+          "menu_switch_share": 0.4406,
+          "voluntary_switches": 512,
+          "free_decisions_with_switch": 5277
+        },
+        "tera": {
+          "games_with_tera": 232,
+          "rate": 0.8923,
+          "median_turn": 5.0,
+          "most_terastallized": [
+            {
+              "species": "Dragapult",
+              "count": 16
+            },
+            {
+              "species": "Bellibolt",
+              "count": 13
+            },
+            {
+              "species": "Braviary-Hisui",
+              "count": 12
+            }
+          ]
+        },
+        "moves": {
+          "total": 4437,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 254,
+              "share": 0.0572
+            },
+            {
+              "move": "Moonblast",
+              "uses": 191,
+              "share": 0.043
+            },
+            {
+              "move": "Close Combat",
+              "uses": 184,
+              "share": 0.0415
+            }
+          ],
+          "signature": {
+            "move": "Volt Switch",
+            "uses": 43,
+            "share": 0.0097,
+            "rest_of_field_uses": 154,
+            "rest_of_field_share": 0.0028,
+            "lift": 3.4352
+          },
+          "signature_runners_up": [
+            {
+              "move": "Flip Turn",
+              "uses": 40,
+              "lift": 3.4175
+            },
+            {
+              "move": "Bullet Punch",
+              "uses": 27,
+              "lift": 3.3218
+            },
+            {
+              "move": "Triple Axel",
+              "uses": 26,
+              "lift": 2.7575
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5497,
+          "most_used": [
+            {
+              "species": "Vespiquen",
+              "turns_on_field": 210,
+              "share": 0.0382,
+              "rest_of_field_share": 0.0179
+            },
+            {
+              "species": "Regigigas",
+              "turns_on_field": 165,
+              "share": 0.03,
+              "rest_of_field_share": 0.0267
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 150,
+              "share": 0.0273,
+              "rest_of_field_share": 0.0242
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 76,
+          "absorbed_per_game": 0.2923,
+          "avoidable": 9,
+          "avoidable_per_100_free": 0.1662,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 0,
+            "prankster_dark": 2,
+            "ability_only": 7
+          },
+          "ability_only_prompt_caveat": 7
+        },
+        "setup": {
+          "loops_3plus": 1,
+          "games_with_loop": 1,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": {
+            "length": 4,
+            "pokemon": "Grafaiai",
+            "moves": [
+              "Swords Dance"
+            ],
+            "game": "gpt-6-luna-decisions-vs-ourbot-1007a",
+            "side": "p2",
+            "turns": [
+              11,
+              14
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 2,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 1397,
+          "kos_per_game": 5.3731,
+          "fainted_per_game": 3.0385,
+          "flawless_wins": 19,
+          "comebacks": 3,
+          "longest_win_streak": {
+            "length": 21,
+            "first_game": "ourbot-vs-d1-ultra-1002b",
+            "last_game": "ourbot-vs-gemini-decision-1-1002b",
+            "ended_by": "foul-play-vs-ourbot-1002a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 11,
+            "games": [
+              "ourbot-vs-simple-heuristics-1009b",
+              "simple-heuristics-vs-ourbot-1009a"
+            ]
+          },
+          "avg_turns": 21.1423,
+          "crits": 185,
+          "misses": 154
+        },
+        "quality": {
+          "model_calls": 0,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 0
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 3,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "simple-heuristics",
+      "name": "SimpleHeuristics",
+      "org": "poke-env",
+      "role": "reference",
+      "kind": "script",
+      "harness_spec": "heuristic",
+      "legacy_name": "SimpleHeuristics",
+      "model": null,
+      "bot": {
+        "source_path": "pokejev/agents.py",
+        "source_url": "https://github.com/hsahovic/poke-env",
+        "lines": null,
+        "license": "MIT",
+        "budget": "No search",
+        "tuning_note": "poke-env 0.17's SimpleHeuristicsPlayer, subclassed only so it can read its Tera type from the request."
+      },
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 162,
+          "losses": 98,
+          "win_rate": 0.6231,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 77
+            },
+            "B": {
+              "games": 130,
+              "wins": 85
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.0,
+          "cost_per_game_usd": 0.0,
+          "cost_per_win_usd": 0.0,
+          "latency_ms": {
+            "median": 0.0,
+            "p90": 0
+          },
+          "tokens_in_per_call_median": null,
+          "model_calls": 0,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6494,
+          "free_decisions": 5265,
+          "forced_decisions": 292
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": null,
+        "switching": {
+          "switch_rate": 0.0175,
+          "menu_switch_share": 0.4269,
+          "voluntary_switches": 86,
+          "free_decisions_with_switch": 4927
+        },
+        "tera": {
+          "games_with_tera": 259,
+          "rate": 0.9962,
+          "median_turn": 3,
+          "most_terastallized": [
+            {
+              "species": "Dragapult",
+              "count": 24
+            },
+            {
+              "species": "Iron Jugulis",
+              "count": 14
+            },
+            {
+              "species": "Altaria",
+              "count": 13
+            }
+          ]
+        },
+        "moves": {
+          "total": 4489,
+          "most_used": [
+            {
+              "move": "Gunk Shot",
+              "uses": 191,
+              "share": 0.0425
+            },
+            {
+              "move": "Earthquake",
+              "uses": 187,
+              "share": 0.0417
+            },
+            {
+              "move": "Body Slam",
+              "uses": 186,
+              "share": 0.0414
+            }
+          ],
+          "signature": {
+            "move": "Giga Impact",
+            "uses": 25,
+            "share": 0.0056,
+            "rest_of_field_uses": 38,
+            "rest_of_field_share": 0.0007,
+            "lift": 7.9926
+          },
+          "signature_runners_up": [
+            {
+              "move": "Population Bomb",
+              "uses": 26,
+              "lift": 6.3174
+            },
+            {
+              "move": "Triple Axel",
+              "uses": 44,
+              "lift": 5.4546
+            },
+            {
+              "move": "Supercell Slam",
+              "uses": 69,
+              "lift": 5.0196
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5402,
+          "most_used": [
+            {
+              "species": "Regigigas",
+              "turns_on_field": 178,
+              "share": 0.033,
+              "rest_of_field_share": 0.0265
+            },
+            {
+              "species": "Iron Jugulis",
+              "turns_on_field": 176,
+              "share": 0.0326,
+              "rest_of_field_share": 0.0213
+            },
+            {
+              "species": "Whimsicott",
+              "turns_on_field": 146,
+              "share": 0.027,
+              "rest_of_field_share": 0.0214
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 131,
+          "absorbed_per_game": 0.5038,
+          "avoidable": 40,
+          "avoidable_per_100_free": 0.7597,
+          "by_reason": {
+            "type_x0": 21,
+            "type_rule": 0,
+            "prankster_dark": 0,
+            "ability_only": 19
+          },
+          "ability_only_prompt_caveat": 19
+        },
+        "setup": {
+          "loops_3plus": 0,
+          "games_with_loop": 0,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": null
+        },
+        "blunders": {
+          "clearly_wrong": 21,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 1252,
+          "kos_per_game": 4.8154,
+          "fainted_per_game": 4.3923,
+          "flawless_wins": 5,
+          "comebacks": 11,
+          "longest_win_streak": {
+            "length": 12,
+            "first_game": "jev-1-14-vs-simple-heuristics-1004a",
+            "last_game": "gemini-decision-1-vs-simple-heuristics-1004b",
+            "ended_by": "simple-heuristics-vs-foul-play-1004a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 13,
+            "games": [
+              "pplx-decider-v1-3-vs-simple-heuristics-1009a"
+            ]
+          },
+          "avg_turns": 20.7769,
+          "crits": 212,
+          "misses": 189
+        },
+        "quality": {
+          "model_calls": 0,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 0
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 1,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "gemini-decision-1",
+      "name": "Gemini Decision 1",
+      "org": "Google",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:google/gemini-decision-1",
+      "legacy_name": "gemini-decision-1",
+      "model": {
+        "provider_slug": "google/gemini-decision-1",
+        "builds": [
+          {
+            "id": "google/gemini-decision-1-20261111",
+            "calls": 6659
+          }
+        ],
+        "price_input_per_mtok_usd": 0.1
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 149,
+          "losses": 111,
+          "win_rate": 0.5731,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 70
+            },
+            "B": {
+              "games": 130,
+              "wins": 79
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 1.286072,
+          "cost_per_game_usd": 0.004946,
+          "cost_per_win_usd": 0.008631,
+          "latency_ms": {
+            "median": 459,
+            "p90": 678
+          },
+          "tokens_in_per_call_median": 1930,
+          "model_calls": 6659,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6866,
+          "free_decisions": 5719,
+          "forced_decisions": 207
+        },
+        "conviction": {
+          "mean_p_chosen": 0.4834,
+          "mean_p_in_won_games": 0.4875,
+          "mean_p_in_lost_games": 0.478,
+          "share_top_ge_0_9": 0.0142
+        },
+        "spread_median": 0.756,
+        "tie_at_top_rate": 0.0,
+        "self_reported_confidence": {
+          "mean": 0.4873,
+          "equals_p_chosen_share": 1.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 234,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 1.0
+        },
+        "switching": {
+          "switch_rate": 0.1799,
+          "menu_switch_share": 0.418,
+          "voluntary_switches": 983,
+          "free_decisions_with_switch": 5463
+        },
+        "tera": {
+          "games_with_tera": 241,
+          "rate": 0.9269,
+          "median_turn": 6,
+          "most_terastallized": [
+            {
+              "species": "Altaria",
+              "count": 13
+            },
+            {
+              "species": "Gouging Fire",
+              "count": 13
+            },
+            {
+              "species": "Iron Jugulis",
+              "count": 13
+            }
+          ]
+        },
+        "moves": {
+          "total": 4140,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 268,
+              "share": 0.0647
+            },
+            {
+              "move": "Moonblast",
+              "uses": 214,
+              "share": 0.0517
+            },
+            {
+              "move": "Knock Off",
+              "uses": 176,
+              "share": 0.0425
+            }
+          ],
+          "signature": {
+            "move": "Sacred Fire",
+            "uses": 23,
+            "share": 0.0056,
+            "rest_of_field_uses": 60,
+            "rest_of_field_share": 0.0011,
+            "lift": 5.0819
+          },
+          "signature_runners_up": [
+            {
+              "move": "Aqua Jet",
+              "uses": 22,
+              "lift": 4.2891
+            },
+            {
+              "move": "Grassy Glide",
+              "uses": 24,
+              "lift": 3.2139
+            },
+            {
+              "move": "Play Rough",
+              "uses": 25,
+              "lift": 2.933
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5770,
+          "most_used": [
+            {
+              "species": "Whimsicott",
+              "turns_on_field": 167,
+              "share": 0.0289,
+              "rest_of_field_share": 0.0212
+            },
+            {
+              "species": "Vespiquen",
+              "turns_on_field": 153,
+              "share": 0.0265,
+              "rest_of_field_share": 0.0188
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 136,
+              "share": 0.0236,
+              "rest_of_field_share": 0.0266
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 53,
+          "absorbed_per_game": 0.2038,
+          "avoidable": 11,
+          "avoidable_per_100_free": 0.1923,
+          "by_reason": {
+            "type_x0": 4,
+            "type_rule": 2,
+            "prankster_dark": 2,
+            "ability_only": 3
+          },
+          "ability_only_prompt_caveat": 3
+        },
+        "setup": {
+          "loops_3plus": 3,
+          "games_with_loop": 3,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": {
+            "length": 6,
+            "pokemon": "Alcremie-Rainbow-Swirl",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "gemini-decision-1-vs-d1-3-ultra-1003b",
+            "side": "p1",
+            "turns": [
+              4,
+              9
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 8,
+          "mean_p_when_clearly_wrong": 0.3981,
+          "worst": {
+            "decision": "foul-play-vs-gemini-decision-1-1003b/p2/15",
+            "game": "foul-play-vs-gemini-decision-1-1003b",
+            "side": "p2",
+            "seq": 15,
+            "turn": 13,
+            "label": "Use Dragon Tail (Dragon, Physical, BP 60, acc 90%, PP 15/16)",
+            "p": 0.6228,
+            "kind": "avoidable_immunity:type_x0",
+            "why_visible": "Dragon Tail (Dragon, Physical, BP 60, acc 90%) x0 vs alcremierainbowswirl",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1214,
+          "kos_per_game": 4.6692,
+          "fainted_per_game": 3.9615,
+          "flawless_wins": 15,
+          "comebacks": 4,
+          "longest_win_streak": {
+            "length": 11,
+            "first_game": "gemini-decision-1-vs-gpt-6-luna-decisions-1001b",
+            "last_game": "gemini-decision-1-vs-mammoth-1-1002b",
+            "ended_by": "clef-vs-gemini-decision-1-1002a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 13,
+            "games": [
+              "random-vs-gemini-decision-1-1001a"
+            ]
+          },
+          "avg_turns": 22.1923,
+          "crits": 150,
+          "misses": 108
+        },
+        "quality": {
+          "model_calls": 6659,
+          "calls_with_level_bug": 1219,
+          "calls_with_side_condition_bug": 1089
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 0,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "mammoth-1",
+      "name": "Mammoth 1",
+      "org": "Baseten",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:baseten/mammoth-1",
+      "legacy_name": "mammoth-1",
+      "model": {
+        "provider_slug": "baseten/mammoth-1",
+        "builds": [
+          {
+            "id": "baseten/mammoth-1-20261021",
+            "calls": 6291
+          }
+        ],
+        "price_input_per_mtok_usd": 0.1
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 144,
+          "losses": 116,
+          "win_rate": 0.5538,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 65
+            },
+            "B": {
+              "games": 130,
+              "wins": 79
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 1.236028,
+          "cost_per_game_usd": 0.004754,
+          "cost_per_win_usd": 0.008584,
+          "latency_ms": {
+            "median": 524,
+            "p90": 703
+          },
+          "tokens_in_per_call_median": 1970,
+          "model_calls": 6291,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6566,
+          "free_decisions": 5370,
+          "forced_decisions": 275
+        },
+        "conviction": {
+          "mean_p_chosen": 0.3974,
+          "mean_p_in_won_games": 0.4077,
+          "mean_p_in_lost_games": 0.385,
+          "share_top_ge_0_9": 0.0002
+        },
+        "spread_median": 0.8012,
+        "tie_at_top_rate": 0.0,
+        "self_reported_confidence": {
+          "mean": 0.3083,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 202,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 0.8564
+        },
+        "switching": {
+          "switch_rate": 0.1434,
+          "menu_switch_share": 0.3684,
+          "voluntary_switches": 731,
+          "free_decisions_with_switch": 5099
+        },
+        "tera": {
+          "games_with_tera": 183,
+          "rate": 0.7038,
+          "median_turn": 9,
+          "most_terastallized": [
+            {
+              "species": "Regirock",
+              "count": 11
+            },
+            {
+              "species": "Lokix",
+              "count": 10
+            },
+            {
+              "species": "Altaria",
+              "count": 8
+            }
+          ]
+        },
+        "moves": {
+          "total": 3999,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 296,
+              "share": 0.074
+            },
+            {
+              "move": "Close Combat",
+              "uses": 175,
+              "share": 0.0438
+            },
+            {
+              "move": "Moonblast",
+              "uses": 137,
+              "share": 0.0343
+            }
+          ],
+          "signature": {
+            "move": "Beat Up",
+            "uses": 27,
+            "share": 0.0068,
+            "rest_of_field_uses": 16,
+            "rest_of_field_share": 0.0003,
+            "lift": 23.2199
+          },
+          "signature_runners_up": [
+            {
+              "move": "Meteor Beam",
+              "uses": 78,
+              "lift": 3.4181
+            },
+            {
+              "move": "Leech Life",
+              "uses": 32,
+              "lift": 2.6054
+            },
+            {
+              "move": "Encore",
+              "uses": 86,
+              "lift": 2.4101
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5501,
+          "most_used": [
+            {
+              "species": "Regigigas",
+              "turns_on_field": 166,
+              "share": 0.0302,
+              "rest_of_field_share": 0.0267
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 149,
+              "share": 0.0271,
+              "rest_of_field_share": 0.0263
+            },
+            {
+              "species": "Iron Jugulis",
+              "turns_on_field": 147,
+              "share": 0.0267,
+              "rest_of_field_share": 0.0217
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 114,
+          "absorbed_per_game": 0.4385,
+          "avoidable": 42,
+          "avoidable_per_100_free": 0.7821,
+          "by_reason": {
+            "type_x0": 0,
+            "type_rule": 21,
+            "prankster_dark": 11,
+            "ability_only": 10
+          },
+          "ability_only_prompt_caveat": 10
+        },
+        "setup": {
+          "loops_3plus": 1,
+          "games_with_loop": 1,
+          "boosts_wasted_at_plus6": 1,
+          "games_with_wasted_boost": 1,
+          "longest_loop": {
+            "length": 5,
+            "pokemon": "Alcremie-Rainbow-Swirl",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "mammoth-1-vs-d1-ultra-1003b",
+            "side": "p1",
+            "turns": [
+              8,
+              12
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 33,
+          "mean_p_when_clearly_wrong": 0.3678,
+          "worst": {
+            "decision": "random-vs-mammoth-1-1002b/p2/23",
+            "game": "random-vs-mammoth-1-1002b",
+            "side": "p2",
+            "seq": 23,
+            "turn": 21,
+            "label": "Use Thunder Wave (Electric, Status, BP -, acc 90%, PP 31/32)",
+            "p": 0.5382,
+            "kind": "avoidable_immunity:prankster_dark",
+            "why_visible": "- [ACTIVE] grimmsnarl L83 (Dark/Fairy) | 100% HP",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1193,
+          "kos_per_game": 4.5885,
+          "fainted_per_game": 4.2269,
+          "flawless_wins": 6,
+          "comebacks": 10,
+          "longest_win_streak": {
+            "length": 9,
+            "first_game": "clef-vs-mammoth-1-1009b",
+            "last_game": "gpt-6-luna-decisions-vs-mammoth-1-1009b",
+            "ended_by": "mammoth-1-vs-microsoft-decision-1-1-1009a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 11,
+            "games": [
+              "clef-vs-mammoth-1-1010b"
+            ]
+          },
+          "avg_turns": 21.1577,
+          "crits": 173,
+          "misses": 112
+        },
+        "quality": {
+          "model_calls": 6291,
+          "calls_with_level_bug": 1091,
+          "calls_with_side_condition_bug": 1188
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 19,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 2,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "gpt-6-luna-decisions",
+      "name": "GPT-6 Luna Decisions",
+      "org": "OpenAI",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:openai/gpt-6-luna-decisions",
+      "legacy_name": "gpt-6-luna-decisions",
+      "model": {
+        "provider_slug": "openai/gpt-6-luna-decisions",
+        "builds": [
+          {
+            "id": "openai/gpt-6-luna-decisions-20261006",
+            "calls": 6878
+          }
+        ],
+        "price_input_per_mtok_usd": 0.1
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 127,
+          "losses": 133,
+          "win_rate": 0.4885,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 58
+            },
+            "B": {
+              "games": 130,
+              "wins": 69
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 1.190321,
+          "cost_per_game_usd": 0.004578,
+          "cost_per_win_usd": 0.009373,
+          "latency_ms": {
+            "median": 288.0,
+            "p90": 369
+          },
+          "tokens_in_per_call_median": 1747.5,
+          "model_calls": 6878,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 7063,
+          "free_decisions": 5982,
+          "forced_decisions": 185
+        },
+        "conviction": {
+          "mean_p_chosen": 0.5593,
+          "mean_p_in_won_games": 0.5831,
+          "mean_p_in_lost_games": 0.534,
+          "share_top_ge_0_9": 0.1234
+        },
+        "spread_median": 0.6329,
+        "tie_at_top_rate": 0.0132,
+        "self_reported_confidence": {
+          "mean": 0.5081,
+          "equals_p_chosen_share": 0.0631
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 264,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 1.0
+        },
+        "switching": {
+          "switch_rate": 0.1577,
+          "menu_switch_share": 0.3471,
+          "voluntary_switches": 904,
+          "free_decisions_with_switch": 5732
+        },
+        "tera": {
+          "games_with_tera": 50,
+          "rate": 0.1923,
+          "median_turn": 12.0,
+          "most_terastallized": [
+            {
+              "species": "Gouging Fire",
+              "count": 5
+            },
+            {
+              "species": "Pelipper",
+              "count": 5
+            },
+            {
+              "species": "Rillaboom",
+              "count": 4
+            }
+          ]
+        },
+        "moves": {
+          "total": 4424,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 368,
+              "share": 0.0832
+            },
+            {
+              "move": "Moonblast",
+              "uses": 201,
+              "share": 0.0454
+            },
+            {
+              "move": "Knock Off",
+              "uses": 176,
+              "share": 0.0398
+            }
+          ],
+          "signature": {
+            "move": "Scald",
+            "uses": 92,
+            "share": 0.0208,
+            "rest_of_field_uses": 317,
+            "rest_of_field_share": 0.0058,
+            "lift": 3.5819
+          },
+          "signature_runners_up": [
+            {
+              "move": "Aqua Jet",
+              "uses": 20,
+              "lift": 3.5263
+            },
+            {
+              "move": "Giga Drain",
+              "uses": 69,
+              "lift": 3.366
+            },
+            {
+              "move": "Grass Knot",
+              "uses": 21,
+              "lift": 2.7573
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 6005,
+          "most_used": [
+            {
+              "species": "Volbeat",
+              "turns_on_field": 178,
+              "share": 0.0296,
+              "rest_of_field_share": 0.018
+            },
+            {
+              "species": "Whimsicott",
+              "turns_on_field": 148,
+              "share": 0.0246,
+              "rest_of_field_share": 0.0216
+            },
+            {
+              "species": "Regigigas",
+              "turns_on_field": 136,
+              "share": 0.0226,
+              "rest_of_field_share": 0.0272
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 133,
+          "absorbed_per_game": 0.5115,
+          "avoidable": 68,
+          "avoidable_per_100_free": 1.1367,
+          "by_reason": {
+            "type_x0": 31,
+            "type_rule": 18,
+            "prankster_dark": 8,
+            "ability_only": 11
+          },
+          "ability_only_prompt_caveat": 11
+        },
+        "setup": {
+          "loops_3plus": 0,
+          "games_with_loop": 0,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": null
+        },
+        "blunders": {
+          "clearly_wrong": 57,
+          "mean_p_when_clearly_wrong": 0.4451,
+          "worst": {
+            "decision": "mammoth-1-vs-gpt-6-luna-decisions-1008a/p2/20",
+            "game": "mammoth-1-vs-gpt-6-luna-decisions-1008a",
+            "side": "p2",
+            "seq": 20,
+            "turn": 20,
+            "label": "Use Moongeist Beam (Ghost, Special, BP 100, acc 100%, PP 8/8)",
+            "p": 0.91,
+            "kind": "avoidable_immunity:type_x0",
+            "why_visible": "Moongeist Beam (Ghost, Special, BP 100, acc 100%) x0 vs regigigas",
+            "result": "won"
+          }
+        },
+        "results": {
+          "kos": 1163,
+          "kos_per_game": 4.4731,
+          "fainted_per_game": 4.3308,
+          "flawless_wins": 5,
+          "comebacks": 6,
+          "longest_win_streak": {
+            "length": 9,
+            "first_game": "d1-ultra-vs-gpt-6-luna-decisions-1001a",
+            "last_game": "jev-1-14-vs-gpt-6-luna-decisions-1001a",
+            "ended_by": "gpt-6-luna-decisions-vs-jev-1-14-1001b",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 13,
+            "games": [
+              "gpt-6-luna-decisions-vs-simple-heuristics-1001a"
+            ]
+          },
+          "avg_turns": 23.0962,
+          "crits": 195,
+          "misses": 87
+        },
+        "quality": {
+          "model_calls": 6878,
+          "calls_with_level_bug": 1321,
+          "calls_with_side_condition_bug": 1409
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 1,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "d1-ultra",
+      "name": "d1-ultra",
+      "org": "Liquid AI",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:liquid/d1-ultra",
+      "legacy_name": "d1-ultra",
+      "model": {
+        "provider_slug": "liquid/d1-ultra",
+        "builds": [
+          {
+            "id": "liquid/d1-ultra-20261015",
+            "calls": 6656
+          }
+        ],
+        "price_input_per_mtok_usd": 0.042
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 126,
+          "losses": 134,
+          "win_rate": 0.4846,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 56
+            },
+            "B": {
+              "games": 130,
+              "wins": 70
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.466623,
+          "cost_per_game_usd": 0.001795,
+          "cost_per_win_usd": 0.003703,
+          "latency_ms": {
+            "median": 481.0,
+            "p90": 546
+          },
+          "tokens_in_per_call_median": 1683.0,
+          "model_calls": 6656,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6898,
+          "free_decisions": 5756,
+          "forced_decisions": 242
+        },
+        "conviction": {
+          "mean_p_chosen": 0.3532,
+          "mean_p_in_won_games": 0.3705,
+          "mean_p_in_lost_games": 0.3359,
+          "share_top_ge_0_9": 0.0
+        },
+        "spread_median": 0.8705,
+        "tie_at_top_rate": 0.0337,
+        "self_reported_confidence": {
+          "mean": 0.2709,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 242,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 1.0
+        },
+        "switching": {
+          "switch_rate": 0.1095,
+          "menu_switch_share": 0.3311,
+          "voluntary_switches": 598,
+          "free_decisions_with_switch": 5463
+        },
+        "tera": {
+          "games_with_tera": 87,
+          "rate": 0.3346,
+          "median_turn": 16,
+          "most_terastallized": [
+            {
+              "species": "Stonjourner",
+              "count": 6
+            },
+            {
+              "species": "Hypno",
+              "count": 5
+            },
+            {
+              "species": "Regirock",
+              "count": 5
+            }
+          ]
+        },
+        "moves": {
+          "total": 4409,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 330,
+              "share": 0.0748
+            },
+            {
+              "move": "Moonblast",
+              "uses": 247,
+              "share": 0.056
+            },
+            {
+              "move": "Close Combat",
+              "uses": 167,
+              "share": 0.0379
+            }
+          ],
+          "signature": {
+            "move": "Soft-Boiled",
+            "uses": 40,
+            "share": 0.0091,
+            "rest_of_field_uses": 61,
+            "rest_of_field_share": 0.0011,
+            "lift": 8.1229
+          },
+          "signature_runners_up": [
+            {
+              "move": "Curse",
+              "uses": 35,
+              "lift": 3.4138
+            },
+            {
+              "move": "Bullet Punch",
+              "uses": 23,
+              "lift": 2.7395
+            },
+            {
+              "move": "Spirit Break",
+              "uses": 46,
+              "lift": 2.6259
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5852,
+          "most_used": [
+            {
+              "species": "Regigigas",
+              "turns_on_field": 213,
+              "share": 0.0364,
+              "rest_of_field_share": 0.0262
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 176,
+              "share": 0.0301,
+              "rest_of_field_share": 0.0261
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 169,
+              "share": 0.0289,
+              "rest_of_field_share": 0.0241
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 172,
+          "absorbed_per_game": 0.6615,
+          "avoidable": 88,
+          "avoidable_per_100_free": 1.5288,
+          "by_reason": {
+            "type_x0": 46,
+            "type_rule": 22,
+            "prankster_dark": 6,
+            "ability_only": 14
+          },
+          "ability_only_prompt_caveat": 13
+        },
+        "setup": {
+          "loops_3plus": 7,
+          "games_with_loop": 7,
+          "boosts_wasted_at_plus6": 28,
+          "games_with_wasted_boost": 2,
+          "longest_loop": {
+            "length": 32,
+            "pokemon": "Alcremie-Rainbow-Swirl",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "d1-ultra-vs-ourbot-1003a",
+            "side": "p1",
+            "turns": [
+              18,
+              49
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 102,
+          "mean_p_when_clearly_wrong": 0.2899,
+          "worst": {
+            "decision": "foul-play-vs-d1-ultra-1007b/p2/23",
+            "game": "foul-play-vs-d1-ultra-1007b",
+            "side": "p2",
+            "seq": 23,
+            "turn": 19,
+            "label": "Terastallize into Steel type, then use Thunder Wave",
+            "p": 0.5855,
+            "kind": "avoidable_immunity:prankster_dark",
+            "why_visible": "- [ACTIVE] grafaiai L86 (Dark) | 100% HP | TERASTALLIZED (Dark)",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1117,
+          "kos_per_game": 4.2962,
+          "fainted_per_game": 4.4731,
+          "flawless_wins": 2,
+          "comebacks": 3,
+          "longest_win_streak": {
+            "length": 12,
+            "first_game": "d1-ultra-vs-random-1006a",
+            "last_game": "jev-1-14-vs-d1-ultra-1007b",
+            "ended_by": "d1-ultra-vs-pplx-decider-v1-3-1007a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 12,
+            "games": [
+              "d1-ultra-vs-gpt-6-luna-decisions-1007a"
+            ]
+          },
+          "avg_turns": 22.5077,
+          "crits": 165,
+          "misses": 103
+        },
+        "quality": {
+          "model_calls": 6656,
+          "calls_with_level_bug": 1200,
+          "calls_with_side_condition_bug": 1217
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 19,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 0,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "microsoft-decision-1-1",
+      "name": "Microsoft Decision 1.1",
+      "org": "Microsoft",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:microsoft/microsoft-decision-1.1",
+      "legacy_name": "microsoft-decision-1.1",
+      "model": {
+        "provider_slug": "microsoft/microsoft-decision-1.1",
+        "builds": [
+          {
+            "id": "microsoft/microsoft-decision-1.1-20261117",
+            "calls": 6524
+          }
+        ],
+        "price_input_per_mtok_usd": 0.042
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 123,
+          "losses": 137,
+          "win_rate": 0.4731,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 55
+            },
+            "B": {
+              "games": 130,
+              "wins": 68
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.501796,
+          "cost_per_game_usd": 0.00193,
+          "cost_per_win_usd": 0.00408,
+          "latency_ms": {
+            "median": 563.0,
+            "p90": 626
+          },
+          "tokens_in_per_call_median": 1831.0,
+          "model_calls": 6524,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6742,
+          "free_decisions": 5621,
+          "forced_decisions": 218
+        },
+        "conviction": {
+          "mean_p_chosen": 0.4545,
+          "mean_p_in_won_games": 0.4681,
+          "mean_p_in_lost_games": 0.4422,
+          "share_top_ge_0_9": 0.0185
+        },
+        "spread_median": 0.7842,
+        "tie_at_top_rate": 0.0,
+        "self_reported_confidence": {
+          "mean": 0.358,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 249,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 0.988
+        },
+        "switching": {
+          "switch_rate": 0.1442,
+          "menu_switch_share": 0.4126,
+          "voluntary_switches": 775,
+          "free_decisions_with_switch": 5374
+        },
+        "tera": {
+          "games_with_tera": 255,
+          "rate": 0.9808,
+          "median_turn": 5,
+          "most_terastallized": [
+            {
+              "species": "Altaria",
+              "count": 13
+            },
+            {
+              "species": "Garganacl",
+              "count": 13
+            },
+            {
+              "species": "Quaquaval",
+              "count": 13
+            }
+          ]
+        },
+        "moves": {
+          "total": 4203,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 377,
+              "share": 0.0897
+            },
+            {
+              "move": "Moonblast",
+              "uses": 200,
+              "share": 0.0476
+            },
+            {
+              "move": "Body Press",
+              "uses": 148,
+              "share": 0.0352
+            }
+          ],
+          "signature": {
+            "move": "Grass Knot",
+            "uses": 23,
+            "share": 0.0055,
+            "rest_of_field_uses": 92,
+            "rest_of_field_share": 0.0017,
+            "lift": 3.2609
+          },
+          "signature_runners_up": [
+            {
+              "move": "Taunt",
+              "uses": 21,
+              "lift": 2.7391
+            },
+            {
+              "move": "Bullet Punch",
+              "uses": 22,
+              "lift": 2.7329
+            },
+            {
+              "move": "Heat Crash",
+              "uses": 35,
+              "lift": 2.6389
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5678,
+          "most_used": [
+            {
+              "species": "Regigigas",
+              "turns_on_field": 149,
+              "share": 0.0262,
+              "rest_of_field_share": 0.0269
+            },
+            {
+              "species": "Swalot",
+              "turns_on_field": 126,
+              "share": 0.0222,
+              "rest_of_field_share": 0.0179
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 124,
+              "share": 0.0218,
+              "rest_of_field_share": 0.0267
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 80,
+          "absorbed_per_game": 0.3077,
+          "avoidable": 16,
+          "avoidable_per_100_free": 0.2846,
+          "by_reason": {
+            "type_x0": 1,
+            "type_rule": 9,
+            "prankster_dark": 5,
+            "ability_only": 1
+          },
+          "ability_only_prompt_caveat": 1
+        },
+        "setup": {
+          "loops_3plus": 3,
+          "games_with_loop": 3,
+          "boosts_wasted_at_plus6": 3,
+          "games_with_wasted_boost": 1,
+          "longest_loop": {
+            "length": 4,
+            "pokemon": "Grafaiai",
+            "moves": [
+              "Swords Dance"
+            ],
+            "game": "clef-2-vs-microsoft-decision-1-1-1007a",
+            "side": "p2",
+            "turns": [
+              13,
+              16
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 18,
+          "mean_p_when_clearly_wrong": 0.3303,
+          "worst": {
+            "decision": "microsoft-decision-1-1-vs-mammoth-1-1010b/p1/9",
+            "game": "microsoft-decision-1-1-vs-mammoth-1-1010b",
+            "side": "p1",
+            "seq": 9,
+            "turn": 7,
+            "label": "Use Spore (Grass, Status, BP -, acc 100%, PP 23/24)",
+            "p": 0.4453,
+            "kind": "avoidable_immunity:type_rule",
+            "why_visible": "- [ACTIVE] rillaboom L79 (Grass) | 100% HP",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1127,
+          "kos_per_game": 4.3346,
+          "fainted_per_game": 4.4462,
+          "flawless_wins": 7,
+          "comebacks": 6,
+          "longest_win_streak": {
+            "length": 6,
+            "first_game": "microsoft-decision-1-1-vs-mammoth-1-1003b",
+            "last_game": "jev-1-14-vs-microsoft-decision-1-1-1003a",
+            "ended_by": "microsoft-decision-1-1-vs-jev-1-14-1003b",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 10,
+            "games": [
+              "microsoft-decision-1-1-vs-random-1010a"
+            ]
+          },
+          "avg_turns": 21.8385,
+          "crits": 153,
+          "misses": 118
+        },
+        "quality": {
+          "model_calls": 6524,
+          "calls_with_level_bug": 1229,
+          "calls_with_side_condition_bug": 939
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 19,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 2,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "jev-1-14",
+      "name": "Jev 1.14",
+      "org": "TypeSafe AI",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:typesafe/jev-1.14",
+      "legacy_name": "jev-1.14",
+      "model": {
+        "provider_slug": "typesafe/jev-1.14",
+        "builds": [
+          {
+            "id": "typesafe/jev-1.14-20261014",
+            "calls": 6558
+          }
+        ],
+        "price_input_per_mtok_usd": 0.042
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 121,
+          "losses": 139,
+          "win_rate": 0.4654,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 56
+            },
+            "B": {
+              "games": 130,
+              "wins": 65
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.606227,
+          "cost_per_game_usd": 0.002332,
+          "cost_per_win_usd": 0.00501,
+          "latency_ms": {
+            "median": 347.0,
+            "p90": 403
+          },
+          "tokens_in_per_call_median": 2193.0,
+          "model_calls": 6558,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6795,
+          "free_decisions": 5672,
+          "forced_decisions": 237
+        },
+        "conviction": {
+          "mean_p_chosen": 0.3745,
+          "mean_p_in_won_games": 0.3864,
+          "mean_p_in_lost_games": 0.3636,
+          "share_top_ge_0_9": 0.0005
+        },
+        "spread_median": 0.8401,
+        "tie_at_top_rate": 0.0282,
+        "self_reported_confidence": {
+          "mean": 0.2929,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 200,
+          "same_choice_share": 0.85,
+          "identical_probabilities_share": 0.0
+        },
+        "switching": {
+          "switch_rate": 0.1283,
+          "menu_switch_share": 0.3949,
+          "voluntary_switches": 697,
+          "free_decisions_with_switch": 5432
+        },
+        "tera": {
+          "games_with_tera": 221,
+          "rate": 0.85,
+          "median_turn": 7,
+          "most_terastallized": [
+            {
+              "species": "Iron Jugulis",
+              "count": 24
+            },
+            {
+              "species": "Ambipom",
+              "count": 13
+            },
+            {
+              "species": "Arbok",
+              "count": 13
+            }
+          ]
+        },
+        "moves": {
+          "total": 4272,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 351,
+              "share": 0.0822
+            },
+            {
+              "move": "Moonblast",
+              "uses": 221,
+              "share": 0.0517
+            },
+            {
+              "move": "Body Press",
+              "uses": 159,
+              "share": 0.0372
+            }
+          ],
+          "signature": {
+            "move": "Flamethrower",
+            "uses": 57,
+            "share": 0.0133,
+            "rest_of_field_uses": 115,
+            "rest_of_field_share": 0.0021,
+            "lift": 6.3526
+          },
+          "signature_runners_up": [
+            {
+              "move": "Triple Axel",
+              "uses": 30,
+              "lift": 3.433
+            },
+            {
+              "move": "Double Shock",
+              "uses": 20,
+              "lift": 2.4182
+            },
+            {
+              "move": "Meteor Beam",
+              "uses": 59,
+              "lift": 2.2708
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5758,
+          "most_used": [
+            {
+              "species": "Iron Jugulis",
+              "turns_on_field": 225,
+              "share": 0.0391,
+              "rest_of_field_share": 0.0208
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 153,
+              "share": 0.0266,
+              "rest_of_field_share": 0.0243
+            },
+            {
+              "species": "Volbeat",
+              "turns_on_field": 136,
+              "share": 0.0236,
+              "rest_of_field_share": 0.0185
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 103,
+          "absorbed_per_game": 0.3962,
+          "avoidable": 32,
+          "avoidable_per_100_free": 0.5642,
+          "by_reason": {
+            "type_x0": 18,
+            "type_rule": 7,
+            "prankster_dark": 1,
+            "ability_only": 6
+          },
+          "ability_only_prompt_caveat": 6
+        },
+        "setup": {
+          "loops_3plus": 3,
+          "games_with_loop": 3,
+          "boosts_wasted_at_plus6": 3,
+          "games_with_wasted_boost": 2,
+          "longest_loop": {
+            "length": 7,
+            "pokemon": "Alcremie-Rainbow-Swirl",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "jev-1-14-vs-foul-play-1003a",
+            "side": "p1",
+            "turns": [
+              17,
+              23
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 29,
+          "mean_p_when_clearly_wrong": 0.2607,
+          "worst": {
+            "decision": "gpt-6-luna-decisions-vs-jev-1-14-1010b/p2/8",
+            "game": "gpt-6-luna-decisions-vs-jev-1-14-1010b",
+            "side": "p2",
+            "seq": 8,
+            "turn": 7,
+            "label": "Use Close Combat (Fighting, Physical, BP 120, acc 100%, PP 6/8)",
+            "p": 0.47,
+            "kind": "avoidable_immunity:type_x0",
+            "why_visible": "Close Combat (Fighting, Physical, BP 120, acc 100%) x0 vs dragapult",
+            "result": "won"
+          }
+        },
+        "results": {
+          "kos": 1129,
+          "kos_per_game": 4.3423,
+          "fainted_per_game": 4.4038,
+          "flawless_wins": 10,
+          "comebacks": 4,
+          "longest_win_streak": {
+            "length": 8,
+            "first_game": "jev-1-14-vs-gpt-6-luna-decisions-1002a",
+            "last_game": "jev-1-14-vs-d1-3-ultra-1003b",
+            "ended_by": "d1-ultra-vs-jev-1-14-1003a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 10,
+            "games": [
+              "jev-1-14-vs-clef-1010b"
+            ]
+          },
+          "avg_turns": 22.1462,
+          "crits": 154,
+          "misses": 114
+        },
+        "quality": {
+          "model_calls": 6558,
+          "calls_with_level_bug": 1232,
+          "calls_with_side_condition_bug": 771
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 0,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "pplx-decider-v1-3",
+      "name": "Perplexity Decider v1.3",
+      "org": "Perplexity",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:perplexity/pplx-decider-v1.3:free",
+      "legacy_name": "pplx-decider-v1.3:free",
+      "model": {
+        "provider_slug": "perplexity/pplx-decider-v1.3:free",
+        "builds": [
+          {
+            "id": "perplexity/pplx-decider-v1.3-20261112",
+            "calls": 6509
+          }
+        ],
+        "price_input_per_mtok_usd": 0.0
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 115,
+          "losses": 145,
+          "win_rate": 0.4423,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 53
+            },
+            "B": {
+              "games": 130,
+              "wins": 62
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.0,
+          "cost_per_game_usd": 0.0,
+          "cost_per_win_usd": 0.0,
+          "latency_ms": {
+            "median": 464,
+            "p90": 605
+          },
+          "tokens_in_per_call_median": 1956,
+          "model_calls": 6509,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 6736,
+          "free_decisions": 5633,
+          "forced_decisions": 227
+        },
+        "conviction": {
+          "mean_p_chosen": 0.4683,
+          "mean_p_in_won_games": 0.4831,
+          "mean_p_in_lost_games": 0.4559,
+          "share_top_ge_0_9": 0.0131
+        },
+        "spread_median": 0.7429,
+        "tie_at_top_rate": 0.0,
+        "self_reported_confidence": {
+          "mean": 0.3997,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 229,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 0.8341
+        },
+        "switching": {
+          "switch_rate": 0.1969,
+          "menu_switch_share": 0.375,
+          "voluntary_switches": 1055,
+          "free_decisions_with_switch": 5358
+        },
+        "tera": {
+          "games_with_tera": 209,
+          "rate": 0.8038,
+          "median_turn": 11,
+          "most_terastallized": [
+            {
+              "species": "Regirock",
+              "count": 14
+            },
+            {
+              "species": "Hypno",
+              "count": 12
+            },
+            {
+              "species": "Gogoat",
+              "count": 9
+            }
+          ]
+        },
+        "moves": {
+          "total": 3871,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 331,
+              "share": 0.0855
+            },
+            {
+              "move": "Moonblast",
+              "uses": 211,
+              "share": 0.0545
+            },
+            {
+              "move": "Body Press",
+              "uses": 147,
+              "share": 0.038
+            }
+          ],
+          "signature": {
+            "move": "Focus Blast",
+            "uses": 110,
+            "share": 0.0284,
+            "rest_of_field_uses": 606,
+            "rest_of_field_share": 0.011,
+            "lift": 2.5863
+          },
+          "signature_runners_up": [
+            {
+              "move": "Double-Edge",
+              "uses": 25,
+              "lift": 2.5812
+            },
+            {
+              "move": "Dragon Energy",
+              "uses": 32,
+              "lift": 2.4645
+            },
+            {
+              "move": "High Jump Kick",
+              "uses": 28,
+              "lift": 2.4626
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5703,
+          "most_used": [
+            {
+              "species": "Regirock",
+              "turns_on_field": 158,
+              "share": 0.0277,
+              "rest_of_field_share": 0.0263
+            },
+            {
+              "species": "Volbeat",
+              "turns_on_field": 148,
+              "share": 0.026,
+              "rest_of_field_share": 0.0183
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 147,
+              "share": 0.0258,
+              "rest_of_field_share": 0.0243
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 100,
+          "absorbed_per_game": 0.3846,
+          "avoidable": 23,
+          "avoidable_per_100_free": 0.4083,
+          "by_reason": {
+            "type_x0": 1,
+            "type_rule": 8,
+            "prankster_dark": 6,
+            "ability_only": 8
+          },
+          "ability_only_prompt_caveat": 8
+        },
+        "setup": {
+          "loops_3plus": 3,
+          "games_with_loop": 2,
+          "boosts_wasted_at_plus6": 19,
+          "games_with_wasted_boost": 2,
+          "longest_loop": {
+            "length": 12,
+            "pokemon": "Alcremie-Rainbow-Swirl",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "pplx-decider-v1-3-vs-microsoft-decision-1-1-1003a",
+            "side": "p1",
+            "turns": [
+              35,
+              46
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 34,
+          "mean_p_when_clearly_wrong": 0.3779,
+          "worst": {
+            "decision": "pplx-decider-v1-3-vs-microsoft-decision-1-1-1010a/p1/22",
+            "game": "pplx-decider-v1-3-vs-microsoft-decision-1-1-1010a",
+            "side": "p1",
+            "seq": 22,
+            "turn": 18,
+            "label": "Use Spore (Grass, Status, BP -, acc 100%, PP 23/24)",
+            "p": 0.7448,
+            "kind": "avoidable_immunity:type_rule",
+            "why_visible": "- [ACTIVE] rillaboom L79 (Grass) | 35% HP",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1103,
+          "kos_per_game": 4.2423,
+          "fainted_per_game": 4.3885,
+          "flawless_wins": 11,
+          "comebacks": 4,
+          "longest_win_streak": {
+            "length": 5,
+            "first_game": "gpt-6-luna-decisions-vs-pplx-decider-v1-3-1004b",
+            "last_game": "random-vs-pplx-decider-v1-3-1004b",
+            "ended_by": "d1-3-ultra-vs-pplx-decider-v1-3-1005a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 11,
+            "games": [
+              "pplx-decider-v1-3-vs-jev-1-14-1002b"
+            ]
+          },
+          "avg_turns": 21.9346,
+          "crits": 143,
+          "misses": 102
+        },
+        "quality": {
+          "model_calls": 6509,
+          "calls_with_level_bug": 1234,
+          "calls_with_side_condition_bug": 1397
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 19,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 0,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "d1-3-ultra",
+      "name": "d1.3-ultra",
+      "org": "Liquid AI",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:liquid/d1.3-ultra",
+      "legacy_name": "d1.3-ultra",
+      "model": {
+        "provider_slug": "liquid/d1.3-ultra",
+        "builds": [
+          {
+            "id": "liquid/d1.3-ultra-20261130",
+            "calls": 7532
+          }
+        ],
+        "price_input_per_mtok_usd": 0.042
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 102,
+          "losses": 158,
+          "win_rate": 0.3923,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 45
+            },
+            "B": {
+              "games": 130,
+              "wins": 57
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.518333,
+          "cost_per_game_usd": 0.001994,
+          "cost_per_win_usd": 0.005082,
+          "latency_ms": {
+            "median": 499.0,
+            "p90": 583
+          },
+          "tokens_in_per_call_median": 1639.0,
+          "model_calls": 7532,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 7787,
+          "free_decisions": 6580,
+          "forced_decisions": 255
+        },
+        "conviction": {
+          "mean_p_chosen": 0.2641,
+          "mean_p_in_won_games": 0.2587,
+          "mean_p_in_lost_games": 0.2676,
+          "share_top_ge_0_9": 0.0003
+        },
+        "spread_median": 0.9532,
+        "tie_at_top_rate": 0.0276,
+        "self_reported_confidence": {
+          "mean": 0.1571,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 297,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 1.0
+        },
+        "switching": {
+          "switch_rate": 0.2132,
+          "menu_switch_share": 0.3763,
+          "voluntary_switches": 1334,
+          "free_decisions_with_switch": 6256
+        },
+        "tera": {
+          "games_with_tera": 223,
+          "rate": 0.8577,
+          "median_turn": 10,
+          "most_terastallized": [
+            {
+              "species": "Hypno",
+              "count": 13
+            },
+            {
+              "species": "Grumpig",
+              "count": 11
+            },
+            {
+              "species": "Chesnaught",
+              "count": 9
+            }
+          ]
+        },
+        "moves": {
+          "total": 4534,
+          "most_used": [
+            {
+              "move": "Roost",
+              "uses": 322,
+              "share": 0.071
+            },
+            {
+              "move": "Earthquake",
+              "uses": 291,
+              "share": 0.0642
+            },
+            {
+              "move": "Protect",
+              "uses": 278,
+              "share": 0.0613
+            }
+          ],
+          "signature": {
+            "move": "Curse",
+            "uses": 75,
+            "share": 0.0165,
+            "rest_of_field_uses": 87,
+            "rest_of_field_share": 0.0016,
+            "lift": 10.3606
+          },
+          "signature_runners_up": [
+            {
+              "move": "Reflect",
+              "uses": 26,
+              "lift": 8.2231
+            },
+            {
+              "move": "Slack Off",
+              "uses": 53,
+              "lift": 7.9621
+            },
+            {
+              "move": "Iron Defense",
+              "uses": 56,
+              "lift": 6.9384
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 6655,
+          "most_used": [
+            {
+              "species": "Regirock",
+              "turns_on_field": 224,
+              "share": 0.0337,
+              "rest_of_field_share": 0.0257
+            },
+            {
+              "species": "Volbeat",
+              "turns_on_field": 186,
+              "share": 0.0279,
+              "rest_of_field_share": 0.018
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 172,
+              "share": 0.0258,
+              "rest_of_field_share": 0.0243
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 100,
+          "absorbed_per_game": 0.3846,
+          "avoidable": 53,
+          "avoidable_per_100_free": 0.8055,
+          "by_reason": {
+            "type_x0": 29,
+            "type_rule": 16,
+            "prankster_dark": 3,
+            "ability_only": 5
+          },
+          "ability_only_prompt_caveat": 5
+        },
+        "setup": {
+          "loops_3plus": 33,
+          "games_with_loop": 26,
+          "boosts_wasted_at_plus6": 6,
+          "games_with_wasted_boost": 5,
+          "longest_loop": {
+            "length": 7,
+            "pokemon": "Florges",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "simple-heuristics-vs-d1-3-ultra-1008b",
+            "side": "p2",
+            "turns": [
+              4,
+              10
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 54,
+          "mean_p_when_clearly_wrong": 0.2094,
+          "worst": {
+            "decision": "jev-1-14-vs-d1-3-ultra-1009b/p2/24",
+            "game": "jev-1-14-vs-d1-3-ultra-1009b",
+            "side": "p2",
+            "seq": 24,
+            "turn": 21,
+            "label": "Use Stomping Tantrum (Ground, Physical, BP 75, acc 100%, PP 14/16)",
+            "p": 0.773,
+            "kind": "avoidable_immunity:type_x0",
+            "why_visible": "Stomping Tantrum (Ground, Physical, BP 75, acc 100%) x0 vs altaria",
+            "result": "won"
+          }
+        },
+        "results": {
+          "kos": 991,
+          "kos_per_game": 3.8115,
+          "fainted_per_game": 4.7192,
+          "flawless_wins": 6,
+          "comebacks": 4,
+          "longest_win_streak": {
+            "length": 6,
+            "first_game": "d1-3-ultra-vs-microsoft-decision-1-1-1002a",
+            "last_game": "d1-ultra-vs-d1-3-ultra-1003b",
+            "ended_by": "d1-3-ultra-vs-mammoth-1-1003a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 12,
+            "games": [
+              "simple-heuristics-vs-d1-3-ultra-1007b"
+            ]
+          },
+          "avg_turns": 25.5962,
+          "crits": 132,
+          "misses": 82
+        },
+        "quality": {
+          "model_calls": 7532,
+          "calls_with_level_bug": 1422,
+          "calls_with_side_condition_bug": 1948
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 16,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 1,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "clef-2",
+      "name": "Clef 2",
+      "org": "Cloudflare",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:cloudflare/clef-2",
+      "legacy_name": "clef-2",
+      "model": {
+        "provider_slug": "cloudflare/clef-2",
+        "builds": [
+          {
+            "id": "cloudflare/clef-2-20261211",
+            "calls": 6912
+          }
+        ],
+        "price_input_per_mtok_usd": 0.24
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 98,
+          "losses": 162,
+          "win_rate": 0.3769,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 44
+            },
+            "B": {
+              "games": 130,
+              "wins": 54
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 3.29979,
+          "cost_per_game_usd": 0.012691,
+          "cost_per_win_usd": 0.033671,
+          "latency_ms": {
+            "median": 349.0,
+            "p90": 535
+          },
+          "tokens_in_per_call_median": 1988.0,
+          "model_calls": 6912,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 7157,
+          "free_decisions": 5960,
+          "forced_decisions": 245
+        },
+        "conviction": {
+          "mean_p_chosen": 0.4642,
+          "mean_p_in_won_games": 0.4787,
+          "mean_p_in_lost_games": 0.4548,
+          "share_top_ge_0_9": 0.0331
+        },
+        "spread_median": 0.7822,
+        "tie_at_top_rate": 0.0001,
+        "self_reported_confidence": {
+          "mean": 0.2244,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 300,
+          "same_choice_share": 1.0,
+          "identical_probabilities_share": 0.6367
+        },
+        "switching": {
+          "switch_rate": 0.1228,
+          "menu_switch_share": 0.4342,
+          "voluntary_switches": 696,
+          "free_decisions_with_switch": 5669
+        },
+        "tera": {
+          "games_with_tera": 257,
+          "rate": 0.9885,
+          "median_turn": 3,
+          "most_terastallized": [
+            {
+              "species": "Altaria",
+              "count": 13
+            },
+            {
+              "species": "Ambipom",
+              "count": 13
+            },
+            {
+              "species": "Gouging Fire",
+              "count": 13
+            }
+          ]
+        },
+        "moves": {
+          "total": 4500,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 344,
+              "share": 0.0764
+            },
+            {
+              "move": "Moonblast",
+              "uses": 180,
+              "share": 0.04
+            },
+            {
+              "move": "Body Press",
+              "uses": 177,
+              "share": 0.0393
+            }
+          ],
+          "signature": {
+            "move": "Leech Life",
+            "uses": 47,
+            "share": 0.0104,
+            "rest_of_field_uses": 154,
+            "rest_of_field_share": 0.0028,
+            "lift": 3.6979
+          },
+          "signature_runners_up": [
+            {
+              "move": "Stomping Tantrum",
+              "uses": 34,
+              "lift": 3.5211
+            },
+            {
+              "move": "Revelation Dance",
+              "uses": 24,
+              "lift": 3.5036
+            },
+            {
+              "move": "Recover",
+              "uses": 72,
+              "lift": 3.4078
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 6025,
+          "most_used": [
+            {
+              "species": "Alcremie-Rainbow-Swirl",
+              "turns_on_field": 252,
+              "share": 0.0418,
+              "rest_of_field_share": 0.0177
+            },
+            {
+              "species": "Regirock",
+              "turns_on_field": 170,
+              "share": 0.0282,
+              "rest_of_field_share": 0.0262
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 163,
+              "share": 0.0271,
+              "rest_of_field_share": 0.0242
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 110,
+          "absorbed_per_game": 0.4231,
+          "avoidable": 45,
+          "avoidable_per_100_free": 0.755,
+          "by_reason": {
+            "type_x0": 16,
+            "type_rule": 13,
+            "prankster_dark": 9,
+            "ability_only": 7
+          },
+          "ability_only_prompt_caveat": 7
+        },
+        "setup": {
+          "loops_3plus": 18,
+          "games_with_loop": 11,
+          "boosts_wasted_at_plus6": 64,
+          "games_with_wasted_boost": 10,
+          "longest_loop": {
+            "length": 6,
+            "pokemon": "Alcremie-Rainbow-Swirl",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "clef-2-vs-foul-play-1003a",
+            "side": "p1",
+            "turns": [
+              23,
+              28
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 102,
+          "mean_p_when_clearly_wrong": 0.4097,
+          "worst": {
+            "decision": "clef-2-vs-foul-play-1003a/p1/30",
+            "game": "clef-2-vs-foul-play-1003a",
+            "side": "p1",
+            "seq": 30,
+            "turn": 28,
+            "label": "Use Calm Mind (Psychic, Status, BP -, acc 100%, PP 26/32)",
+            "p": 0.7011,
+            "kind": "boost_at_plus6",
+            "why_visible": "boosts spa +6, spd +6",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 1031,
+          "kos_per_game": 3.9654,
+          "fainted_per_game": 4.7731,
+          "flawless_wins": 4,
+          "comebacks": 10,
+          "longest_win_streak": {
+            "length": 5,
+            "first_game": "clef-2-vs-microsoft-decision-1-1-1007a",
+            "last_game": "d1-3-ultra-vs-clef-2-1008a",
+            "ended_by": "clef-2-vs-d1-3-ultra-1008b",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 14,
+            "games": [
+              "clef-2-vs-jev-1-14-1007a",
+              "clef-vs-clef-2-1008a",
+              "random-vs-clef-2-1008b"
+            ]
+          },
+          "avg_turns": 23.1731,
+          "crits": 140,
+          "misses": 123
+        },
+        "quality": {
+          "model_calls": 6912,
+          "calls_with_level_bug": 1360,
+          "calls_with_side_condition_bug": 1543
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 20,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "foul-play",
+            "wins": 0,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "clef",
+      "name": "Clef",
+      "org": "Cloudflare",
+      "role": "entrant",
+      "kind": "decision-model",
+      "harness_spec": "decision:cloudflare/clef",
+      "legacy_name": "clef",
+      "model": {
+        "provider_slug": "cloudflare/clef",
+        "builds": [
+          {
+            "id": "cloudflare/clef",
+            "calls": 6904
+          }
+        ],
+        "price_input_per_mtok_usd": 0.24
+      },
+      "bot": null,
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 91,
+          "losses": 169,
+          "win_rate": 0.35,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 42
+            },
+            "B": {
+              "games": 130,
+              "wins": 49
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 3.128191,
+          "cost_per_game_usd": 0.012032,
+          "cost_per_win_usd": 0.034376,
+          "latency_ms": {
+            "median": 573.0,
+            "p90": 1298
+          },
+          "tokens_in_per_call_median": 2099.0,
+          "model_calls": 6904,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 7142,
+          "free_decisions": 5932,
+          "forced_decisions": 238
+        },
+        "conviction": {
+          "mean_p_chosen": 0.3209,
+          "mean_p_in_won_games": 0.3332,
+          "mean_p_in_lost_games": 0.3131,
+          "share_top_ge_0_9": 0.0008
+        },
+        "spread_median": 0.8787,
+        "tie_at_top_rate": 0.0026,
+        "self_reported_confidence": {
+          "mean": 0.1621,
+          "equals_p_chosen_share": 0.0
+        },
+        "repeat_consistency": {
+          "repeated_prompts": 259,
+          "same_choice_share": 0.9266,
+          "identical_probabilities_share": 0.1815
+        },
+        "switching": {
+          "switch_rate": 0.2134,
+          "menu_switch_share": 0.3454,
+          "voluntary_switches": 1201,
+          "free_decisions_with_switch": 5627
+        },
+        "tera": {
+          "games_with_tera": 89,
+          "rate": 0.3423,
+          "median_turn": 12,
+          "most_terastallized": [
+            {
+              "species": "Swalot",
+              "count": 12
+            },
+            {
+              "species": "Ampharos",
+              "count": 8
+            },
+            {
+              "species": "Altaria",
+              "count": 6
+            }
+          ]
+        },
+        "moves": {
+          "total": 4010,
+          "most_used": [
+            {
+              "move": "Earthquake",
+              "uses": 323,
+              "share": 0.0805
+            },
+            {
+              "move": "Moonblast",
+              "uses": 182,
+              "share": 0.0454
+            },
+            {
+              "move": "Close Combat",
+              "uses": 154,
+              "share": 0.0384
+            }
+          ],
+          "signature": {
+            "move": "Roar",
+            "uses": 24,
+            "share": 0.006,
+            "rest_of_field_uses": 62,
+            "rest_of_field_share": 0.0011,
+            "lift": 5.3108
+          },
+          "signature_runners_up": [
+            {
+              "move": "Rest",
+              "uses": 49,
+              "lift": 4.0743
+            },
+            {
+              "move": "Sleep Talk",
+              "uses": 37,
+              "lift": 4.0287
+            },
+            {
+              "move": "Taunt",
+              "uses": 27,
+              "lift": 3.9407
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 5969,
+          "most_used": [
+            {
+              "species": "Regirock",
+              "turns_on_field": 205,
+              "share": 0.0343,
+              "rest_of_field_share": 0.0257
+            },
+            {
+              "species": "Regigigas",
+              "turns_on_field": 198,
+              "share": 0.0332,
+              "rest_of_field_share": 0.0264
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 183,
+              "share": 0.0307,
+              "rest_of_field_share": 0.0239
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 125,
+          "absorbed_per_game": 0.4808,
+          "avoidable": 59,
+          "avoidable_per_100_free": 0.9946,
+          "by_reason": {
+            "type_x0": 13,
+            "type_rule": 31,
+            "prankster_dark": 7,
+            "ability_only": 8
+          },
+          "ability_only_prompt_caveat": 5
+        },
+        "setup": {
+          "loops_3plus": 7,
+          "games_with_loop": 6,
+          "boosts_wasted_at_plus6": 5,
+          "games_with_wasted_boost": 3,
+          "longest_loop": {
+            "length": 7,
+            "pokemon": "Articuno-Galar",
+            "moves": [
+              "Calm Mind"
+            ],
+            "game": "d1-3-ultra-vs-clef-1005a",
+            "side": "p2",
+            "turns": [
+              4,
+              10
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 56,
+          "mean_p_when_clearly_wrong": 0.2612,
+          "worst": {
+            "decision": "clef-vs-pplx-decider-v1-3-1010a/p1/25",
+            "game": "clef-vs-pplx-decider-v1-3-1010a",
+            "side": "p1",
+            "seq": 25,
+            "turn": 20,
+            "label": "Use Toxic (Poison, Status, BP -, acc 90%, PP 14/16)",
+            "p": 0.5038,
+            "kind": "avoidable_immunity:type_rule",
+            "why_visible": "- [ACTIVE] bronzong L88 (Steel/Psychic) | 63% HP",
+            "result": "lost"
+          }
+        },
+        "results": {
+          "kos": 909,
+          "kos_per_game": 3.4962,
+          "fainted_per_game": 4.8269,
+          "flawless_wins": 6,
+          "comebacks": 10,
+          "longest_win_streak": {
+            "length": 9,
+            "first_game": "clef-vs-pplx-decider-v1-3-1009a",
+            "last_game": "d1-3-ultra-vs-clef-1010a",
+            "ended_by": "clef-vs-d1-3-ultra-1010b",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 11,
+            "games": [
+              "random-vs-clef-1008b"
+            ]
+          },
+          "avg_turns": 22.9577,
+          "crits": 117,
+          "misses": 116
+        },
+        "quality": {
+          "model_calls": 6904,
+          "calls_with_level_bug": 1304,
+          "calls_with_side_condition_bug": 1871
+        },
+        "matchups": {
+          "best": {
+            "opponent": "random",
+            "wins": 17,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "simple-heuristics",
+            "wins": 1,
+            "games": 20
+          }
+        }
+      }
+    },
+    {
+      "id": "random",
+      "name": "Random",
+      "org": "poke-env",
+      "role": "reference",
+      "kind": "random",
+      "harness_spec": "random",
+      "legacy_name": "Random",
+      "model": null,
+      "bot": {
+        "source_path": "pokejev/agents.py",
+        "source_url": "https://github.com/hsahovic/poke-env",
+        "lines": null,
+        "license": "MIT",
+        "budget": "No search",
+        "tuning_note": "poke-env 0.17's RandomPlayer."
+      },
+      "stats": {
+        "record": {
+          "games": 260,
+          "wins": 11,
+          "losses": 249,
+          "win_rate": 0.0423,
+          "by_team": {
+            "A": {
+              "games": 130,
+              "wins": 4
+            },
+            "B": {
+              "games": 130,
+              "wins": 7
+            }
+          }
+        },
+        "economics": {
+          "cost_usd_total": 0.0,
+          "cost_per_game_usd": 0.0,
+          "cost_per_win_usd": 0.0,
+          "latency_ms": {
+            "median": 0.0,
+            "p90": 0
+          },
+          "tokens_in_per_call_median": null,
+          "model_calls": 0,
+          "invalid_outputs": 0,
+          "fallbacks": 0
+        },
+        "decisions": {
+          "decisions": 7718,
+          "free_decisions": 6165,
+          "forced_decisions": 402
+        },
+        "conviction": null,
+        "spread_median": null,
+        "tie_at_top_rate": null,
+        "self_reported_confidence": null,
+        "repeat_consistency": null,
+        "switching": {
+          "switch_rate": 0.3928,
+          "menu_switch_share": 0.4142,
+          "voluntary_switches": 2096,
+          "free_decisions_with_switch": 5336
+        },
+        "tera": {
+          "games_with_tera": 260,
+          "rate": 1.0,
+          "median_turn": 3.0,
+          "most_terastallized": [
+            {
+              "species": "Cetitan",
+              "count": 17
+            },
+            {
+              "species": "Dragapult",
+              "count": 13
+            },
+            {
+              "species": "Fezandipiti",
+              "count": 13
+            }
+          ]
+        },
+        "moves": {
+          "total": 3440,
+          "most_used": [
+            {
+              "move": "Protect",
+              "uses": 144,
+              "share": 0.0419
+            },
+            {
+              "move": "Roost",
+              "uses": 121,
+              "share": 0.0352
+            },
+            {
+              "move": "Knock Off",
+              "uses": 111,
+              "share": 0.0323
+            }
+          ],
+          "signature": {
+            "move": "Wish",
+            "uses": 60,
+            "share": 0.0174,
+            "rest_of_field_uses": 95,
+            "rest_of_field_share": 0.0017,
+            "lift": 10.2053
+          },
+          "signature_runners_up": [
+            {
+              "move": "Tera Blast",
+              "uses": 31,
+              "lift": 5.3861
+            },
+            {
+              "move": "Taunt",
+              "uses": 26,
+              "lift": 4.4223
+            },
+            {
+              "move": "Flip Turn",
+              "uses": 39,
+              "lift": 4.3461
+            }
+          ]
+        },
+        "pokemon": {
+          "turns_on_field": 6285,
+          "most_used": [
+            {
+              "species": "Regirock",
+              "turns_on_field": 190,
+              "share": 0.0302,
+              "rest_of_field_share": 0.026
+            },
+            {
+              "species": "Hypno",
+              "turns_on_field": 174,
+              "share": 0.0277,
+              "rest_of_field_share": 0.0242
+            },
+            {
+              "species": "Regigigas",
+              "turns_on_field": 171,
+              "share": 0.0272,
+              "rest_of_field_share": 0.0269
+            }
+          ]
+        },
+        "immunities": {
+          "absorbed": 129,
+          "absorbed_per_game": 0.4962,
+          "avoidable": 93,
+          "avoidable_per_100_free": 1.5085,
+          "by_reason": {
+            "type_x0": 42,
+            "type_rule": 40,
+            "prankster_dark": 4,
+            "ability_only": 7
+          },
+          "ability_only_prompt_caveat": 6
+        },
+        "setup": {
+          "loops_3plus": 4,
+          "games_with_loop": 4,
+          "boosts_wasted_at_plus6": 0,
+          "games_with_wasted_boost": 0,
+          "longest_loop": {
+            "length": 3,
+            "pokemon": "Gouging Fire",
+            "moves": [
+              "Dragon Dance"
+            ],
+            "game": "gemini-decision-1-vs-random-1003b",
+            "side": "p2",
+            "turns": [
+              5,
+              7
+            ]
+          }
+        },
+        "blunders": {
+          "clearly_wrong": 86,
+          "mean_p_when_clearly_wrong": null,
+          "worst": null
+        },
+        "results": {
+          "kos": 447,
+          "kos_per_game": 1.7192,
+          "fainted_per_game": 5.9385,
+          "flawless_wins": 0,
+          "comebacks": 3,
+          "longest_win_streak": {
+            "length": 1,
+            "first_game": "random-vs-d1-3-ultra-1001b",
+            "last_game": "random-vs-d1-3-ultra-1001b",
+            "ended_by": "d1-ultra-vs-random-1001a",
+            "order": "game start time (started_at), then the harness schedule for games that started in the same second"
+          },
+          "fastest_win": {
+            "turns": 23,
+            "games": [
+              "pplx-decider-v1-3-vs-random-1006a"
+            ]
+          },
+          "avg_turns": 24.1731,
+          "crits": 101,
+          "misses": 85
+        },
+        "quality": {
+          "model_calls": 0,
+          "calls_with_level_bug": 0,
+          "calls_with_side_condition_bug": 0
+        },
+        "matchups": {
+          "best": {
+            "opponent": "d1-3-ultra",
+            "wins": 4,
+            "games": 20
+          },
+          "worst": {
+            "opponent": "clef-2",
+            "wins": 0,
+            "games": 20
+          }
+        }
+      }
+    }
+  ]
+}

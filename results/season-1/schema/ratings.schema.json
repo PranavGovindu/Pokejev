@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/schema/ratings.schema.json",
+  "title": "PokeJev Bradley-Terry ratings",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.ratings/1"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "games": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "method": {
+      "type": "object",
+      "properties": {
+        "model": {
+          "const": "bradley-terry"
+        },
+        "fit": {
+          "type": "string"
+        },
+        "scale": {
+          "const": "elo"
+        },
+        "anchor": {
+          "type": "object",
+          "properties": {
+            "player": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "rating": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "player",
+            "rating"
+          ],
+          "additionalProperties": false
+        },
+        "bootstrap": {
+          "type": "object",
+          "properties": {
+            "unit": {
+              "const": "seed"
+            },
+            "seeds": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "reps": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rng": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "unit",
+            "seeds",
+            "reps",
+            "rng"
+          ],
+          "additionalProperties": false
+        },
+        "ci": {
+          "type": "number"
+        },
+        "tie_rule": {
+          "type": "string"
+        },
+        "rank_range_rule": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "model",
+        "fit",
+        "scale",
+        "anchor",
+        "bootstrap",
+        "ci",
+        "tie_rule",
+        "rank_range_rule"
+      ],
+      "additionalProperties": false
+    },
+    "leader": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "runner_up": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "tied_with_leader": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "tied_with_runner_up": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "players": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "rating": {
+            "type": "number"
+          },
+          "ci95": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "ci95_vs_field": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "rank_range95": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "fits_first": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "games": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "wins": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "rank",
+          "rating",
+          "ci95",
+          "ci95_vs_field",
+          "rank_range95",
+          "fits_first",
+          "games",
+          "wins"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "pairwise": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "gap": {
+              "type": "number"
+            },
+            "ci95": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "fits_above": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "gap",
+            "ci95",
+            "fits_above"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "jackknife": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "const": "seed"
+        },
+        "refits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "left_out_seed": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "games": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "leader": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "runner_up": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "ratings": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "additionalProperties": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": [
+              "left_out_seed",
+              "games",
+              "leader",
+              "runner_up",
+              "ratings"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rating_range": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "house_margin_over_best_entrant": {
+          "type": "object",
+          "properties": {
+            "house": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "house",
+            "min",
+            "max"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "unit",
+        "refits",
+        "rating_range",
+        "house_margin_over_best_entrant"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "season",
+    "games",
+    "method",
+    "leader",
+    "runner_up",
+    "tied_with_leader",
+    "tied_with_runner_up",
+    "players",
+    "pairwise",
+    "jackknife"
+  ],
+  "additionalProperties": false
+}

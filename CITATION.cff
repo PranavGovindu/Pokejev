@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use PokeJev or its Season 1 data, please cite it as below."
+title: "PokeJev: Decision Models Playing Pokémon"
+abstract: >-
+  PokeJev plays seeded Gen 9 Random Battles on a pinned copy of the Pokémon Showdown simulator between
+  decision models called through OpenRouter's Decisions API, chat LLMs and scripted bots, and rates the
+  players with a Bradley-Terry model and a seed bootstrap. Season 1 is a 1,820-game round robin of 14
+  players on 10 seed pairs. The code is MIT-licensed; the Season 1 data is CC BY 4.0.
+type: software
+authors:
+  - family-names: "Govindu"
+    given-names: "Pranav"
+url: "https://pokejev-bench.pages.dev"
+repository-code: "https://github.com/PranavGovindu/Pokejev"
+license: MIT
+version: "1.0.0"
+keywords:
+  - benchmark
+  - decision models
+  - large language models
+  - Pokémon Showdown
+  - Bradley-Terry

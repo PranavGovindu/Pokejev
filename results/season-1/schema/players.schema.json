@@ -1,0 +1,1286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/schema/players.schema.json",
+  "title": "PokeJev players and trainer-card statistics",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.players/1"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "players": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "org": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "entrant",
+              "house",
+              "reference",
+              "exhibition"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "decision-model",
+              "search",
+              "script",
+              "random",
+              "llm"
+            ]
+          },
+          "harness_spec": {
+            "type": "string"
+          },
+          "legacy_name": {
+            "type": "string"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "provider_slug": {
+                    "type": "string"
+                  },
+                  "builds": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "calls": {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "calls"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "price_input_per_mtok_usd": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "provider_slug",
+                  "builds",
+                  "price_input_per_mtok_usd"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "bot": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "source_path": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_url": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lines": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "license": {
+                    "type": "string"
+                  },
+                  "budget": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "tuning_note": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "source_path",
+                  "source_url",
+                  "lines",
+                  "license",
+                  "budget",
+                  "tuning_note"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stats": {
+            "type": "object",
+            "properties": {
+              "record": {
+                "type": "object",
+                "properties": {
+                  "games": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "wins": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "losses": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "win_rate": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "by_team": {
+                    "type": "object",
+                    "properties": {
+                      "A": {
+                        "type": "object",
+                        "properties": {
+                          "games": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "wins": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "games",
+                          "wins"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "B": {
+                        "type": "object",
+                        "properties": {
+                          "games": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "wins": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "games",
+                          "wins"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "A",
+                      "B"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "games",
+                  "wins",
+                  "losses",
+                  "win_rate",
+                  "by_team"
+                ],
+                "additionalProperties": false
+              },
+              "economics": {
+                "type": "object",
+                "properties": {
+                  "cost_usd_total": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "cost_per_game_usd": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "cost_per_win_usd": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "latency_ms": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "median": {
+                            "type": "number",
+                            "minimum": 0
+                          },
+                          "p90": {
+                            "type": "number",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "median",
+                          "p90"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "tokens_in_per_call_median": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "model_calls": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "invalid_outputs": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "fallbacks": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "cost_usd_total",
+                  "cost_per_game_usd",
+                  "cost_per_win_usd",
+                  "latency_ms",
+                  "tokens_in_per_call_median",
+                  "model_calls",
+                  "invalid_outputs",
+                  "fallbacks"
+                ],
+                "additionalProperties": false
+              },
+              "decisions": {
+                "type": "object",
+                "properties": {
+                  "decisions": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "free_decisions": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "forced_decisions": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "decisions",
+                  "free_decisions",
+                  "forced_decisions"
+                ],
+                "additionalProperties": false
+              },
+              "conviction": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "mean_p_chosen": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "mean_p_in_won_games": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "mean_p_in_lost_games": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "share_top_ge_0_9": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      }
+                    },
+                    "required": [
+                      "mean_p_chosen",
+                      "mean_p_in_won_games",
+                      "mean_p_in_lost_games",
+                      "share_top_ge_0_9"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "spread_median": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "tie_at_top_rate": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "self_reported_confidence": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "mean": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "equals_p_chosen_share": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "mean",
+                      "equals_p_chosen_share"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "repeat_consistency": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "repeated_prompts": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "same_choice_share": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "identical_probabilities_share": {
+                        "anyOf": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "repeated_prompts",
+                      "same_choice_share",
+                      "identical_probabilities_share"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "switching": {
+                "type": "object",
+                "properties": {
+                  "switch_rate": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "menu_switch_share": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "voluntary_switches": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "free_decisions_with_switch": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "switch_rate",
+                  "menu_switch_share",
+                  "voluntary_switches",
+                  "free_decisions_with_switch"
+                ],
+                "additionalProperties": false
+              },
+              "tera": {
+                "type": "object",
+                "properties": {
+                  "games_with_tera": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "rate": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "median_turn": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "most_terastallized": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "species": {
+                          "type": "string"
+                        },
+                        "count": {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      },
+                      "required": [
+                        "species",
+                        "count"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "games_with_tera",
+                  "rate",
+                  "median_turn",
+                  "most_terastallized"
+                ],
+                "additionalProperties": false
+              },
+              "moves": {
+                "type": "object",
+                "properties": {
+                  "total": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "most_used": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "move": {
+                          "type": "string"
+                        },
+                        "uses": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "share": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "move",
+                        "uses",
+                        "share"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "signature": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "move": {
+                            "type": "string"
+                          },
+                          "uses": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "share": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "rest_of_field_uses": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "rest_of_field_share": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "lift": {
+                            "type": "number",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "move",
+                          "uses",
+                          "share",
+                          "rest_of_field_uses",
+                          "rest_of_field_share",
+                          "lift"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "signature_runners_up": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "move": {
+                          "type": "string"
+                        },
+                        "uses": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "lift": {
+                          "type": "number",
+                          "minimum": 0
+                        }
+                      },
+                      "required": [
+                        "move",
+                        "uses",
+                        "lift"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "total",
+                  "most_used",
+                  "signature",
+                  "signature_runners_up"
+                ],
+                "additionalProperties": false
+              },
+              "pokemon": {
+                "type": "object",
+                "properties": {
+                  "turns_on_field": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "most_used": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "species": {
+                          "type": "string"
+                        },
+                        "turns_on_field": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "share": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "rest_of_field_share": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "species",
+                        "turns_on_field",
+                        "share",
+                        "rest_of_field_share"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "turns_on_field",
+                  "most_used"
+                ],
+                "additionalProperties": false
+              },
+              "immunities": {
+                "type": "object",
+                "properties": {
+                  "absorbed": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "absorbed_per_game": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "avoidable": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "avoidable_per_100_free": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "by_reason": {
+                    "type": "object",
+                    "properties": {
+                      "type_x0": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "type_rule": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "prankster_dark": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "ability_only": {
+                        "type": "integer",
+                        "minimum": 0
+                      }
+                    },
+                    "required": [
+                      "type_x0",
+                      "type_rule",
+                      "prankster_dark",
+                      "ability_only"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "ability_only_prompt_caveat": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "absorbed",
+                  "absorbed_per_game",
+                  "avoidable",
+                  "avoidable_per_100_free",
+                  "by_reason",
+                  "ability_only_prompt_caveat"
+                ],
+                "additionalProperties": false
+              },
+              "setup": {
+                "type": "object",
+                "properties": {
+                  "loops_3plus": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "games_with_loop": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "boosts_wasted_at_plus6": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "games_with_wasted_boost": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "longest_loop": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "length": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "pokemon": {
+                            "type": "string"
+                          },
+                          "moves": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "game": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+                          },
+                          "side": {
+                            "enum": [
+                              "p1",
+                              "p2"
+                            ]
+                          },
+                          "turns": {
+                            "type": "array",
+                            "items": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        },
+                        "required": [
+                          "length",
+                          "pokemon",
+                          "moves",
+                          "game",
+                          "side",
+                          "turns"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "loops_3plus",
+                  "games_with_loop",
+                  "boosts_wasted_at_plus6",
+                  "games_with_wasted_boost",
+                  "longest_loop"
+                ],
+                "additionalProperties": false
+              },
+              "blunders": {
+                "type": "object",
+                "properties": {
+                  "clearly_wrong": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "mean_p_when_clearly_wrong": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "worst": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "decision": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]/p[12]/[0-9]+$"
+                          },
+                          "game": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+                          },
+                          "side": {
+                            "enum": [
+                              "p1",
+                              "p2"
+                            ]
+                          },
+                          "seq": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "turn": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "label": {
+                            "type": "string"
+                          },
+                          "p": {
+                            "anyOf": [
+                              {
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "kind": {
+                            "enum": [
+                              "avoidable_immunity:type_x0",
+                              "avoidable_immunity:type_rule",
+                              "avoidable_immunity:prankster_dark",
+                              "avoidable_immunity:ability_only",
+                              "boost_at_plus6",
+                              "setup_loop"
+                            ]
+                          },
+                          "why_visible": {
+                            "type": "string"
+                          },
+                          "result": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "decision",
+                          "game",
+                          "side",
+                          "seq",
+                          "turn",
+                          "label",
+                          "p",
+                          "kind",
+                          "why_visible",
+                          "result"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "clearly_wrong",
+                  "mean_p_when_clearly_wrong",
+                  "worst"
+                ],
+                "additionalProperties": false
+              },
+              "results": {
+                "type": "object",
+                "properties": {
+                  "kos": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "kos_per_game": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "fainted_per_game": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "flawless_wins": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "comebacks": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "longest_win_streak": {
+                    "type": "object",
+                    "properties": {
+                      "length": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "first_game": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "last_game": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "ended_by": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "order": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "length",
+                      "first_game",
+                      "last_game",
+                      "ended_by",
+                      "order"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "fastest_win": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "turns": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "games": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "turns",
+                          "games"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "avg_turns": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "crits": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "misses": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "kos",
+                  "kos_per_game",
+                  "fainted_per_game",
+                  "flawless_wins",
+                  "comebacks",
+                  "longest_win_streak",
+                  "fastest_win",
+                  "avg_turns",
+                  "crits",
+                  "misses"
+                ],
+                "additionalProperties": false
+              },
+              "quality": {
+                "type": "object",
+                "properties": {
+                  "model_calls": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "calls_with_level_bug": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "calls_with_side_condition_bug": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "model_calls",
+                  "calls_with_level_bug",
+                  "calls_with_side_condition_bug"
+                ],
+                "additionalProperties": false
+              },
+              "matchups": {
+                "type": "object",
+                "properties": {
+                  "best": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "opponent": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                          },
+                          "wins": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "games": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "opponent",
+                          "wins",
+                          "games"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "worst": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "opponent": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                          },
+                          "wins": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "games": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "required": [
+                          "opponent",
+                          "wins",
+                          "games"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "best",
+                  "worst"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "record",
+              "economics",
+              "decisions",
+              "conviction",
+              "spread_median",
+              "tie_at_top_rate",
+              "self_reported_confidence",
+              "repeat_consistency",
+              "switching",
+              "tera",
+              "moves",
+              "pokemon",
+              "immunities",
+              "setup",
+              "blunders",
+              "results",
+              "quality",
+              "matchups"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "org",
+          "role",
+          "kind",
+          "harness_spec",
+          "legacy_name",
+          "model",
+          "bot",
+          "stats"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "season",
+    "players"
+  ],
+  "additionalProperties": false
+}

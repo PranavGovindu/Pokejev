@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/pokejev/export/golden.schema.json",
+  "title": "PokeJev golden: reference menus, prompts and scripted-bot choices for one game",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.golden/1"
+    },
+    "game": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "prompt_version": {
+      "const": "s1.1",
+      "description": "The renderer behind every menu and prompt."
+    },
+    "simulator": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$",
+      "description": "The Showdown commit that produced the streams."
+    },
+    "open_book": {
+      "type": "boolean",
+      "description": "The open_book flag passed to render_state."
+    },
+    "battle_tag": {
+      "type": "string",
+      "description": "The poke-env battle tag the harness used."
+    },
+    "players": {
+      "type": "object",
+      "properties": {
+        "p1": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "username": {
+              "type": "string",
+              "description": "The battle name from the input log; a poke-env Battle needs it to tell its own side."
+            },
+            "bot": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "The player id when a scripted bot plays this seat, else null."
+            }
+          },
+          "required": [
+            "id",
+            "username",
+            "bot"
+          ],
+          "additionalProperties": false
+        },
+        "p2": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "username": {
+              "type": "string",
+              "description": "The battle name from the input log; a poke-env Battle needs it to tell its own side."
+            },
+            "bot": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "The player id when a scripted bot plays this seat, else null."
+            }
+          },
+          "required": [
+            "id",
+            "username",
+            "bot"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "p1",
+        "p2"
+      ],
+      "additionalProperties": false
+    },
+    "rng": {
+      "type": "object",
+      "properties": {
+        "global": {
+          "type": "string"
+        },
+        "fallback": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "global",
+        "fallback"
+      ],
+      "additionalProperties": false,
+      "description": "Seed strings: random.seed(global) for Python's global random, which the poke-env bots draw from, and random.Random(fallback), drawn only by random fallbacks."
+    },
+    "inputlog": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "The input log, one line per item."
+    },
+    "stream": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "enum": [
+              "p1",
+              "p2"
+            ]
+          },
+          {
+            "type": "string"
+          }
+        ],
+        "items": false,
+        "minItems": 2
+      },
+      "description": "Every chunk the p1 and p2 player streams emitted, in arrival order, as [side, chunk], with |t:| lines removed."
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "side": {
+            "enum": [
+              "p1",
+              "p2"
+            ]
+          },
+          "seq": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Index of this request among the side's choice requests, as in decision ids."
+          },
+          "turn": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "The poke-env battle turn when the request arrived."
+          },
+          "chunk": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Index in stream of the chunk that carried the request."
+          },
+          "forced": {
+            "type": "boolean",
+            "description": "One legal action and an agent that is not consulted on every request (only Foul Play is), so no agent was asked."
+          },
+          "request": {
+            "type": "object",
+            "description": "The request JSON."
+          },
+          "menu": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "choice": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "choice",
+                "label"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "description": "legal_actions(request): the numbered legal actions."
+          },
+          "prompt": {
+            "type": "string",
+            "description": "render_state's text at prompt version s1.1."
+          },
+          "bot": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Menu id of the action the bot chose."
+                  },
+                  "choice": {
+                    "type": "string",
+                    "description": "The chosen action's Showdown choice string."
+                  },
+                  "scores": {
+                    "anyOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "number"
+                        },
+                        "minItems": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "OurBot's value for every menu item, in menu order (exact floats). Null for the other bots, forced requests and Revival Blessing menus."
+                  },
+                  "order": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "A poke-env bot's BattleOrder message, e.g. \"/choose move earthquake\". Null for OurBot and when the bot was not asked."
+                  },
+                  "fallback": {
+                    "type": "boolean",
+                    "description": "The bot's order matched no menu item, so a random item was played."
+                  }
+                },
+                "required": [
+                  "id",
+                  "choice",
+                  "scores",
+                  "order",
+                  "fallback"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The scripted bot's decision; null on seats no scripted bot plays."
+          }
+        },
+        "required": [
+          "side",
+          "seq",
+          "turn",
+          "chunk",
+          "forced",
+          "request",
+          "menu",
+          "prompt",
+          "bot"
+        ],
+        "additionalProperties": false
+      },
+      "description": "One entry per request that asked a player to choose, in the order the harness handled them."
+    }
+  },
+  "required": [
+    "schema",
+    "game",
+    "season",
+    "prompt_version",
+    "simulator",
+    "open_book",
+    "battle_tag",
+    "players",
+    "rng",
+    "inputlog",
+    "stream",
+    "decisions"
+  ],
+  "additionalProperties": false
+}

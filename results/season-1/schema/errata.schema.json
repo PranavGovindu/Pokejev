@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/schema/errata.schema.json",
+  "title": "Dated corrections",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.errata/1"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "affected": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fixed_in": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "date",
+          "summary",
+          "affected",
+          "fixed_in"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "season",
+    "entries"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,481 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/late-entries/schema/late-entry.schema.json",
+  "title": "PokeJev late entry manifest",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.late-entry/1"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "final",
+        "provisional"
+      ]
+    },
+    "format": {
+      "const": "gen9randombattle"
+    },
+    "rated_against": {
+      "type": "object",
+      "properties": {
+        "ratings": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "field": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "games": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "ratings",
+        "sha256",
+        "field",
+        "games"
+      ],
+      "additionalProperties": false,
+      "description": "The season's ratings.json (path in the repository and sha256 of the published file), whose ratings the entry is fitted against and which this entry leaves unchanged."
+    },
+    "played": {
+      "type": "object",
+      "properties": {
+        "first_game_utc": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        },
+        "last_game_utc": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "Z$"
+        }
+      },
+      "required": [
+        "first_game_utc",
+        "last_game_utc"
+      ],
+      "additionalProperties": false
+    },
+    "seeds": {
+      "type": "object",
+      "properties": {
+        "pairs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "derivation": {
+          "type": "string"
+        },
+        "namespace": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "pairs",
+        "derivation",
+        "namespace"
+      ],
+      "additionalProperties": false
+    },
+    "simulator": {
+      "type": "object",
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{7,40}$"
+        },
+        "node": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "repo",
+        "commit",
+        "node"
+      ],
+      "additionalProperties": false
+    },
+    "harness": {
+      "type": "object",
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "name": {
+                "type": "string"
+              },
+              "games_played": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "net_games": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "harness": {
+                "type": "string"
+              },
+              "recorded": {
+                "type": "boolean"
+              },
+              "prompt_version": {
+                "enum": [
+                  "s1.0",
+                  "s1.1"
+                ]
+              },
+              "notes": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "games_played",
+              "net_games",
+              "harness",
+              "recorded",
+              "prompt_version",
+              "notes"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "prompt_versions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "s1.0",
+              "s1.1"
+            ]
+          }
+        },
+        "open_book": {
+          "type": "boolean"
+        },
+        "decision_question": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "choice"
+            },
+            "instructions": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "type",
+            "instructions"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "repo",
+        "phases",
+        "prompt_versions",
+        "open_book",
+        "decision_question"
+      ],
+      "additionalProperties": false
+    },
+    "foul_play": {
+      "type": "object",
+      "properties": {
+        "repo": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{7,40}$"
+        },
+        "poke_engine": {
+          "type": "string"
+        },
+        "iterations_per_state": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "threads": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "repo",
+        "commit",
+        "poke_engine",
+        "iterations_per_state",
+        "threads"
+      ],
+      "additionalProperties": false
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "games": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "decisions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "model_calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "forced_model_requests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "api_cost_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "entry_api_cost_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "sim_wall_hours": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "games",
+        "decisions",
+        "model_calls",
+        "forced_model_requests",
+        "api_cost_usd",
+        "entry_api_cost_usd",
+        "sim_wall_hours"
+      ],
+      "additionalProperties": false
+    },
+    "field_builds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "player": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "season": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "calls": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "id",
+                "calls"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "entry_games": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "calls": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "id",
+                "calls"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "player",
+          "season",
+          "entry_games"
+        ],
+        "additionalProperties": false
+      },
+      "description": "For each decision-model opponent, the model builds that answered its calls in the season and in the entry's games."
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "contents": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "bytes",
+          "sha256",
+          "contents"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "licenses": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "string"
+        },
+        "raw": {
+          "type": "string"
+        },
+        "third_party": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "component": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "use": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "component",
+              "license",
+              "use"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "code",
+        "data",
+        "raw",
+        "third_party"
+      ],
+      "additionalProperties": false
+    },
+    "citation": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "text": {
+            "type": "string"
+          },
+          "magnitude": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "magnitude"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "season",
+    "id",
+    "name",
+    "status",
+    "format",
+    "rated_against",
+    "played",
+    "seeds",
+    "simulator",
+    "harness",
+    "foul_play",
+    "totals",
+    "field_builds",
+    "assets",
+    "licenses",
+    "citation",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

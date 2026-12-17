@@ -1,0 +1,2345 @@
+{
+  "schema": "pokejev.ratings/1",
+  "season": "season-1",
+  "games": 2100,
+  "method": {
+    "model": "bradley-terry",
+    "fit": "MAP Newton, Gaussian prior sd 1000 Elo, ties count half",
+    "scale": "elo",
+    "anchor": {
+      "player": "random",
+      "rating": 1000.0
+    },
+    "bootstrap": {
+      "unit": "seed",
+      "seeds": 10,
+      "reps": 1000,
+      "rng": "numpy.random.default_rng(0)"
+    },
+    "ci": 0.95,
+    "tie_rule": "tied when A is above B in fewer than 975 of the 1000 bootstrap fits",
+    "rank_range_rule": "2.5th and 97.5th percentiles (inverted CDF) of the player's rank over the bootstrap fits"
+  },
+  "leader": "foul-play",
+  "runner_up": "ourbot",
+  "tied_with_leader": [],
+  "tied_with_runner_up": [
+    "gemini-decision-2"
+  ],
+  "players": [
+    {
+      "id": "foul-play",
+      "rank": 1,
+      "rating": 2109.7,
+      "ci95": [
+        2015.0,
+        2288.9
+      ],
+      "ci95_vs_field": [
+        473.2,
+        657.7
+      ],
+      "rank_range95": [
+        1,
+        1
+      ],
+      "fits_first": 1000,
+      "games": 280,
+      "wins": 267
+    },
+    {
+      "id": "ourbot",
+      "rank": 2,
+      "rating": 1778.4,
+      "ci95": [
+        1674.4,
+        1944.0
+      ],
+      "ci95_vs_field": [
+        156.7,
+        284.8
+      ],
+      "rank_range95": [
+        2,
+        3
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 209
+    },
+    {
+      "id": "gemini-decision-2",
+      "rank": 3,
+      "rating": 1774.7,
+      "ci95": [
+        1688.3,
+        1916.7
+      ],
+      "ci95_vs_field": [
+        137.4,
+        296.4
+      ],
+      "rank_range95": [
+        2,
+        3
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 208
+    },
+    {
+      "id": "simple-heuristics",
+      "rank": 4,
+      "rating": 1641.3,
+      "ci95": [
+        1552.4,
+        1788.9
+      ],
+      "ci95_vs_field": [
+        18.3,
+        134.1
+      ],
+      "rank_range95": [
+        4,
+        6
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 167
+    },
+    {
+      "id": "gemini-decision-1",
+      "rank": 5,
+      "rating": 1606.3,
+      "ci95": [
+        1489.9,
+        1774.3
+      ],
+      "ci95_vs_field": [
+        -9.4,
+        87.9
+      ],
+      "rank_range95": [
+        4,
+        7
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 155
+    },
+    {
+      "id": "mammoth-1",
+      "rank": 6,
+      "rating": 1592.0,
+      "ci95": [
+        1501.9,
+        1739.1
+      ],
+      "ci95_vs_field": [
+        -5.8,
+        54.7
+      ],
+      "rank_range95": [
+        5,
+        7
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 150
+    },
+    {
+      "id": "gpt-6-luna-decisions",
+      "rank": 7,
+      "rating": 1543.8,
+      "ci95": [
+        1442.7,
+        1687.4
+      ],
+      "ci95_vs_field": [
+        -73.8,
+        26.7
+      ],
+      "rank_range95": [
+        6,
+        11
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 133
+    },
+    {
+      "id": "d1-ultra",
+      "rank": 8,
+      "rating": 1532.4,
+      "ci95": [
+        1449.6,
+        1668.1
+      ],
+      "ci95_vs_field": [
+        -81.8,
+        15.7
+      ],
+      "rank_range95": [
+        6,
+        11
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 129
+    },
+    {
+      "id": "microsoft-decision-1-1",
+      "rank": 9,
+      "rating": 1526.7,
+      "ci95": [
+        1428.2,
+        1677.8
+      ],
+      "ci95_vs_field": [
+        -85.6,
+        -1.3
+      ],
+      "rank_range95": [
+        7,
+        11
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 127
+    },
+    {
+      "id": "jev-1-14",
+      "rank": 10,
+      "rating": 1518.2,
+      "ci95": [
+        1415.5,
+        1672.6
+      ],
+      "ci95_vs_field": [
+        -92.5,
+        0.8
+      ],
+      "rank_range95": [
+        7,
+        12
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 124
+    },
+    {
+      "id": "pplx-decider-v1-3",
+      "rank": 11,
+      "rating": 1506.7,
+      "ci95": [
+        1406.2,
+        1645.3
+      ],
+      "ci95_vs_field": [
+        -98.7,
+        -28.8
+      ],
+      "rank_range95": [
+        8,
+        12
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 120
+    },
+    {
+      "id": "d1-3-ultra",
+      "rank": 12,
+      "rating": 1462.9,
+      "ci95": [
+        1368.8,
+        1618.2
+      ],
+      "ci95_vs_field": [
+        -140.3,
+        -65.1
+      ],
+      "rank_range95": [
+        10,
+        14
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 105
+    },
+    {
+      "id": "clef-2",
+      "rank": 13,
+      "rating": 1453.8,
+      "ci95": [
+        1341.3,
+        1614.9
+      ],
+      "ci95_vs_field": [
+        -157.2,
+        -63.2
+      ],
+      "rank_range95": [
+        12,
+        14
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 102
+    },
+    {
+      "id": "clef",
+      "rank": 14,
+      "rating": 1426.2,
+      "ci95": [
+        1318.3,
+        1578.1
+      ],
+      "ci95_vs_field": [
+        -205.7,
+        -84.8
+      ],
+      "rank_range95": [
+        12,
+        14
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 93
+    },
+    {
+      "id": "random",
+      "rank": 15,
+      "rating": 1000.0,
+      "ci95": [
+        1000.0,
+        1000.0
+      ],
+      "ci95_vs_field": [
+        -698.1,
+        -487.1
+      ],
+      "rank_range95": [
+        15,
+        15
+      ],
+      "fits_first": 0,
+      "games": 280,
+      "wins": 11
+    }
+  ],
+  "pairwise": {
+    "foul-play": {
+      "ourbot": {
+        "gap": 331.3,
+        "ci95": [
+          241.2,
+          456.0
+        ],
+        "fits_above": 1000
+      },
+      "gemini-decision-2": {
+        "gap": 335.0,
+        "ci95": [
+          244.3,
+          447.4
+        ],
+        "fits_above": 1000
+      },
+      "simple-heuristics": {
+        "gap": 468.4,
+        "ci95": [
+          364.8,
+          616.8
+        ],
+        "fits_above": 1000
+      },
+      "gemini-decision-1": {
+        "gap": 503.3,
+        "ci95": [
+          416.3,
+          635.7
+        ],
+        "fits_above": 1000
+      },
+      "mammoth-1": {
+        "gap": 517.7,
+        "ci95": [
+          442.0,
+          644.2
+        ],
+        "fits_above": 1000
+      },
+      "gpt-6-luna-decisions": {
+        "gap": 565.9,
+        "ci95": [
+          470.4,
+          695.7
+        ],
+        "fits_above": 1000
+      },
+      "d1-ultra": {
+        "gap": 577.3,
+        "ci95": [
+          492.6,
+          716.3
+        ],
+        "fits_above": 1000
+      },
+      "microsoft-decision-1-1": {
+        "gap": 583.0,
+        "ci95": [
+          489.7,
+          715.1
+        ],
+        "fits_above": 1000
+      },
+      "jev-1-14": {
+        "gap": 591.5,
+        "ci95": [
+          482.2,
+          741.8
+        ],
+        "fits_above": 1000
+      },
+      "pplx-decider-v1-3": {
+        "gap": 603.0,
+        "ci95": [
+          518.3,
+          738.4
+        ],
+        "fits_above": 1000
+      },
+      "d1-3-ultra": {
+        "gap": 646.8,
+        "ci95": [
+          577.0,
+          764.7
+        ],
+        "fits_above": 1000
+      },
+      "clef-2": {
+        "gap": 655.8,
+        "ci95": [
+          551.8,
+          798.9
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 683.5,
+        "ci95": [
+          595.1,
+          836.5
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 1109.7,
+        "ci95": [
+          1015.0,
+          1288.9
+        ],
+        "fits_above": 1000
+      }
+    },
+    "ourbot": {
+      "foul-play": {
+        "gap": -331.3,
+        "ci95": [
+          -456.0,
+          -241.2
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": 3.7,
+        "ci95": [
+          -112.7,
+          113.3
+        ],
+        "fits_above": 524
+      },
+      "simple-heuristics": {
+        "gap": 137.1,
+        "ci95": [
+          38.6,
+          227.1
+        ],
+        "fits_above": 992
+      },
+      "gemini-decision-1": {
+        "gap": 172.0,
+        "ci95": [
+          119.3,
+          232.6
+        ],
+        "fits_above": 1000
+      },
+      "mammoth-1": {
+        "gap": 186.4,
+        "ci95": [
+          111.0,
+          267.7
+        ],
+        "fits_above": 1000
+      },
+      "gpt-6-luna-decisions": {
+        "gap": 234.6,
+        "ci95": [
+          162.1,
+          339.0
+        ],
+        "fits_above": 1000
+      },
+      "d1-ultra": {
+        "gap": 246.0,
+        "ci95": [
+          164.5,
+          337.2
+        ],
+        "fits_above": 1000
+      },
+      "microsoft-decision-1-1": {
+        "gap": 251.6,
+        "ci95": [
+          183.1,
+          339.7
+        ],
+        "fits_above": 1000
+      },
+      "jev-1-14": {
+        "gap": 260.2,
+        "ci95": [
+          188.6,
+          347.8
+        ],
+        "fits_above": 1000
+      },
+      "pplx-decider-v1-3": {
+        "gap": 271.7,
+        "ci95": [
+          197.9,
+          365.4
+        ],
+        "fits_above": 1000
+      },
+      "d1-3-ultra": {
+        "gap": 315.5,
+        "ci95": [
+          259.0,
+          386.6
+        ],
+        "fits_above": 1000
+      },
+      "clef-2": {
+        "gap": 324.5,
+        "ci95": [
+          240.9,
+          423.0
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 352.2,
+        "ci95": [
+          292.3,
+          423.4
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 778.4,
+        "ci95": [
+          674.4,
+          944.0
+        ],
+        "fits_above": 1000
+      }
+    },
+    "gemini-decision-2": {
+      "foul-play": {
+        "gap": -335.0,
+        "ci95": [
+          -447.4,
+          -244.3
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -3.7,
+        "ci95": [
+          -113.3,
+          112.7
+        ],
+        "fits_above": 453
+      },
+      "simple-heuristics": {
+        "gap": 133.4,
+        "ci95": [
+          53.1,
+          241.0
+        ],
+        "fits_above": 1000
+      },
+      "gemini-decision-1": {
+        "gap": 168.3,
+        "ci95": [
+          78.6,
+          283.2
+        ],
+        "fits_above": 1000
+      },
+      "mammoth-1": {
+        "gap": 182.6,
+        "ci95": [
+          103.1,
+          281.8
+        ],
+        "fits_above": 1000
+      },
+      "gpt-6-luna-decisions": {
+        "gap": 230.9,
+        "ci95": [
+          156.3,
+          319.6
+        ],
+        "fits_above": 1000
+      },
+      "d1-ultra": {
+        "gap": 242.2,
+        "ci95": [
+          136.6,
+          357.4
+        ],
+        "fits_above": 1000
+      },
+      "microsoft-decision-1-1": {
+        "gap": 247.9,
+        "ci95": [
+          166.9,
+          369.3
+        ],
+        "fits_above": 1000
+      },
+      "jev-1-14": {
+        "gap": 256.5,
+        "ci95": [
+          179.8,
+          364.4
+        ],
+        "fits_above": 1000
+      },
+      "pplx-decider-v1-3": {
+        "gap": 268.0,
+        "ci95": [
+          183.7,
+          365.7
+        ],
+        "fits_above": 1000
+      },
+      "d1-3-ultra": {
+        "gap": 311.8,
+        "ci95": [
+          213.2,
+          415.6
+        ],
+        "fits_above": 1000
+      },
+      "clef-2": {
+        "gap": 320.8,
+        "ci95": [
+          214.2,
+          445.9
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 348.5,
+        "ci95": [
+          243.7,
+          473.9
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 774.7,
+        "ci95": [
+          688.3,
+          916.7
+        ],
+        "fits_above": 1000
+      }
+    },
+    "simple-heuristics": {
+      "foul-play": {
+        "gap": -468.4,
+        "ci95": [
+          -616.8,
+          -364.8
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -137.1,
+        "ci95": [
+          -227.1,
+          -38.6
+        ],
+        "fits_above": 4
+      },
+      "gemini-decision-2": {
+        "gap": -133.4,
+        "ci95": [
+          -241.0,
+          -53.1
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": 35.0,
+        "ci95": [
+          -48.1,
+          130.8
+        ],
+        "fits_above": 772
+      },
+      "mammoth-1": {
+        "gap": 49.3,
+        "ci95": [
+          -5.7,
+          103.8
+        ],
+        "fits_above": 963
+      },
+      "gpt-6-luna-decisions": {
+        "gap": 97.5,
+        "ci95": [
+          2.9,
+          198.6
+        ],
+        "fits_above": 978
+      },
+      "d1-ultra": {
+        "gap": 108.9,
+        "ci95": [
+          36.3,
+          175.9
+        ],
+        "fits_above": 997
+      },
+      "microsoft-decision-1-1": {
+        "gap": 114.6,
+        "ci95": [
+          57.4,
+          178.1
+        ],
+        "fits_above": 1000
+      },
+      "jev-1-14": {
+        "gap": 123.1,
+        "ci95": [
+          68.7,
+          191.4
+        ],
+        "fits_above": 1000
+      },
+      "pplx-decider-v1-3": {
+        "gap": 134.6,
+        "ci95": [
+          58.5,
+          217.9
+        ],
+        "fits_above": 1000
+      },
+      "d1-3-ultra": {
+        "gap": 178.5,
+        "ci95": [
+          98.6,
+          263.1
+        ],
+        "fits_above": 1000
+      },
+      "clef-2": {
+        "gap": 187.5,
+        "ci95": [
+          115.2,
+          261.9
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 215.2,
+        "ci95": [
+          133.8,
+          299.9
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 641.3,
+        "ci95": [
+          552.4,
+          788.9
+        ],
+        "fits_above": 1000
+      }
+    },
+    "gemini-decision-1": {
+      "foul-play": {
+        "gap": -503.3,
+        "ci95": [
+          -635.7,
+          -416.3
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -172.0,
+        "ci95": [
+          -232.6,
+          -119.3
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -168.3,
+        "ci95": [
+          -283.2,
+          -78.6
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -35.0,
+        "ci95": [
+          -130.8,
+          48.1
+        ],
+        "fits_above": 218
+      },
+      "mammoth-1": {
+        "gap": 14.3,
+        "ci95": [
+          -48.3,
+          79.3
+        ],
+        "fits_above": 663
+      },
+      "gpt-6-luna-decisions": {
+        "gap": 62.6,
+        "ci95": [
+          5.5,
+          128.9
+        ],
+        "fits_above": 982
+      },
+      "d1-ultra": {
+        "gap": 73.9,
+        "ci95": [
+          -8.4,
+          158.9
+        ],
+        "fits_above": 958
+      },
+      "microsoft-decision-1-1": {
+        "gap": 79.6,
+        "ci95": [
+          17.2,
+          149.2
+        ],
+        "fits_above": 993
+      },
+      "jev-1-14": {
+        "gap": 88.2,
+        "ci95": [
+          37.5,
+          141.8
+        ],
+        "fits_above": 1000
+      },
+      "pplx-decider-v1-3": {
+        "gap": 99.6,
+        "ci95": [
+          46.4,
+          148.5
+        ],
+        "fits_above": 1000
+      },
+      "d1-3-ultra": {
+        "gap": 143.5,
+        "ci95": [
+          85.0,
+          207.6
+        ],
+        "fits_above": 1000
+      },
+      "clef-2": {
+        "gap": 152.5,
+        "ci95": [
+          101.3,
+          205.2
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 180.2,
+        "ci95": [
+          111.6,
+          254.9
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 606.3,
+        "ci95": [
+          489.9,
+          774.3
+        ],
+        "fits_above": 1000
+      }
+    },
+    "mammoth-1": {
+      "foul-play": {
+        "gap": -517.7,
+        "ci95": [
+          -644.2,
+          -442.0
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -186.4,
+        "ci95": [
+          -267.7,
+          -111.0
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -182.6,
+        "ci95": [
+          -281.8,
+          -103.1
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -49.3,
+        "ci95": [
+          -103.8,
+          5.7
+        ],
+        "fits_above": 34
+      },
+      "gemini-decision-1": {
+        "gap": -14.3,
+        "ci95": [
+          -79.3,
+          48.3
+        ],
+        "fits_above": 316
+      },
+      "gpt-6-luna-decisions": {
+        "gap": 48.2,
+        "ci95": [
+          -11.7,
+          115.4
+        ],
+        "fits_above": 934
+      },
+      "d1-ultra": {
+        "gap": 59.6,
+        "ci95": [
+          14.2,
+          108.5
+        ],
+        "fits_above": 994
+      },
+      "microsoft-decision-1-1": {
+        "gap": 65.3,
+        "ci95": [
+          25.7,
+          104.8
+        ],
+        "fits_above": 1000
+      },
+      "jev-1-14": {
+        "gap": 73.8,
+        "ci95": [
+          11.1,
+          129.5
+        ],
+        "fits_above": 988
+      },
+      "pplx-decider-v1-3": {
+        "gap": 85.3,
+        "ci95": [
+          39.8,
+          139.6
+        ],
+        "fits_above": 1000
+      },
+      "d1-3-ultra": {
+        "gap": 129.2,
+        "ci95": [
+          95.7,
+          164.8
+        ],
+        "fits_above": 1000
+      },
+      "clef-2": {
+        "gap": 138.2,
+        "ci95": [
+          88.1,
+          192.5
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 165.9,
+        "ci95": [
+          102.3,
+          236.6
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 592.0,
+        "ci95": [
+          501.9,
+          739.1
+        ],
+        "fits_above": 1000
+      }
+    },
+    "gpt-6-luna-decisions": {
+      "foul-play": {
+        "gap": -565.9,
+        "ci95": [
+          -695.7,
+          -470.4
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -234.6,
+        "ci95": [
+          -339.0,
+          -162.1
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -230.9,
+        "ci95": [
+          -319.6,
+          -156.3
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -97.5,
+        "ci95": [
+          -198.6,
+          -2.9
+        ],
+        "fits_above": 20
+      },
+      "gemini-decision-1": {
+        "gap": -62.6,
+        "ci95": [
+          -128.9,
+          -5.5
+        ],
+        "fits_above": 10
+      },
+      "mammoth-1": {
+        "gap": -48.2,
+        "ci95": [
+          -115.4,
+          11.7
+        ],
+        "fits_above": 59
+      },
+      "d1-ultra": {
+        "gap": 11.4,
+        "ci95": [
+          -61.5,
+          89.7
+        ],
+        "fits_above": 590
+      },
+      "microsoft-decision-1-1": {
+        "gap": 17.0,
+        "ci95": [
+          -45.9,
+          87.9
+        ],
+        "fits_above": 651
+      },
+      "jev-1-14": {
+        "gap": 25.6,
+        "ci95": [
+          -34.3,
+          87.3
+        ],
+        "fits_above": 771
+      },
+      "pplx-decider-v1-3": {
+        "gap": 37.1,
+        "ci95": [
+          0.0,
+          74.6
+        ],
+        "fits_above": 971
+      },
+      "d1-3-ultra": {
+        "gap": 80.9,
+        "ci95": [
+          17.5,
+          142.6
+        ],
+        "fits_above": 993
+      },
+      "clef-2": {
+        "gap": 89.9,
+        "ci95": [
+          29.3,
+          158.2
+        ],
+        "fits_above": 998
+      },
+      "clef": {
+        "gap": 117.6,
+        "ci95": [
+          28.9,
+          213.2
+        ],
+        "fits_above": 992
+      },
+      "random": {
+        "gap": 543.8,
+        "ci95": [
+          442.7,
+          687.4
+        ],
+        "fits_above": 1000
+      }
+    },
+    "d1-ultra": {
+      "foul-play": {
+        "gap": -577.3,
+        "ci95": [
+          -716.3,
+          -492.6
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -246.0,
+        "ci95": [
+          -337.2,
+          -164.5
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -242.2,
+        "ci95": [
+          -357.4,
+          -136.6
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -108.9,
+        "ci95": [
+          -175.9,
+          -36.3
+        ],
+        "fits_above": 2
+      },
+      "gemini-decision-1": {
+        "gap": -73.9,
+        "ci95": [
+          -158.9,
+          8.4
+        ],
+        "fits_above": 37
+      },
+      "mammoth-1": {
+        "gap": -59.6,
+        "ci95": [
+          -108.5,
+          -14.2
+        ],
+        "fits_above": 3
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -11.4,
+        "ci95": [
+          -89.7,
+          61.5
+        ],
+        "fits_above": 379
+      },
+      "microsoft-decision-1-1": {
+        "gap": 5.7,
+        "ci95": [
+          -62.5,
+          70.4
+        ],
+        "fits_above": 532
+      },
+      "jev-1-14": {
+        "gap": 14.2,
+        "ci95": [
+          -63.1,
+          93.1
+        ],
+        "fits_above": 627
+      },
+      "pplx-decider-v1-3": {
+        "gap": 25.7,
+        "ci95": [
+          -29.1,
+          83.5
+        ],
+        "fits_above": 800
+      },
+      "d1-3-ultra": {
+        "gap": 69.6,
+        "ci95": [
+          20.7,
+          113.1
+        ],
+        "fits_above": 997
+      },
+      "clef-2": {
+        "gap": 78.6,
+        "ci95": [
+          23.7,
+          136.0
+        ],
+        "fits_above": 997
+      },
+      "clef": {
+        "gap": 106.3,
+        "ci95": [
+          40.5,
+          171.5
+        ],
+        "fits_above": 1000
+      },
+      "random": {
+        "gap": 532.4,
+        "ci95": [
+          449.6,
+          668.1
+        ],
+        "fits_above": 1000
+      }
+    },
+    "microsoft-decision-1-1": {
+      "foul-play": {
+        "gap": -583.0,
+        "ci95": [
+          -715.1,
+          -489.7
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -251.6,
+        "ci95": [
+          -339.7,
+          -183.1
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -247.9,
+        "ci95": [
+          -369.3,
+          -166.9
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -114.6,
+        "ci95": [
+          -178.1,
+          -57.4
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -79.6,
+        "ci95": [
+          -149.2,
+          -17.2
+        ],
+        "fits_above": 5
+      },
+      "mammoth-1": {
+        "gap": -65.3,
+        "ci95": [
+          -104.8,
+          -25.7
+        ],
+        "fits_above": 0
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -17.0,
+        "ci95": [
+          -87.9,
+          45.9
+        ],
+        "fits_above": 317
+      },
+      "d1-ultra": {
+        "gap": -5.7,
+        "ci95": [
+          -70.4,
+          62.5
+        ],
+        "fits_above": 434
+      },
+      "jev-1-14": {
+        "gap": 8.6,
+        "ci95": [
+          -40.2,
+          54.9
+        ],
+        "fits_above": 630
+      },
+      "pplx-decider-v1-3": {
+        "gap": 20.0,
+        "ci95": [
+          -43.0,
+          84.4
+        ],
+        "fits_above": 735
+      },
+      "d1-3-ultra": {
+        "gap": 63.9,
+        "ci95": [
+          5.8,
+          121.9
+        ],
+        "fits_above": 985
+      },
+      "clef-2": {
+        "gap": 72.9,
+        "ci95": [
+          22.9,
+          126.3
+        ],
+        "fits_above": 997
+      },
+      "clef": {
+        "gap": 100.6,
+        "ci95": [
+          11.8,
+          196.1
+        ],
+        "fits_above": 984
+      },
+      "random": {
+        "gap": 526.7,
+        "ci95": [
+          428.2,
+          677.8
+        ],
+        "fits_above": 1000
+      }
+    },
+    "jev-1-14": {
+      "foul-play": {
+        "gap": -591.5,
+        "ci95": [
+          -741.8,
+          -482.2
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -260.2,
+        "ci95": [
+          -347.8,
+          -188.6
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -256.5,
+        "ci95": [
+          -364.4,
+          -179.8
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -123.1,
+        "ci95": [
+          -191.4,
+          -68.7
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -88.2,
+        "ci95": [
+          -141.8,
+          -37.5
+        ],
+        "fits_above": 0
+      },
+      "mammoth-1": {
+        "gap": -73.8,
+        "ci95": [
+          -129.5,
+          -11.1
+        ],
+        "fits_above": 9
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -25.6,
+        "ci95": [
+          -87.3,
+          34.3
+        ],
+        "fits_above": 200
+      },
+      "d1-ultra": {
+        "gap": -14.2,
+        "ci95": [
+          -93.1,
+          63.1
+        ],
+        "fits_above": 354
+      },
+      "microsoft-decision-1-1": {
+        "gap": -8.6,
+        "ci95": [
+          -54.9,
+          40.2
+        ],
+        "fits_above": 320
+      },
+      "pplx-decider-v1-3": {
+        "gap": 11.5,
+        "ci95": [
+          -40.3,
+          61.3
+        ],
+        "fits_above": 659
+      },
+      "d1-3-ultra": {
+        "gap": 55.3,
+        "ci95": [
+          -17.7,
+          133.7
+        ],
+        "fits_above": 921
+      },
+      "clef-2": {
+        "gap": 64.3,
+        "ci95": [
+          14.6,
+          111.4
+        ],
+        "fits_above": 994
+      },
+      "clef": {
+        "gap": 92.0,
+        "ci95": [
+          14.4,
+          175.4
+        ],
+        "fits_above": 991
+      },
+      "random": {
+        "gap": 518.2,
+        "ci95": [
+          415.5,
+          672.6
+        ],
+        "fits_above": 1000
+      }
+    },
+    "pplx-decider-v1-3": {
+      "foul-play": {
+        "gap": -603.0,
+        "ci95": [
+          -738.4,
+          -518.3
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -271.7,
+        "ci95": [
+          -365.4,
+          -197.9
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -268.0,
+        "ci95": [
+          -365.7,
+          -183.7
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -134.6,
+        "ci95": [
+          -217.9,
+          -58.5
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -99.6,
+        "ci95": [
+          -148.5,
+          -46.4
+        ],
+        "fits_above": 0
+      },
+      "mammoth-1": {
+        "gap": -85.3,
+        "ci95": [
+          -139.6,
+          -39.8
+        ],
+        "fits_above": 0
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -37.1,
+        "ci95": [
+          -74.6,
+          0.0
+        ],
+        "fits_above": 13
+      },
+      "d1-ultra": {
+        "gap": -25.7,
+        "ci95": [
+          -83.5,
+          29.1
+        ],
+        "fits_above": 173
+      },
+      "microsoft-decision-1-1": {
+        "gap": -20.0,
+        "ci95": [
+          -84.4,
+          43.0
+        ],
+        "fits_above": 235
+      },
+      "jev-1-14": {
+        "gap": -11.5,
+        "ci95": [
+          -61.3,
+          40.3
+        ],
+        "fits_above": 306
+      },
+      "d1-3-ultra": {
+        "gap": 43.9,
+        "ci95": [
+          -12.0,
+          94.8
+        ],
+        "fits_above": 931
+      },
+      "clef-2": {
+        "gap": 52.9,
+        "ci95": [
+          14.9,
+          96.7
+        ],
+        "fits_above": 1000
+      },
+      "clef": {
+        "gap": 80.6,
+        "ci95": [
+          14.4,
+          147.3
+        ],
+        "fits_above": 989
+      },
+      "random": {
+        "gap": 506.7,
+        "ci95": [
+          406.2,
+          645.3
+        ],
+        "fits_above": 1000
+      }
+    },
+    "d1-3-ultra": {
+      "foul-play": {
+        "gap": -646.8,
+        "ci95": [
+          -764.7,
+          -577.0
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -315.5,
+        "ci95": [
+          -386.6,
+          -259.0
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -311.8,
+        "ci95": [
+          -415.6,
+          -213.2
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -178.5,
+        "ci95": [
+          -263.1,
+          -98.6
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -143.5,
+        "ci95": [
+          -207.6,
+          -85.0
+        ],
+        "fits_above": 0
+      },
+      "mammoth-1": {
+        "gap": -129.2,
+        "ci95": [
+          -164.8,
+          -95.7
+        ],
+        "fits_above": 0
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -80.9,
+        "ci95": [
+          -142.6,
+          -17.5
+        ],
+        "fits_above": 6
+      },
+      "d1-ultra": {
+        "gap": -69.6,
+        "ci95": [
+          -113.1,
+          -20.7
+        ],
+        "fits_above": 3
+      },
+      "microsoft-decision-1-1": {
+        "gap": -63.9,
+        "ci95": [
+          -121.9,
+          -5.8
+        ],
+        "fits_above": 9
+      },
+      "jev-1-14": {
+        "gap": -55.3,
+        "ci95": [
+          -133.7,
+          17.7
+        ],
+        "fits_above": 67
+      },
+      "pplx-decider-v1-3": {
+        "gap": -43.9,
+        "ci95": [
+          -94.8,
+          12.0
+        ],
+        "fits_above": 54
+      },
+      "clef-2": {
+        "gap": 9.0,
+        "ci95": [
+          -54.0,
+          63.6
+        ],
+        "fits_above": 633
+      },
+      "clef": {
+        "gap": 36.7,
+        "ci95": [
+          -27.1,
+          103.6
+        ],
+        "fits_above": 853
+      },
+      "random": {
+        "gap": 462.9,
+        "ci95": [
+          368.8,
+          618.2
+        ],
+        "fits_above": 1000
+      }
+    },
+    "clef-2": {
+      "foul-play": {
+        "gap": -655.8,
+        "ci95": [
+          -798.9,
+          -551.8
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -324.5,
+        "ci95": [
+          -423.0,
+          -240.9
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -320.8,
+        "ci95": [
+          -445.9,
+          -214.2
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -187.5,
+        "ci95": [
+          -261.9,
+          -115.2
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -152.5,
+        "ci95": [
+          -205.2,
+          -101.3
+        ],
+        "fits_above": 0
+      },
+      "mammoth-1": {
+        "gap": -138.2,
+        "ci95": [
+          -192.5,
+          -88.1
+        ],
+        "fits_above": 0
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -89.9,
+        "ci95": [
+          -158.2,
+          -29.3
+        ],
+        "fits_above": 1
+      },
+      "d1-ultra": {
+        "gap": -78.6,
+        "ci95": [
+          -136.0,
+          -23.7
+        ],
+        "fits_above": 2
+      },
+      "microsoft-decision-1-1": {
+        "gap": -72.9,
+        "ci95": [
+          -126.3,
+          -22.9
+        ],
+        "fits_above": 3
+      },
+      "jev-1-14": {
+        "gap": -64.3,
+        "ci95": [
+          -111.4,
+          -14.6
+        ],
+        "fits_above": 4
+      },
+      "pplx-decider-v1-3": {
+        "gap": -52.9,
+        "ci95": [
+          -96.7,
+          -14.9
+        ],
+        "fits_above": 0
+      },
+      "d1-3-ultra": {
+        "gap": -9.0,
+        "ci95": [
+          -63.6,
+          54.0
+        ],
+        "fits_above": 340
+      },
+      "clef": {
+        "gap": 27.7,
+        "ci95": [
+          -53.2,
+          103.7
+        ],
+        "fits_above": 735
+      },
+      "random": {
+        "gap": 453.8,
+        "ci95": [
+          341.3,
+          614.9
+        ],
+        "fits_above": 1000
+      }
+    },
+    "clef": {
+      "foul-play": {
+        "gap": -683.5,
+        "ci95": [
+          -836.5,
+          -595.1
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -352.2,
+        "ci95": [
+          -423.4,
+          -292.3
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -348.5,
+        "ci95": [
+          -473.9,
+          -243.7
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -215.2,
+        "ci95": [
+          -299.9,
+          -133.8
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -180.2,
+        "ci95": [
+          -254.9,
+          -111.6
+        ],
+        "fits_above": 0
+      },
+      "mammoth-1": {
+        "gap": -165.9,
+        "ci95": [
+          -236.6,
+          -102.3
+        ],
+        "fits_above": 0
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -117.6,
+        "ci95": [
+          -213.2,
+          -28.9
+        ],
+        "fits_above": 6
+      },
+      "d1-ultra": {
+        "gap": -106.3,
+        "ci95": [
+          -171.5,
+          -40.5
+        ],
+        "fits_above": 0
+      },
+      "microsoft-decision-1-1": {
+        "gap": -100.6,
+        "ci95": [
+          -196.1,
+          -11.8
+        ],
+        "fits_above": 14
+      },
+      "jev-1-14": {
+        "gap": -92.0,
+        "ci95": [
+          -175.4,
+          -14.4
+        ],
+        "fits_above": 7
+      },
+      "pplx-decider-v1-3": {
+        "gap": -80.6,
+        "ci95": [
+          -147.3,
+          -14.4
+        ],
+        "fits_above": 9
+      },
+      "d1-3-ultra": {
+        "gap": -36.7,
+        "ci95": [
+          -103.6,
+          27.1
+        ],
+        "fits_above": 130
+      },
+      "clef-2": {
+        "gap": -27.7,
+        "ci95": [
+          -103.7,
+          53.2
+        ],
+        "fits_above": 235
+      },
+      "random": {
+        "gap": 426.2,
+        "ci95": [
+          318.3,
+          578.1
+        ],
+        "fits_above": 1000
+      }
+    },
+    "random": {
+      "foul-play": {
+        "gap": -1109.7,
+        "ci95": [
+          -1288.9,
+          -1015.0
+        ],
+        "fits_above": 0
+      },
+      "ourbot": {
+        "gap": -778.4,
+        "ci95": [
+          -944.0,
+          -674.4
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-2": {
+        "gap": -774.7,
+        "ci95": [
+          -916.7,
+          -688.3
+        ],
+        "fits_above": 0
+      },
+      "simple-heuristics": {
+        "gap": -641.3,
+        "ci95": [
+          -788.9,
+          -552.4
+        ],
+        "fits_above": 0
+      },
+      "gemini-decision-1": {
+        "gap": -606.3,
+        "ci95": [
+          -774.3,
+          -489.9
+        ],
+        "fits_above": 0
+      },
+      "mammoth-1": {
+        "gap": -592.0,
+        "ci95": [
+          -739.1,
+          -501.9
+        ],
+        "fits_above": 0
+      },
+      "gpt-6-luna-decisions": {
+        "gap": -543.8,
+        "ci95": [
+          -687.4,
+          -442.7
+        ],
+        "fits_above": 0
+      },
+      "d1-ultra": {
+        "gap": -532.4,
+        "ci95": [
+          -668.1,
+          -449.6
+        ],
+        "fits_above": 0
+      },
+      "microsoft-decision-1-1": {
+        "gap": -526.7,
+        "ci95": [
+          -677.8,
+          -428.2
+        ],
+        "fits_above": 0
+      },
+      "jev-1-14": {
+        "gap": -518.2,
+        "ci95": [
+          -672.6,
+          -415.5
+        ],
+        "fits_above": 0
+      },
+      "pplx-decider-v1-3": {
+        "gap": -506.7,
+        "ci95": [
+          -645.3,
+          -406.2
+        ],
+        "fits_above": 0
+      },
+      "d1-3-ultra": {
+        "gap": -462.9,
+        "ci95": [
+          -618.2,
+          -368.8
+        ],
+        "fits_above": 0
+      },
+      "clef-2": {
+        "gap": -453.8,
+        "ci95": [
+          -614.9,
+          -341.3
+        ],
+        "fits_above": 0
+      },
+      "clef": {
+        "gap": -426.2,
+        "ci95": [
+          -578.1,
+          -318.3
+        ],
+        "fits_above": 0
+      }
+    }
+  },
+  "jackknife": {
+    "unit": "seed",
+    "refits": [
+      {
+        "left_out_seed": 1001,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2119.4,
+          "ourbot": 1789.8,
+          "gemini-decision-2": 1773.8,
+          "simple-heuristics": 1670.2,
+          "gemini-decision-1": 1618.4,
+          "mammoth-1": 1615.3,
+          "gpt-6-luna-decisions": 1552.3,
+          "d1-ultra": 1552.3,
+          "microsoft-decision-1-1": 1561.7,
+          "jev-1-14": 1539.6,
+          "pplx-decider-v1-3": 1517.3,
+          "d1-3-ultra": 1481.5,
+          "clef-2": 1478.2,
+          "clef": 1430.0,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1002,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "gemini-decision-2",
+        "ratings": {
+          "foul-play": 2103.0,
+          "ourbot": 1763.8,
+          "gemini-decision-2": 1784.4,
+          "simple-heuristics": 1635.4,
+          "gemini-decision-1": 1593.6,
+          "mammoth-1": 1599.9,
+          "gpt-6-luna-decisions": 1552.5,
+          "d1-ultra": 1536.8,
+          "microsoft-decision-1-1": 1527.3,
+          "jev-1-14": 1508.3,
+          "pplx-decider-v1-3": 1505.1,
+          "d1-3-ultra": 1469.5,
+          "clef-2": 1449.5,
+          "clef": 1415.0,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1003,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2083.8,
+          "ourbot": 1753.4,
+          "gemini-decision-2": 1749.4,
+          "simple-heuristics": 1627.1,
+          "gemini-decision-1": 1588.2,
+          "mammoth-1": 1572.4,
+          "gpt-6-luna-decisions": 1519.0,
+          "d1-ultra": 1509.5,
+          "microsoft-decision-1-1": 1506.4,
+          "jev-1-14": 1500.1,
+          "pplx-decider-v1-3": 1490.6,
+          "d1-3-ultra": 1442.0,
+          "clef-2": 1442.0,
+          "clef": 1404.7,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1004,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2123.1,
+          "ourbot": 1816.4,
+          "gemini-decision-2": 1778.9,
+          "simple-heuristics": 1641.0,
+          "gemini-decision-1": 1641.0,
+          "mammoth-1": 1602.6,
+          "gpt-6-luna-decisions": 1564.7,
+          "d1-ultra": 1542.6,
+          "microsoft-decision-1-1": 1545.8,
+          "jev-1-14": 1539.4,
+          "pplx-decider-v1-3": 1520.3,
+          "d1-3-ultra": 1481.2,
+          "clef-2": 1474.6,
+          "clef": 1440.3,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1005,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2068.9,
+          "ourbot": 1760.6,
+          "gemini-decision-2": 1744.4,
+          "simple-heuristics": 1633.0,
+          "gemini-decision-1": 1574.9,
+          "mammoth-1": 1568.6,
+          "gpt-6-luna-decisions": 1515.3,
+          "d1-ultra": 1527.8,
+          "microsoft-decision-1-1": 1502.7,
+          "jev-1-14": 1499.6,
+          "pplx-decider-v1-3": 1483.7,
+          "d1-3-ultra": 1438.3,
+          "clef-2": 1431.6,
+          "clef": 1421.5,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1006,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2124.0,
+          "ourbot": 1812.2,
+          "gemini-decision-2": 1800.1,
+          "simple-heuristics": 1669.3,
+          "gemini-decision-1": 1650.0,
+          "mammoth-1": 1624.7,
+          "gpt-6-luna-decisions": 1587.0,
+          "d1-ultra": 1561.9,
+          "microsoft-decision-1-1": 1555.6,
+          "jev-1-14": 1558.7,
+          "pplx-decider-v1-3": 1552.4,
+          "d1-3-ultra": 1497.4,
+          "clef-2": 1494.1,
+          "clef": 1473.8,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1007,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "gemini-decision-2",
+        "ratings": {
+          "foul-play": 2113.0,
+          "ourbot": 1782.5,
+          "gemini-decision-2": 1808.4,
+          "simple-heuristics": 1659.6,
+          "gemini-decision-1": 1609.9,
+          "mammoth-1": 1593.8,
+          "gpt-6-luna-decisions": 1539.5,
+          "d1-ultra": 1517.0,
+          "microsoft-decision-1-1": 1529.9,
+          "jev-1-14": 1529.9,
+          "pplx-decider-v1-3": 1500.9,
+          "d1-3-ultra": 1451.2,
+          "clef-2": 1444.4,
+          "clef": 1423.5,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1008,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2124.8,
+          "ourbot": 1780.2,
+          "gemini-decision-2": 1767.2,
+          "simple-heuristics": 1616.7,
+          "gemini-decision-1": 1584.2,
+          "mammoth-1": 1574.5,
+          "gpt-6-luna-decisions": 1526.9,
+          "d1-ultra": 1514.2,
+          "microsoft-decision-1-1": 1507.9,
+          "jev-1-14": 1488.7,
+          "pplx-decider-v1-3": 1485.5,
+          "d1-3-ultra": 1456.3,
+          "clef-2": 1419.4,
+          "clef": 1412.5,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1009,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "gemini-decision-2",
+        "ratings": {
+          "foul-play": 2102.9,
+          "ourbot": 1744.0,
+          "gemini-decision-2": 1772.9,
+          "simple-heuristics": 1615.9,
+          "gemini-decision-1": 1586.8,
+          "mammoth-1": 1567.7,
+          "gpt-6-luna-decisions": 1542.5,
+          "d1-ultra": 1514.1,
+          "microsoft-decision-1-1": 1507.8,
+          "jev-1-14": 1504.6,
+          "pplx-decider-v1-3": 1498.3,
+          "d1-3-ultra": 1436.5,
+          "clef-2": 1439.9,
+          "clef": 1391.6,
+          "random": 1000.0
+        }
+      },
+      {
+        "left_out_seed": 1010,
+        "games": 1890,
+        "leader": "foul-play",
+        "runner_up": "ourbot",
+        "ratings": {
+          "foul-play": 2152.8,
+          "ourbot": 1794.1,
+          "gemini-decision-2": 1781.8,
+          "simple-heuristics": 1656.1,
+          "gemini-decision-1": 1626.9,
+          "mammoth-1": 1610.9,
+          "gpt-6-luna-decisions": 1547.9,
+          "d1-ultra": 1557.3,
+          "microsoft-decision-1-1": 1532.1,
+          "jev-1-14": 1522.5,
+          "pplx-decider-v1-3": 1522.5,
+          "d1-3-ultra": 1483.6,
+          "clef-2": 1473.7,
+          "clef": 1456.8,
+          "random": 1000.0
+        }
+      }
+    ],
+    "rating_range": {
+      "foul-play": [
+        2068.9,
+        2152.8
+      ],
+      "ourbot": [
+        1744.0,
+        1816.4
+      ],
+      "gemini-decision-2": [
+        1744.4,
+        1808.4
+      ],
+      "simple-heuristics": [
+        1615.9,
+        1670.2
+      ],
+      "gemini-decision-1": [
+        1574.9,
+        1650.0
+      ],
+      "mammoth-1": [
+        1567.7,
+        1624.7
+      ],
+      "gpt-6-luna-decisions": [
+        1515.3,
+        1587.0
+      ],
+      "d1-ultra": [
+        1509.5,
+        1561.9
+      ],
+      "microsoft-decision-1-1": [
+        1502.7,
+        1561.7
+      ],
+      "jev-1-14": [
+        1488.7,
+        1558.7
+      ],
+      "pplx-decider-v1-3": [
+        1483.7,
+        1552.4
+      ],
+      "d1-3-ultra": [
+        1436.5,
+        1497.4
+      ],
+      "clef-2": [
+        1419.4,
+        1494.1
+      ],
+      "clef": [
+        1391.6,
+        1473.8
+      ],
+      "random": [
+        1000.0,
+        1000.0
+      ]
+    },
+    "house_margin_over_best_entrant": {
+      "house": "ourbot",
+      "min": -28.9,
+      "max": 37.5
+    }
+  }
+}

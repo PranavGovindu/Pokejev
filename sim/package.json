@@ -1,0 +1,17 @@
+{
+  "name": "pokejev-sim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node side of the PokeJev exporter: replay indexing on the pinned simulator and battle narration",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@pkmn/client": "0.7.5",
+    "@pkmn/data": "0.11.3",
+    "@pkmn/dex": "0.11.3",
+    "@pkmn/protocol": "0.7.5",
+    "@pkmn/view": "0.7.5"
+  }
+}

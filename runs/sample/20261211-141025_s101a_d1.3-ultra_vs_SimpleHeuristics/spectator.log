@@ -1,0 +1,273 @@
+|t:|1796978425
+|gametype|singles
+|player|p1|p1 d1.3-ultra||
+|player|p2|p2 SimpleHeuristic||
+|gen|9
+|tier|[Gen 9] Random Battle
+|rule|Species Clause: Limit one of each Pokemon
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Illusion Level Mod: Illusion disguises the Pokemon's true level
+|
+|t:|1796978426
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Arcanine|Arcanine, L84, M|100/100
+|switch|p2a: Gumshoos|Gumshoos, L95, F|100/100
+|-ability|p1a: Arcanine|Intimidate|boost
+|-unboost|p2a: Gumshoos|atk|1
+|turn|1
+|
+|t:|1796978426
+|move|p1a: Arcanine|Flare Blitz|p2a: Gumshoos
+|-damage|p2a: Gumshoos|47/100
+|-damage|p1a: Arcanine|81/100|[from] Recoil
+|move|p2a: Gumshoos|Earthquake|p1a: Arcanine
+|-supereffective|p1a: Arcanine
+|-damage|p1a: Arcanine|7/100
+|
+|upkeep
+|turn|2
+|
+|t:|1796978427
+|move|p1a: Arcanine|Flare Blitz|p2a: Gumshoos
+|-damage|p2a: Gumshoos|0 fnt
+|faint|p2a: Gumshoos
+|-damage|p1a: Arcanine|0 fnt|[from] Recoil
+|faint|p1a: Arcanine
+|
+|upkeep
+|
+|t:|1796978428
+|switch|p1a: Spidops|Spidops, L96, M|100/100
+|switch|p2a: Spectrier|Spectrier, L75|100/100
+|turn|3
+|
+|t:|1796978428
+|move|p2a: Spectrier|Shadow Ball|p1a: Spidops
+|-damage|p1a: Spidops|66/100
+|move|p1a: Spidops|Toxic Spikes|p2a: Spectrier
+|-sidestart|p2: p2 SimpleHeuristic|move: Toxic Spikes
+|
+|upkeep
+|turn|4
+|
+|t:|1796978429
+|switch|p1a: Gumshoos|Gumshoos, L95, M|100/100
+|move|p2a: Spectrier|Shadow Ball|p1a: Gumshoos
+|-immune|p1a: Gumshoos
+|
+|upkeep
+|turn|5
+|
+|t:|1796978430
+|move|p2a: Spectrier|Tera Blast|p1a: Gumshoos
+|-damage|p1a: Gumshoos|76/100
+|move|p1a: Gumshoos|Earthquake|p2a: Spectrier
+|-damage|p2a: Spectrier|14/100
+|
+|-heal|p2a: Spectrier|20/100|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1796978430
+|move|p2a: Spectrier|Tera Blast|p1a: Gumshoos
+|-damage|p1a: Gumshoos|53/100
+|move|p1a: Gumshoos|Earthquake|p2a: Spectrier
+|-damage|p2a: Spectrier|0 fnt
+|faint|p2a: Spectrier
+|
+|upkeep
+|
+|t:|1796978430
+|switch|p2a: Volbeat|Volbeat, L90, M|100/100
+|turn|7
+|
+|t:|1796978431
+|switch|p1a: Oricorio|Oricorio-Pa'u, L87, M|100/100
+|move|p2a: Volbeat|U-turn|p1a: Oricorio
+|-damage|p1a: Oricorio|69/100
+|
+|t:|1796978431
+|switch|p2a: Pincurchin|Pincurchin, F|100/100|[from] U-turn
+|-status|p2a: Pincurchin|psn
+|-fieldstart|move: Electric Terrain|[from] ability: Electric Surge|[of] p2a: Pincurchin
+|
+|-damage|p2a: Pincurchin|88/100 psn|[from] psn
+|upkeep
+|turn|8
+|
+|t:|1796978432
+|move|p1a: Oricorio|Quiver Dance|p1a: Oricorio
+|-boost|p1a: Oricorio|spa|1
+|-boost|p1a: Oricorio|spd|1
+|-boost|p1a: Oricorio|spe|1
+|move|p2a: Pincurchin|Zing Zap|p1a: Oricorio
+|-supereffective|p1a: Oricorio
+|-damage|p1a: Oricorio|0 fnt
+|faint|p1a: Oricorio
+|
+|-heal|p2a: Pincurchin|94/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|82/100 psn|[from] psn
+|upkeep
+|
+|t:|1796978432
+|switch|p1a: Eelektross|Eelektross, L87, M|100/100
+|turn|9
+|
+|t:|1796978433
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|1
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|1
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|78/100
+|
+|-heal|p1a: Eelektross|85/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|88/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|76/100 psn|[from] psn
+|upkeep
+|turn|10
+|
+|t:|1796978434
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|1
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|1
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|70/100
+|
+|-heal|p1a: Eelektross|76/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|82/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|69/100 psn|[from] psn
+|upkeep
+|turn|11
+|
+|t:|1796978435
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|1
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|1
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|64/100
+|
+|-heal|p1a: Eelektross|70/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|76/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|63/100 psn|[from] psn
+|-fieldend|move: Electric Terrain
+|upkeep
+|turn|12
+|
+|t:|1796978435
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|1
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|1
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|59/100
+|
+|-heal|p1a: Eelektross|65/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|69/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|57/100 psn|[from] psn
+|upkeep
+|turn|13
+|
+|t:|1796978436
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|1
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|1
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|57/100
+|-unboost|p1a: Eelektross|def|1
+|
+|-heal|p1a: Eelektross|63/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|63/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|51/100 psn|[from] psn
+|upkeep
+|turn|14
+|
+|t:|1796978436
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|1
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|1
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|54/100
+|
+|-heal|p1a: Eelektross|60/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|57/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|45/100 psn|[from] psn
+|upkeep
+|turn|15
+|
+|t:|1796978437
+|move|p1a: Eelektross|Coil|p1a: Eelektross
+|-boost|p1a: Eelektross|atk|0
+|-boost|p1a: Eelektross|def|1
+|-boost|p1a: Eelektross|accuracy|0
+|move|p2a: Pincurchin|Liquidation|p1a: Eelektross
+|-damage|p1a: Eelektross|52/100
+|
+|-heal|p1a: Eelektross|58/100|[from] item: Leftovers
+|-heal|p2a: Pincurchin|51/100 psn|[from] item: Leftovers
+|-damage|p2a: Pincurchin|38/100 psn|[from] psn
+|upkeep
+|turn|16
+|
+|t:|1796978437
+|move|p1a: Eelektross|Fire Punch|p2a: Pincurchin
+|-crit|p2a: Pincurchin
+|-damage|p2a: Pincurchin|0 fnt
+|faint|p2a: Pincurchin
+|
+|-heal|p1a: Eelektross|65/100|[from] item: Leftovers
+|upkeep
+|
+|t:|1796978437
+|switch|p2a: Smeargle|Smeargle, L95, M|100/100
+|-status|p2a: Smeargle|psn
+|turn|17
+|
+|t:|1796978438
+|move|p2a: Smeargle|Sticky Web|p1a: Eelektross
+|-sidestart|p1: p1 d1.3-ultra|move: Sticky Web
+|move|p1a: Eelektross|Supercell Slam|p2a: Smeargle
+|-enditem|p2a: Smeargle|Focus Sash
+|-damage|p2a: Smeargle|1/100 psn
+|
+|-heal|p1a: Eelektross|71/100|[from] item: Leftovers
+|-damage|p2a: Smeargle|0 fnt|[from] psn
+|faint|p2a: Smeargle
+|upkeep
+|
+|t:|1796978438
+|switch|p2a: Volbeat|Volbeat, L90, M|100/100
+|turn|18
+|
+|t:|1796978439
+|move|p2a: Volbeat|U-turn|p1a: Eelektross
+|-damage|p1a: Eelektross|64/100
+|
+|t:|1796978439
+|switch|p2a: Rabsca|Rabsca, L91, M|100/100|[from] U-turn
+|move|p1a: Eelektross|Supercell Slam|p2a: Rabsca
+|-damage|p2a: Rabsca|0 fnt
+|faint|p2a: Rabsca
+|
+|-heal|p1a: Eelektross|70/100|[from] item: Leftovers
+|upkeep
+|
+|t:|1796978439
+|switch|p2a: Volbeat|Volbeat, L90, M|100/100
+|turn|19
+|
+|t:|1796978439
+|move|p2a: Volbeat|U-turn|p1a: Eelektross
+|-damage|p1a: Eelektross|63/100
+|move|p1a: Eelektross|Supercell Slam|p2a: Volbeat
+|-damage|p2a: Volbeat|0 fnt
+|faint|p2a: Volbeat
+|
+|win|p1 d1.3-ultra

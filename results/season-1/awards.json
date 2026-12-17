@@ -1,0 +1,192 @@
+{
+  "schema": "pokejev.awards/1",
+  "season": "season-1",
+  "awards": [
+    {
+      "id": "champion",
+      "title": "Champion",
+      "rule": "Rank 1, if it is first in at least 950 of the 1,000 bootstrap fits. A player is tied with the winner when the winner finished above it in fewer than 975 of the 1,000 bootstrap fits.",
+      "winner": "foul-play",
+      "tied_with": [],
+      "value": 1000,
+      "basis": "Foul Play first in 1,000 of 1,000 fits",
+      "game": null
+    },
+    {
+      "id": "best-decision-model",
+      "title": "Best decision model",
+      "rule": "The top-rated decision model, listed with every decision model tied with it. A player is tied with the winner when the winner finished above it in fewer than 975 of the 1,000 bootstrap fits.",
+      "winner": "gemini-decision-1",
+      "tied_with": [
+        "mammoth-1",
+        "gpt-6-luna-decisions",
+        "d1-ultra"
+      ],
+      "value": 1601.9,
+      "basis": "Gemini Decision 1 rated 1601.9 (95% CI 1484.7 to 1771.0); tied with Mammoth 1, GPT-6 Luna Decisions and d1-ultra: above Mammoth 1 in 667, GPT-6 Luna Decisions in 971 and d1-ultra in 946 of 1,000 fits; separated from the rest, nearest Microsoft Decision 1.1 (995 of 1,000)",
+      "game": null
+    },
+    {
+      "id": "best-script",
+      "title": "Best script",
+      "rule": "The top-rated bot without search, listed with every such bot tied with it. A player is tied with the winner when the winner finished above it in fewer than 975 of the 1,000 bootstrap fits.",
+      "winner": "ourbot",
+      "tied_with": [],
+      "value": 1789.4,
+      "basis": "OurBot rated 1789.4 (95% CI 1679.1 to 1968.9); separated from every other, nearest SimpleHeuristics (997 of 1,000)",
+      "game": null
+    },
+    {
+      "id": "upset-of-the-season",
+      "title": "Upset of the season",
+      "rule": "The win with the largest rating gap: the loser's rating minus the winner's.",
+      "winner": "clef",
+      "tied_with": [],
+      "value": 676.3,
+      "basis": "Clef (1424.0) beat Foul Play (2100.3), 676.3 points higher, in 42 turns, seed 1010a",
+      "game": "clef-vs-foul-play-1010a"
+    },
+    {
+      "id": "cleanest-decision-model",
+      "title": "Cleanest decision model",
+      "rule": "The decision model with the fewest avoidable immunity hits per 100 free decisions.",
+      "winner": "gemini-decision-1",
+      "tied_with": [],
+      "value": 0.1923,
+      "basis": "Gemini Decision 1: 11 avoidable immunity hits in 5,719 free decisions, 0.19 per 100; next Microsoft Decision 1.1 at 0.28",
+      "game": null
+    },
+    {
+      "id": "longest-game",
+      "title": "Longest game",
+      "rule": "The game with the most turns; a tie goes to the first game by id.",
+      "winner": "d1-3-ultra",
+      "tied_with": [],
+      "value": 67,
+      "basis": "d1-ultra vs d1.3-ultra, seed 1008b: 67 turns, won by d1.3-ultra",
+      "game": "d1-ultra-vs-d1-3-ultra-1008b"
+    }
+  ],
+  "highlights": [
+    {
+      "rank": 1,
+      "title": "Clef beats Foul Play: the Truant dance and a 70% Focus Blast",
+      "game": "clef-vs-foul-play-1010a",
+      "focus_turns": [
+        22,
+        34,
+        41,
+        42
+      ],
+      "why": "The season's biggest upset, 676 rating points: Clef, the lowest-rated decision model, beats Foul Play, which went 249-11. From T24 to T39 Foul Play makes 14 voluntary switches around Clef's Slaking, which can only attack every other turn, and on T42 Hypno's 70%-accurate Focus Blast KOs Passimian to win."
+    },
+    {
+      "rank": 2,
+      "title": "GPT-6.3 Astra 6-0s OurBot, explaining every move",
+      "game": "gpt-6-3-astra-medium-vs-ourbot-1002b",
+      "focus_turns": [
+        4,
+        8,
+        12,
+        18
+      ],
+      "why": "Exhibition game. GPT-6.3 Astra beats OurBot 6-0 in 18 turns and gives a one-line reason with each of its 18 choices; on T8 it brings in Grimmsnarl because it \"is immune to the locked Outrage\"."
+    },
+    {
+      "rank": 3,
+      "title": "Calm Mind x32 vs Toxic Spikes x12",
+      "game": "d1-ultra-vs-ourbot-1003a",
+      "focus_turns": [
+        18,
+        24,
+        42,
+        49,
+        50
+      ],
+      "why": "d1-ultra's Alcremie uses Calm Mind on 32 straight turns, T18 to T49, 26 of them already at +6, until it runs out of PP. OurBot's Vespiquen uses Toxic Spikes 12 times and the last 10 fail. OurBot wins on T62."
+    },
+    {
+      "rank": 4,
+      "title": "Alcremie, 2 Pokémon to 6, sweeps Gemini",
+      "game": "clef-vs-gemini-decision-1-1003a",
+      "focus_turns": [
+        27,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "why": "The season's biggest comeback by team HP: at the start of T27 Clef trails by 62 points and 2 Pokémon to 6. Its Alcremie, boosted by Calm Mind, KOs all six of Gemini Decision 1's Pokémon: Calyrex on T27, then five in a row from T42 to T46. Clef has the lowest rating of the ten decision models and Gemini Decision 1 the highest."
+    },
+    {
+      "rank": 5,
+      "title": "Random's Iron Bundle wins on 1% HP",
+      "game": "clef-vs-random-1004a",
+      "focus_turns": [
+        14,
+        19,
+        24,
+        26
+      ],
+      "why": "Random picks uniformly among its legal options. At the start of T14 it trails Clef 2 Pokémon to 6; then its Iron Bundle KOs all six of Clef's Pokémon from T19 to T26 and wins on 1% HP."
+    },
+    {
+      "rank": 6,
+      "title": "Both teams wiped: the Life Orb photo finish",
+      "game": "gpt-6-luna-decisions-vs-ourbot-1007a",
+      "focus_turns": [
+        24,
+        25
+      ],
+      "why": "On T25 GPT-6 Luna Decisions' Deoxys KOs OurBot's last Pokémon with Dark Pulse, then faints to its own Life Orb recoil. The winner ends with no Pokémon standing, as in 4 other games this season."
+    },
+    {
+      "rank": 7,
+      "title": "Opus survives on 1%",
+      "game": "claude-opus-5-5-medium-vs-ourbot-1001b",
+      "focus_turns": [
+        19,
+        20,
+        21
+      ],
+      "why": "Exhibition game. The team-HP lead changes hands 8 times. Entei's Stone Edge misses on T19; then Regirock's Body Press KOs Kyogre on T20 and, after Lokix's U-turn leaves it on 1%, KOs Lokix on T21. Claude Opus 5.5 wins with less HP left than any other winner of the 20 exhibition games."
+    },
+    {
+      "rank": 8,
+      "title": "Morpeko, 1 vs 5",
+      "game": "mammoth-1-vs-jev-1-14-1002a",
+      "focus_turns": [
+        15,
+        18,
+        19,
+        20,
+        21
+      ],
+      "why": "Mammoth 1 is down to Morpeko against five Pokémon. Aura Wheel raises Morpeko's Speed six turns running, and it KOs all five from T15 to T21."
+    },
+    {
+      "rank": 9,
+      "title": "91% sure, 0% effective",
+      "game": "mammoth-1-vs-gpt-6-luna-decisions-1008a",
+      "focus_turns": [
+        20
+      ],
+      "why": "On T20 GPT-6 Luna Decisions plays Moongeist Beam into Regigigas at p = 0.91, although its prompt listed the move as x0 against it. No move the prompt showed as x0 was chosen with a higher probability all season."
+    },
+    {
+      "rank": 10,
+      "title": "OurBot's Alcremie answers Opus's turn-1 read",
+      "game": "ourbot-vs-claude-opus-5-5-medium-1003a",
+      "focus_turns": [
+        1,
+        12,
+        15,
+        17,
+        18,
+        19
+      ],
+      "why": "Exhibition game. Claude Opus 5.5 wins turn 1: its Gouging Fire terastallizes to Fairy (\"Tera Fairy makes us immune\"), Dragapult's Dragon Darts do nothing, and Outrage KOs Dragapult on T2. OurBot wins the game: Alcremie uses Calm Mind on T12 and T13, then KOs four Pokémon from T15 to T19, and OurBot finishes with five left."
+    }
+  ]
+}

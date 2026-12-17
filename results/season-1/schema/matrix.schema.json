@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/schema/matrix.schema.json",
+  "title": "PokeJev head-to-head matrix",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.matrix/1"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "order": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "matchup": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*--[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "a": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "b": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "a_wins": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "b_wins": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "games": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pairs": {
+            "type": "object",
+            "properties": {
+              "a_sweeps": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "b_sweeps": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "splits": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "a_sweeps",
+              "b_sweeps",
+              "splits"
+            ],
+            "additionalProperties": false
+          },
+          "game_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+            }
+          }
+        },
+        "required": [
+          "matchup",
+          "a",
+          "b",
+          "a_wins",
+          "b_wins",
+          "games",
+          "pairs",
+          "game_ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "season",
+    "order",
+    "cells"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,44 @@
+{
+  "game": "s101a",
+  "format": "gen9randombattle",
+  "pair_seed": 101,
+  "swapped": false,
+  "seeds": {
+    "battle": "sodium,612cf982cf3a17c5e7b8521b77141f04",
+    "p1_team": "sodium,757ee9da4da510401d60e1f95329a30f",
+    "p2_team": "sodium,73df2aa0084041bafbb4712e84500ac2"
+  },
+  "team_label": {
+    "p1": "A",
+    "p2": "B"
+  },
+  "open_book": true,
+  "winner_side": "p1",
+  "winner": "d1.3-ultra",
+  "turns": 19,
+  "wall_s": 14.6,
+  "p1": {
+    "agent": "d1.3-ultra",
+    "kind": "decision",
+    "decisions": 21,
+    "invalid_outputs": 0,
+    "fallbacks": 0,
+    "cost_usd": 0.001523,
+    "avg_latency_s": 0.647,
+    "tokens_in": 36270,
+    "tokens_out": 0,
+    "sim_errors": []
+  },
+  "p2": {
+    "agent": "SimpleHeuristics",
+    "kind": "bot",
+    "decisions": 26,
+    "invalid_outputs": 0,
+    "fallbacks": 0,
+    "cost_usd": 0.0,
+    "avg_latency_s": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "sim_errors": []
+  }
+}

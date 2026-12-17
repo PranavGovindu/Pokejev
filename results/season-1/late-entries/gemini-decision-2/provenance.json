@@ -1,0 +1,3099 @@
+{
+  "schema": "pokejev.provenance/1",
+  "season": "season-1",
+  "history_note": "Harness commit ids (recorded in summary.json, or inferred) refer to the 39-commit development history that preceded the public repository, which starts from a single squashed commit. PROVENANCE.md lists every development commit with its date and subject.",
+  "phases": [
+    {
+      "id": "late-gemini-decision-2",
+      "name": "Late entry: Gemini Decision 2 added",
+      "games_played": 280,
+      "net_games": 280,
+      "harness": "04b4ef2",
+      "recorded": true,
+      "prompt_version": "s1.1",
+      "notes": "Gemini Decision 2 appended to a copy of the season's run folder, at the harness commit of the season's final phase; the harness played only its games."
+    }
+  ],
+  "games": [
+    {
+      "game": "clef-2-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-2-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "clef-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-3-ultra-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "d1-ultra-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "foul-play-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-1-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-clef-2-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-3-ultra-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-d1-ultra-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-foul-play-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gemini-decision-1-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-gpt-6-luna-decisions-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-jev-1-14-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-mammoth-1-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-microsoft-decision-1-1-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-ourbot-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-pplx-decider-v1-3-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-random-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1001b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1002b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1003b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1004b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1005b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1006b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1007b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1008b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1009b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gemini-decision-2-vs-simple-heuristics-1010b",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "gpt-6-luna-decisions-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "jev-1-14-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "mammoth-1-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "microsoft-decision-1-1-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "ourbot-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "pplx-decider-v1-3-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "random-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1001a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1002a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1003a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1004a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1005a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1006a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1007a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "fixed"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1008a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1009a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    },
+    {
+      "game": "simple-heuristics-vs-gemini-decision-2-1010a",
+      "phase": "late-gemini-decision-2",
+      "harness": {
+        "commit": "04b4ef2",
+        "inferred_ref": null,
+        "evidence": "harness_commit recorded in summary.json"
+      },
+      "prompt_version": "s1.1",
+      "level_bug_signal": "not-applicable"
+    }
+  ]
+}

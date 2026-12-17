@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/PranavGovindu/Pokejev/blob/main/results/season-1/schema/provenance.schema.json",
+  "title": "Per-game provenance",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "pokejev.provenance/1"
+    },
+    "season": {
+      "type": "string",
+      "pattern": "^season-[0-9]+$"
+    },
+    "history_note": {
+      "type": "string"
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "games_played": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "net_games": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "harness": {
+            "type": "string"
+          },
+          "recorded": {
+            "type": "boolean"
+          },
+          "prompt_version": {
+            "enum": [
+              "s1.0",
+              "s1.1"
+            ]
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "games_played",
+          "net_games",
+          "harness",
+          "recorded",
+          "prompt_version",
+          "notes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "game": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*-vs-[a-z0-9]+(?:-[a-z0-9]+)*-[0-9]+[ab]$"
+          },
+          "phase": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "harness": {
+            "type": "object",
+            "properties": {
+              "commit": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{7,40}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "inferred_ref": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidence": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "commit",
+              "inferred_ref",
+              "evidence"
+            ],
+            "additionalProperties": false
+          },
+          "prompt_version": {
+            "enum": [
+              "s1.0",
+              "s1.1"
+            ]
+          },
+          "level_bug_signal": {
+            "enum": [
+              "bug",
+              "fixed",
+              "not-applicable"
+            ]
+          }
+        },
+        "required": [
+          "game",
+          "phase",
+          "harness",
+          "prompt_version",
+          "level_bug_signal"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "season",
+    "history_note",
+    "phases",
+    "games"
+  ],
+  "additionalProperties": false
+}
